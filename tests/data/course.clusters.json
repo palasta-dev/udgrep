@@ -1,0 +1,47 @@
+{
+ "case": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "X.Case"
+  ]
+ ],
+ "case num": [
+  "pattern { X [upos=NOUN|ADJ] }",
+  [
+   "X.upos",
+   "X.Case",
+   "X.Number"
+  ]
+ ],
+ "label": [
+  "pattern { e: X -> Y }",
+  [
+   "e.label"
+  ]
+ ],
+ "rel": [
+  "pattern { X [upos=VERB]; Y [upos=NOUN] }",
+  [
+   "X <-> Y"
+  ]
+ ],
+ "order": [
+  "pattern { V [upos=VERB]; S [upos=NOUN]; V -[nsubj]-> S; V -[obj]-> O }",
+  [
+   "V#S#O"
+  ]
+ ],
+ "whether": [
+  "pattern { N [upos=NOUN] }",
+  [
+   "{ N -[amod]-> A }",
+   "N.Case"
+  ]
+ ],
+ "len": [
+  "pattern { e: X -[amod]-> Y }",
+  [
+   "e.delta"
+  ]
+ ]
+}

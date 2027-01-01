@@ -1,0 +1,10374 @@
+{
+ "all named": {
+  "request": "pattern { e: X -> Y }",
+  "matches": [
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "I",
+        "2": "a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "x@y"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a/b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ":b"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ""
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "@a",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "a",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "S:a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b/c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@b/c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b@c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "x",
+        "2": "y@z/w:v"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b:c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "comp",
+        "2": "aux@tense/m"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "compl",
+        "2": "obl@agent"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "obj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "atom nsubj": {
+  "request": "pattern { X -[nsubj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom obj": {
+  "request": "pattern { X -[obj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom compl:obl@agent": {
+  "request": "pattern { X -[\"compl:obl@agent\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom S:suj:obj": {
+  "request": "pattern { X -[S:suj:obj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom D:suj:obj": {
+  "request": "pattern { X -[D:suj:obj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom comp:aux@tense/m": {
+  "request": "pattern { X -[\"comp:aux@tense/m\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom suj:obj": {
+  "request": "pattern { X -[suj:obj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom E:obj": {
+  "request": "pattern { X -[E:obj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom a:b:c": {
+  "request": "pattern { X -[a:b:c]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom a/b": {
+  "request": "pattern { X -[\"a/b\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom x:y@z/w:v": {
+  "request": "pattern { X -[\"x:y@z/w:v\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom a/b@c": {
+  "request": "pattern { X -[\"a/b@c\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom a@b/c": {
+  "request": "pattern { X -[\"a@b/c\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom a:b/c": {
+  "request": "pattern { X -[\"a:b/c\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom S:a@b": {
+  "request": "pattern { X -[\"S:a@b\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom E:S:a": {
+  "request": "pattern { X -[E:S:a]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom S:E:a": {
+  "request": "pattern { X -[S:E:a]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom @a": {
+  "request": "pattern { X -[\"@a\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom a:": {
+  "request": "pattern { X -[a:]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom a@": {
+  "request": "pattern { X -[\"a@\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom a::b": {
+  "request": "pattern { X -[a::b]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom S:a/b": {
+  "request": "pattern { X -[\"S:a/b\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom E:x@y": {
+  "request": "pattern { X -[\"E:x@y\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom I:a": {
+  "request": "pattern { X -[I:a]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom D:a@b": {
+  "request": "pattern { X -[\"D:a@b\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom mod": {
+  "request": "pattern { X -[mod]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom E:nsubj": {
+  "request": "pattern { X -[E:nsubj]-> Y }",
+  "matches": []
+ },
+ "atom compl:obl": {
+  "request": "pattern { X -[compl:obl]-> Y }",
+  "matches": []
+ },
+ "atom obl@agent": {
+  "request": "pattern { X -[\"obl@agent\"]-> Y }",
+  "matches": []
+ },
+ "atom suj": {
+  "request": "pattern { X -[suj]-> Y }",
+  "matches": []
+ },
+ "atom S:suj": {
+  "request": "pattern { X -[S:suj]-> Y }",
+  "matches": []
+ },
+ "atom D:a": {
+  "request": "pattern { X -[D:a]-> Y }",
+  "matches": []
+ },
+ "atom a@b@c": {
+  "request": "pattern { X -[\"a@b@c\"]-> Y }",
+  "matches": []
+ },
+ "feat 1=compl": {
+  "request": "pattern { e: X -[1=compl]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "compl",
+        "2": "obl@agent"
+       },
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "feat 2=obl": {
+  "request": "pattern { e: X -[2=obl]-> Y }",
+  "matches": []
+ },
+ "feat deep=agent": {
+  "request": "pattern { e: X -[deep=agent]-> Y }",
+  "matches": []
+ },
+ "feat deep=*": {
+  "request": "pattern { e: X -[deep=*]-> Y }",
+  "matches": []
+ },
+ "feat !deep": {
+  "request": "pattern { e: X -[!deep]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "I",
+        "2": "a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "x@y"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a/b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ":b"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ""
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "@a",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "a",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "S:a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b/c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@b/c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b@c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "x",
+        "2": "y@z/w:v"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b:c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "comp",
+        "2": "aux@tense/m"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "compl",
+        "2": "obl@agent"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "obj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "feat kind=surf": {
+  "request": "pattern { e: X -[kind=surf]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a/b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "a",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "feat kind=deep": {
+  "request": "pattern { e: X -[kind=deep]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "feat !kind": {
+  "request": "pattern { e: X -[!kind]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "I",
+        "2": "a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "x@y"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ":b"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ""
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "@a",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "S:a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b/c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@b/c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b@c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "x",
+        "2": "y@z/w:v"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b:c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "comp",
+        "2": "aux@tense/m"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "compl",
+        "2": "obl@agent"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "obj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "feat rel=nsubj": {
+  "request": "pattern { e: X -[1=nsubj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "feat rel=*": {
+  "request": "pattern { e: X -[1=*]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "I",
+        "2": "a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "x@y"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a/b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ":b"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ""
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "@a",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "a",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "S:a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b/c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@b/c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b@c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "x",
+        "2": "y@z/w:v"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b:c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "comp",
+        "2": "aux@tense/m"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "compl",
+        "2": "obl@agent"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "obj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "feat type=m": {
+  "request": "pattern { e: X -[type=m]-> Y }",
+  "matches": []
+ },
+ "feat type=*": {
+  "request": "pattern { e: X -[type=*]-> Y }",
+  "matches": []
+ },
+ "feat enhanced=yes": {
+  "request": "pattern { e: X -[enhanced=yes]-> Y }",
+  "matches": []
+ },
+ "feat !enhanced": {
+  "request": "pattern { e: X -[!enhanced]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "I",
+        "2": "a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "x@y"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a/b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ":b"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ""
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "@a",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "a",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "S:a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b/c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@b/c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b@c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "x",
+        "2": "y@z/w:v"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b:c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "comp",
+        "2": "aux@tense/m"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "compl",
+        "2": "obl@agent"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "obj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "feat 1=S": {
+  "request": "pattern { e: X -[1=S]-> Y }",
+  "matches": []
+ },
+ "feat 2=suj:obj": {
+  "request": "pattern { e: X -[2=suj:obj]-> Y }",
+  "error": true
+ },
+ "feat 2=\"suj:obj\"": {
+  "request": "pattern { e: X -[2=\"suj:obj\"]-> Y }",
+  "matches": []
+ },
+ "feat 1=a, 2=b": {
+  "request": "pattern { e: X -[1=a, 2=b]-> Y }",
+  "matches": []
+ },
+ "feat 1=a, type=b": {
+  "request": "pattern { e: X -[1=a, type=b]-> Y }",
+  "matches": []
+ },
+ "feat 1=a, deep=b": {
+  "request": "pattern { e: X -[1=a, deep=b]-> Y }",
+  "matches": []
+ },
+ "feat 1=a,!2": {
+  "request": "pattern { e: X -[1=a,!2]-> Y }",
+  "matches": []
+ },
+ "re all": {
+  "request": "pattern { e: X -[re\".*\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "I",
+        "2": "a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "x@y"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a/b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ":b"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ""
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "@a",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "a",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "S:a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b/c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@b/c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b@c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "x",
+        "2": "y@z/w:v"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b:c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "comp",
+        "2": "aux@tense/m"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "compl",
+        "2": "obl@agent"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "obj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {
+      "e": {
+       "source": "0",
+       "label": "root",
+       "target": "2"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "re colon": {
+  "request": "pattern { e: X -[re\".*:.*\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "I",
+        "2": "a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "x@y"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a/b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ":b"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ""
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "a",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "S:a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b/c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "x",
+        "2": "y@z/w:v"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b:c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "comp",
+        "2": "aux@tense/m"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "compl",
+        "2": "obl@agent"
+       },
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "re at": {
+  "request": "pattern { e: X -[re\".*@.*\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "x@y"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "@a",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@b/c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b@c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "x",
+        "2": "y@z/w:v"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "comp",
+        "2": "aux@tense/m"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "compl",
+        "2": "obl@agent"
+       },
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "re S": {
+  "request": "pattern { e: X -[re\"S:.*\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a/b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "a",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "neg": {
+  "request": "pattern { e: X -[^mod|root]-> Y }",
+  "matches": [
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "I",
+        "2": "a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "x@y"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a/b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ":b"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": ""
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "@a",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "a",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "S:a"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b/c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a@b/c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b@c",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "x",
+        "2": "y@z/w:v"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "a/b",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a",
+        "2": "b:c"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "comp",
+        "2": "aux@tense/m"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "compl",
+        "2": "obl@agent"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "obj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "label cmp": {
+  "request": "pattern { e: X -> Y; e.label = \"compl:obl@agent\" }",
+  "matches": [
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "compl",
+        "2": "obl@agent"
+       },
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "label cmp S": {
+  "request": "pattern { e: X -> Y; e.label = \"S:suj:obj\" }",
+  "matches": [
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "e.1": {
+  "request": "pattern { e: X -> Y; e.1 = suj }",
+  "matches": [
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "deep"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "e.deep": {
+  "request": "pattern { e: X -> Y; e.deep = agent }",
+  "matches": []
+ },
+ "e.kind": {
+  "request": "pattern { e: X -> Y; e.kind = surf }",
+  "matches": [
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a/b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "E",
+        "2": "a",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "a@b",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "suj",
+        "2": "obj",
+        "kind": "surf"
+       },
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "e.rel": {
+  "request": "pattern { e: X -> Y; e.1 = mod }",
+  "matches": [
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l26",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l25",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l24",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l23",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l22",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l21",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l20",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l19",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l18",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l17",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l16",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l15",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l14",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l13",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l12",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l11",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l10",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l9",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l8",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l7",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l6",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l5",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l4",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l2",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "l1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "mod",
+       "target": "3"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "e.type": {
+  "request": "pattern { e: X -> Y; e.type = m }",
+  "matches": []
+ },
+ "colon value fs": {
+  "request": "pattern { X [form=a:b] }",
+  "error": true
+ },
+ "colon value cmp": {
+  "request": "pattern { X []; X.form = a:b }",
+  "error": true
+ }
+}

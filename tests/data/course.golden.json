@@ -1,0 +1,2767 @@
+{
+ "cond-by": {
+  "request": "pattern { V [upos=VERB, Tense=Past]; B [lemma=\"би\"|\"б\"]; V -> B }",
+  "count": 8,
+  "fnv1a64": "0f042ed9b82b982d"
+ },
+ "fut-1pl-tymu": {
+  "request": "pattern { V [upos=VERB, Aspect=Imp, Tense=Fut, Person=1, Number=Plur, lemma=re\".*ти\"] }\nwithout { V -[aux]-> A }",
+  "count": 3,
+  "fnv1a64": "c109562d3253e6ab"
+ },
+ "fut-1sg-tymu": {
+  "request": "pattern { V [upos=VERB, Aspect=Imp, Tense=Fut, Person=1, Number=Sing, lemma=re\".*ти\"] }\nwithout { V -[aux]-> A }",
+  "count": 3,
+  "fnv1a64": "c8bc5d74bdb99ddc"
+ },
+ "fut-2pl-tymu": {
+  "request": "pattern { V [upos=VERB, Aspect=Imp, Tense=Fut, Person=2, Number=Plur, lemma=re\".*ти\"] }\nwithout { V -[aux]-> A }",
+  "count": 3,
+  "fnv1a64": "c03c09fa4cb8fb08"
+ },
+ "fut-2sg-tymu": {
+  "request": "pattern { V [upos=VERB, Aspect=Imp, Tense=Fut, Person=2, Number=Sing, lemma=re\".*ти\"] }\nwithout { V -[aux]-> A }",
+  "count": 4,
+  "fnv1a64": "6b77be721da52f1a"
+ },
+ "fut-3pl-tymu": {
+  "request": "pattern { V [upos=VERB, Aspect=Imp, Tense=Fut, Person=3, Number=Plur, lemma=re\".*ти\"] }\nwithout { V -[aux]-> A }",
+  "count": 4,
+  "fnv1a64": "bdb4a860a748e9da"
+ },
+ "fut-3sg-tymu": {
+  "request": "pattern { V [upos=VERB, Aspect=Imp, Tense=Fut, Person=3, Number=Sing, lemma=re\".*ти\"] }\nwithout { V -[aux]-> A }",
+  "count": 11,
+  "fnv1a64": "6006205e72651bae"
+ },
+ "imp-pl-aty": {
+  "request": "pattern { V [upos=VERB, Mood=Imp, Person=2, Number=Plur, lemma=re\".*\\\\(а\\\\|я\\\\)ти\"] }",
+  "count": 12,
+  "fnv1a64": "de0006b4b4eda85e"
+ },
+ "imp-pl-uvaty": {
+  "request": "pattern { V [upos=VERB, Mood=Imp, Person=2, Number=Plur, lemma=re\".*\\\\(у\\\\|ю\\\\)вати\"] }",
+  "count": 3,
+  "fnv1a64": "8acec5bfc03d4f56"
+ },
+ "imp-pl-yty": {
+  "request": "pattern { V [upos=VERB, Mood=Imp, Person=2, Number=Plur, lemma=re\".*ити\"] }",
+  "count": 7,
+  "fnv1a64": "847f5eabc9e25911"
+ },
+ "imp-sg-aty": {
+  "request": "pattern { V [upos=VERB, Mood=Imp, Person=2, Number=Sing, lemma=re\".*\\\\(а\\\\|я\\\\)ти\"] }",
+  "count": 61,
+  "fnv1a64": "52774c02a6b63117"
+ },
+ "imp-sg-uvaty": {
+  "request": "pattern { V [upos=VERB, Mood=Imp, Person=2, Number=Sing, lemma=re\".*\\\\(у\\\\|ю\\\\)вати\"] }",
+  "count": 6,
+  "fnv1a64": "eea472e0f02c36c4"
+ },
+ "imp-sg-yty": {
+  "request": "pattern { V [upos=VERB, Mood=Imp, Person=2, Number=Sing, lemma=re\".*ити\"] }",
+  "count": 23,
+  "fnv1a64": "1b1cfe3696aa40fd"
+ },
+ "irr-braty": {
+  "request": "pattern { V [upos=VERB, lemma=\"брати\", Tense=Pres] }",
+  "count": 3,
+  "fnv1a64": "94d1b4270c2a5100"
+ },
+ "irr-buty-future": {
+  "request": "pattern { V [upos=VERB|AUX, lemma=\"бути\", Tense=Fut] }",
+  "count": 22,
+  "fnv1a64": "e2b39203cc1c9395"
+ },
+ "irr-buty-ye": {
+  "request": "pattern { V [upos=VERB|AUX, lemma=\"бути\", Tense=Pres] }",
+  "count": 34,
+  "fnv1a64": "95f06956aea59d5e"
+ },
+ "irr-daty": {
+  "request": "pattern { V [upos=VERB, lemma=\"дати\", Tense=Fut] }",
+  "count": 4,
+  "fnv1a64": "bebde0f8d99c5c9d"
+ },
+ "irr-ity-past": {
+  "request": "pattern { V [upos=VERB, lemma=\"іти\"|\"йти\", Tense=Past] }",
+  "count": 26,
+  "fnv1a64": "cf26415f3a61a3b0"
+ },
+ "irr-ity": {
+  "request": "pattern { V [upos=VERB, lemma=\"іти\"|\"йти\", Tense=Pres] }",
+  "count": 10,
+  "fnv1a64": "286f76f1db970ffb"
+ },
+ "irr-khotity": {
+  "request": "pattern { V [upos=VERB, lemma=\"хотіти\", Tense=Pres] }",
+  "count": 32,
+  "fnv1a64": "9b0ae8d55d77c801"
+ },
+ "irr-mohty-past": {
+  "request": "pattern { V [upos=VERB, lemma=\"могти\", Tense=Past] }",
+  "count": 12,
+  "fnv1a64": "358a0c6cb42bd8ed"
+ },
+ "irr-mohty": {
+  "request": "pattern { V [upos=VERB, lemma=\"могти\", Tense=Pres] }",
+  "count": 18,
+  "fnv1a64": "64e256fc944c5928"
+ },
+ "irr-yikhaty": {
+  "request": "pattern { V [upos=VERB, lemma=\"їхати\", Tense=Pres] }",
+  "count": 4,
+  "fnv1a64": "d2390721d2c9c22d"
+ },
+ "irr-yisty": {
+  "request": "pattern { V [upos=VERB, lemma=\"їсти\", Tense=Pres] }",
+  "count": 3,
+  "fnv1a64": "7ab1890a19a24580"
+ },
+ "irr-zhyty": {
+  "request": "pattern { V [upos=VERB, lemma=\"жити\", Tense=Pres] }",
+  "count": 37,
+  "fnv1a64": "c3e782e626a686b1"
+ },
+ "past-fem-sya": {
+  "request": "pattern { V [upos=VERB, Tense=Past, Gender=Fem, Number=Sing, lemma=re\".*тися\"] }",
+  "count": 83,
+  "fnv1a64": "57ab1b994dd82877"
+ },
+ "past-fem": {
+  "request": "pattern { V [upos=VERB, Tense=Past, Gender=Fem, Number=Sing, lemma=re\".*ти\"] }",
+  "count": 411,
+  "fnv1a64": "9364a77a9e59461f"
+ },
+ "past-masc-sya": {
+  "request": "pattern { V [upos=VERB, Tense=Past, Gender=Masc, Number=Sing, lemma=re\".*тися\"] }",
+  "count": 131,
+  "fnv1a64": "62fb9d48de1fdbe7"
+ },
+ "past-masc": {
+  "request": "pattern { V [upos=VERB, Tense=Past, Gender=Masc, Number=Sing, lemma=re\".*ти\"] }",
+  "count": 903,
+  "fnv1a64": "ef2b8c4291cbc151"
+ },
+ "past-neut-sya": {
+  "request": "pattern { V [upos=VERB, Tense=Past, Gender=Neut, Number=Sing, lemma=re\".*тися\"] }",
+  "count": 44,
+  "fnv1a64": "339f59acb82f0009"
+ },
+ "past-neut": {
+  "request": "pattern { V [upos=VERB, Tense=Past, Gender=Neut, Number=Sing, lemma=re\".*ти\"] }",
+  "count": 94,
+  "fnv1a64": "47b393b2bd6835fa"
+ },
+ "past-pl-sya": {
+  "request": "pattern { V [upos=VERB, Tense=Past, Number=Plur, lemma=re\".*тися\"] }",
+  "count": 58,
+  "fnv1a64": "0ca929474dd2842b"
+ },
+ "past-pl": {
+  "request": "pattern { V [upos=VERB, Tense=Past, Number=Plur, lemma=re\".*ти\"] }",
+  "count": 354,
+  "fnv1a64": "b699c8eaead9c707"
+ },
+ "pres-1pl-aty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=1, Number=Plur, lemma=re\".*\\\\(а\\\\|я\\\\)ти\"] }",
+  "count": 21,
+  "fnv1a64": "c84cdd76d4ec92e7"
+ },
+ "pres-1pl-uvaty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=1, Number=Plur, lemma=re\".*\\\\(у\\\\|ю\\\\)вати\"] }",
+  "count": 5,
+  "fnv1a64": "235d6c75c9fe83ec"
+ },
+ "pres-1pl-yty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=1, Number=Plur, lemma=re\".*ити\"] }",
+  "count": 15,
+  "fnv1a64": "cc8b4d3de0edf75f"
+ },
+ "pres-1sg-aty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=1, Number=Sing, lemma=re\".*\\\\(а\\\\|я\\\\)ти\"] }",
+  "count": 83,
+  "fnv1a64": "7cb23920f62dcc35"
+ },
+ "pres-1sg-uvaty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=1, Number=Sing, lemma=re\".*\\\\(у\\\\|ю\\\\)вати\"] }",
+  "count": 22,
+  "fnv1a64": "76201d2489b98f4a"
+ },
+ "pres-2pl-aty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=2, Number=Plur, lemma=re\".*\\\\(а\\\\|я\\\\)ти\"] }",
+  "count": 7,
+  "fnv1a64": "4142d632e560b9fd"
+ },
+ "pres-2pl-uvaty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=2, Number=Plur, lemma=re\".*\\\\(у\\\\|ю\\\\)вати\"] }",
+  "count": 3,
+  "fnv1a64": "a83a22a60a15cdca"
+ },
+ "pres-2pl-yty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=2, Number=Plur, lemma=re\".*ити\"] }",
+  "count": 5,
+  "fnv1a64": "57d20ca3d28e7bbf"
+ },
+ "pres-2sg-aty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=2, Number=Sing, lemma=re\".*\\\\(а\\\\|я\\\\)ти\"] }",
+  "count": 27,
+  "fnv1a64": "94456575803c36e2"
+ },
+ "pres-2sg-uvaty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=2, Number=Sing, lemma=re\".*\\\\(у\\\\|ю\\\\)вати\"] }",
+  "count": 6,
+  "fnv1a64": "dd60547e31d7c215"
+ },
+ "pres-2sg-yty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=2, Number=Sing, lemma=re\".*ити\"] }",
+  "count": 6,
+  "fnv1a64": "3b299eb2f6e4692d"
+ },
+ "pres-3pl-aty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=3, Number=Plur, lemma=re\".*\\\\(а\\\\|я\\\\)ти\"] }",
+  "count": 36,
+  "fnv1a64": "e08b626819ff7bee"
+ },
+ "pres-3pl-uvaty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=3, Number=Plur, lemma=re\".*\\\\(у\\\\|ю\\\\)вати\"] }",
+  "count": 8,
+  "fnv1a64": "2d44b23a1db0ae9f"
+ },
+ "pres-3pl-yty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=3, Number=Plur, lemma=re\".*ити\"] }",
+  "count": 19,
+  "fnv1a64": "80d3c8fbb8b95c45"
+ },
+ "pres-3sg-aty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=3, Number=Sing, lemma=re\".*\\\\(а\\\\|я\\\\)ти\"] }",
+  "count": 158,
+  "fnv1a64": "a0c4d56515054f34"
+ },
+ "pres-3sg-uvaty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=3, Number=Sing, lemma=re\".*\\\\(у\\\\|ю\\\\)вати\"] }",
+  "count": 27,
+  "fnv1a64": "5c2adcacabac3e06"
+ },
+ "pres-3sg-yty": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, Person=3, Number=Sing, lemma=re\".*ити\"] }",
+  "count": 71,
+  "fnv1a64": "592d2ffe0671cf41"
+ },
+ "tense-budu-infinitive": {
+  "request": "pattern { V [upos=VERB, Aspect=Imp, VerbForm=Inf]; A [lemma=\"бути\", Tense=Fut]; V -[aux]-> A }",
+  "count": 4,
+  "fnv1a64": "663a365778037c7a"
+ },
+ "tense-future-after-koly-yakshcho": {
+  "request": "pattern { V [upos=VERB, Tense=Fut]; C [lemma=\"коли\"|\"якщо\"]; V -[mark|advmod]-> C; H -[advcl]-> V }",
+  "count": 6,
+  "fnv1a64": "eba778bbc6db0fd1"
+ },
+ "tense-perfective-future": {
+  "request": "pattern { V [upos=VERB, Aspect=Perf, Tense=Fut] }",
+  "count": 96,
+  "fnv1a64": "af3d51624ab347eb"
+ },
+ "tense-present-for-ongoing": {
+  "request": "pattern { V [upos=VERB, Tense=Pres]; T [upos=NOUN, lemma=\"рік\"|\"місяць\"|\"тиждень\"|\"день\"|\"година\"|\"хвилина\"]; V -[obl]-> T; T -[nummod|nummod:gov]-> Q }\nwithout { T -[case]-> P }",
+  "count": 5,
+  "fnv1a64": "e6d523472da92613"
+ },
+ "acc-pl-animate-adjective-iy": {
+  "request": "pattern { N [upos=ADJ|DET, Number=Plur, Case=Acc, lemma=re\".*ій\", form=re\".*іх\"] }\nwithout { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 3,
+  "fnv1a64": "04223a8abd2def9a"
+ },
+ "acc-pl-animate-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Number=Plur, Case=Acc, lemma=re\".*ий\", form=re\".*их\"] }\nwithout { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 6,
+  "fnv1a64": "beca6bd2aaedd54b"
+ },
+ "acc-pl-inanimate-adjective-iy": {
+  "request": "pattern { N [upos=ADJ|DET, Number=Plur, Case=Acc, lemma=re\".*ій\", form=re\".*і\"] }\nwithout { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 5,
+  "fnv1a64": "e50051bb206b1871"
+ },
+ "acc-pl-inanimate-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Number=Plur, Case=Acc, lemma=re\".*ий\", form=re\".*і\"] }\nwithout { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 25,
+  "fnv1a64": "092c999f230f2bbc"
+ },
+ "acc-sg-feminine-adjective-iy": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Fem, Number=Sing, Case=Acc, lemma=re\".*ій\"] }\nwithout { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 3,
+  "fnv1a64": "7894d6e4a062a986"
+ },
+ "acc-sg-feminine-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Fem, Number=Sing, Case=Acc, lemma=re\".*ий\"] }\nwithout { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 83,
+  "fnv1a64": "e50baf4660859193"
+ },
+ "acc-sg-masculine-adjective-inanimate": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Masc, Number=Sing, Case=Acc, form=re\".*[иі]й\"] }\nwithout { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 70,
+  "fnv1a64": "c13c2c22222f0f75"
+ },
+ "acc-sg-masculine-animate-adjective-iy": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Masc, Number=Sing, Case=Acc, lemma=re\".*ій\", form=re\".*ього\"] }\nwithout { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 3,
+  "fnv1a64": "ef36a519f3f461c9"
+ },
+ "acc-sg-masculine-animate-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Masc, Number=Sing, Case=Acc, lemma=re\".*ий\", form=re\".*ого\"] }\nwithout { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 10,
+  "fnv1a64": "b38c12bd08f5aa2c"
+ },
+ "acc-sg-neuter-adjective-iy": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Neut, Number=Sing, Case=Acc, lemma=re\".*ій\"] }\nwithout { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 3,
+  "fnv1a64": "3128e6636e67931c"
+ },
+ "acc-sg-neuter-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Neut, Number=Sing, Case=Acc, lemma=re\".*ий\"] }\nwithout { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 28,
+  "fnv1a64": "fa47cebaeeb0989e"
+ },
+ "acc-pl-animate": {
+  "request": "pattern { N [upos=NOUN, Animacy=Anim, Number=Plur, Case=Acc] }",
+  "count": 57,
+  "fnv1a64": "3331fe2bb64d1a2a"
+ },
+ "acc-pl-inanimate": {
+  "request": "pattern { N [upos=NOUN, Animacy=Inan, Number=Plur, Case=Acc] }",
+  "count": 109,
+  "fnv1a64": "1c02172ecfdd2e19"
+ },
+ "acc-sg-a": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Sing, Case=Acc, lemma=re\".*а\"] }",
+  "count": 324,
+  "fnv1a64": "dcd7d167578cc99e"
+ },
+ "acc-sg-feminine-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Sing, Case=Acc, lemma=re\".*[бвгґджзклмнпрстфхцчшщь]\"] }",
+  "count": 30,
+  "fnv1a64": "1c0dd999b155580b"
+ },
+ "acc-sg-masculine-animate-hard": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Animacy=Anim, Number=Sing, Case=Acc, lemma=re\".*[бвгґдзклмнпрстфхцжчшщ]\"] }\nwithout { N [lemma=re\".*ар\"] }",
+  "count": 45,
+  "fnv1a64": "b29080c5db898536"
+ },
+ "acc-sg-masculine-animate-o": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Animacy=Anim, Number=Sing, Case=Acc, lemma=re\".*о\"] }",
+  "count": 6,
+  "fnv1a64": "83be62d78989cfb8"
+ },
+ "acc-sg-masculine-animate-soft": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Animacy=Anim, Number=Sing, Case=Acc, lemma=re\".*ь\"] }",
+  "count": 15,
+  "fnv1a64": "a5faad5b70f8ecc3"
+ },
+ "acc-sg-masculine-inanimate": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Animacy=Inan, Number=Sing, Case=Acc, lemma=re\".*[бвгґджзклмнпрстфхцчшщйь]\"] }",
+  "count": 282,
+  "fnv1a64": "0c4f950a734f0e38"
+ },
+ "acc-sg-neuter": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Acc] }",
+  "count": 172,
+  "fnv1a64": "8d2204b1b8b1fcb4"
+ },
+ "acc-sg-ya": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Sing, Case=Acc, lemma=re\".*я\"] }",
+  "count": 63,
+  "fnv1a64": "68406133a4cb4aed"
+ },
+ "acc-inanimate-same-as-nominative": {
+  "request": "pattern { N [upos=DET, Case=Acc, lemma=\"мій\"|\"твій\"|\"свій\"|\"наш\"|\"ваш\"|\"сам\"|\"той\"|\"цей\"|\"весь\"] }\nwithout { N [Gender=Fem, Number=Sing] }\nwithout { N [form=re\".*\\\\(го\\\\|х\\\\)\"] }",
+  "count": 61,
+  "fnv1a64": "29190b664e8e0c67"
+ },
+ "acc-pl-animate-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Acc, form=re\".*х\", lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 3,
+  "fnv1a64": "eff4bef07d11e52c"
+ },
+ "acc-pl-animate-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Acc, form=re\".*х\", lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 3,
+  "fnv1a64": "d85b64b7575e7376"
+ },
+ "acc-pl-animate-toi": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Acc, form=re\".*х\", lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "d3be36ce1961d243"
+ },
+ "acc-pl-animate-tsei": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Acc, form=re\".*х\", lemma=\"цей\"] }",
+  "count": 3,
+  "fnv1a64": "226d4299bdabfc29"
+ },
+ "acc-pl-animate-ves": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Acc, form=re\".*х\", lemma=\"весь\"] }",
+  "count": 4,
+  "fnv1a64": "24fcec600508f8fe"
+ },
+ "acc-sg-feminine-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Acc, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 23,
+  "fnv1a64": "40daa3a4b353e2f7"
+ },
+ "acc-sg-feminine-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Acc, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 4,
+  "fnv1a64": "8119074effc8b729"
+ },
+ "acc-sg-feminine-toi": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Acc, lemma=\"той\"] }",
+  "count": 4,
+  "fnv1a64": "593a7b94c1f494ba"
+ },
+ "acc-sg-feminine-tsei": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Acc, lemma=\"цей\"] }",
+  "count": 16,
+  "fnv1a64": "f39e21841254ab32"
+ },
+ "acc-sg-feminine-ves": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Acc, lemma=\"весь\"] }",
+  "count": 8,
+  "fnv1a64": "f9b4c195a59c61d6"
+ },
+ "acc-sg-masculine-animate-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Gender=Masc, Number=Sing, Case=Acc, form=re\".*го\", lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 9,
+  "fnv1a64": "75a10bd9bbd423c1"
+ },
+ "acc-sg-masculine-animate-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Gender=Masc, Number=Sing, Case=Acc, form=re\".*го\", lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 3,
+  "fnv1a64": "0258cdad542ade72"
+ },
+ "acc-sg-masculine-animate-toi": {
+  "request": "pattern { N [upos=DET, Gender=Masc, Number=Sing, Case=Acc, form=re\".*го\", lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "34f9ca27b6b691ce"
+ },
+ "acc-sg-masculine-animate-tsei": {
+  "request": "pattern { N [upos=DET, Gender=Masc, Number=Sing, Case=Acc, form=re\".*го\", lemma=\"цей\"] }",
+  "count": 3,
+  "fnv1a64": "420389c941598b7b"
+ },
+ "acc-prep-cherez": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP, lemma=\"через\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 6,
+  "fnv1a64": "b0561c76625e3888"
+ },
+ "acc-prep-na-direction": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP, lemma=\"на\"]; N -[case]-> P }\nwithout { V -[obl]-> N; V [lemma=\"дивитися\"|\"подивитися\"|\"чекати\"|\"почекати\"|\"відповідати\"|\"відповісти\"|\"сподіватися\"] }\nwithout { N -[1=amod|det]-> A }",
+  "count": 132,
+  "fnv1a64": "39d4fe25581f0c8c"
+ },
+ "acc-prep-pro": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP, lemma=\"про\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 43,
+  "fnv1a64": "8cfa0df6b9937187"
+ },
+ "acc-prep-v-u-day": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP, lemma=\"в\"|\"у\"]; N -[case]-> P }\nwithout { N [lemma<>\"понеділок\"|\"вівторок\"|\"середа\"|\"четвер\"|\"п'ятниця\"|\"субота\"|\"неділя\"] }\nwithout { N -[1=amod|det]-> A }",
+  "count": 7,
+  "fnv1a64": "4c356baf2fdd74c0"
+ },
+ "acc-prep-v-u-direction": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP, lemma=\"в\"|\"у\"]; N -[case]-> P }\nwithout { N [lemma=\"понеділок\"|\"вівторок\"|\"середа\"|\"четвер\"|\"п'ятниця\"|\"субота\"|\"неділя\"] }\nwithout { V -[obl]-> N; V [lemma=\"грати\"|\"зіграти\"] }\nwithout { N -[1=amod|det]-> A }",
+  "count": 70,
+  "fnv1a64": "aed57f1790986263"
+ },
+ "acc-prep-za-for": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP, lemma=\"за\"]; N -[case]-> P }\nwithout { N [lemma=\"секунда\"|\"хвилина\"|\"година\"|\"день\"|\"тиждень\"|\"місяць\"|\"рік\"|\"мить\"|\"ніч\"] }\nwithout { N -[1=amod|det]-> A }",
+  "count": 57,
+  "fnv1a64": "0b6d8e5f51158796"
+ },
+ "acc-prep-za-time": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP, lemma=\"за\"]; N -[case]-> P }\nwithout { N [lemma<>\"секунда\"|\"хвилина\"|\"година\"|\"день\"|\"тиждень\"|\"місяць\"|\"рік\"|\"мить\"|\"ніч\"] }\nwithout { N -[1=amod|det]-> A }",
+  "count": 4,
+  "fnv1a64": "3a78770f23a84946"
+ },
+ "acc-verb-chekaty-na": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP, lemma=\"на\"]; N -[case]-> P; V [lemma=\"чекати\"|\"почекати\"]; V -[obl]-> N }\nwithout { N -[1=amod|det]-> A }",
+  "count": 16,
+  "fnv1a64": "1f6a1da9e226a792"
+ },
+ "acc-verb-dyvytysia-na": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP, lemma=\"на\"]; N -[case]-> P; V [lemma=\"дивитися\"|\"подивитися\"]; V -[obl]-> N }\nwithout { N -[1=amod|det]-> A }",
+  "count": 23,
+  "fnv1a64": "c88520ba5a1dc5e7"
+ },
+ "acc-verb-hraty-v": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP, lemma=\"в\"|\"у\"]; N -[case]-> P; V [lemma=\"грати\"|\"зіграти\"]; V -[obl]-> N }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "19e00be132bee21d"
+ },
+ "acc-verb-spodivatysia-na": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP, lemma=\"на\"]; N -[case]-> P; V [lemma=\"сподіватися\"]; V -[obl]-> N }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "56dd8fbebdaed60b"
+ },
+ "acc-verb-vidpovidaty-na": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP, lemma=\"на\"]; N -[case]-> P; V [lemma=\"відповідати\"|\"відповісти\"]; V -[obl]-> N }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "b895d1defb6fc0da"
+ },
+ "acc-khto-koho": {
+  "request": "pattern { N [upos=PRON, Case=Acc, lemma=\"хто\"] }",
+  "count": 3,
+  "fnv1a64": "a77854df5fe829e3"
+ },
+ "acc-my-nas": {
+  "request": "pattern { N [upos=PRON, Case=Acc, lemma=\"ми\"] }",
+  "count": 24,
+  "fnv1a64": "17879de1fe9c2f8c"
+ },
+ "acc-sebe": {
+  "request": "pattern { N [upos=PRON, Case=Acc, lemma=\"себе\"] }",
+  "count": 6,
+  "fnv1a64": "bdbb4d06aa8d8d33"
+ },
+ "acc-shcho-shcho": {
+  "request": "pattern { N [upos=PRON, Case=Acc, lemma=\"що\"] }",
+  "count": 29,
+  "fnv1a64": "2dac68f7994c5d8c"
+ },
+ "acc-ty-tebe": {
+  "request": "pattern { N [upos=PRON, Case=Acc, lemma=\"ти\"] }",
+  "count": 34,
+  "fnv1a64": "ece359fd4c6642ca"
+ },
+ "acc-vin-vono-yoho": {
+  "request": "pattern { N [upos=PRON, Case=Acc, lemma=\"він\"|\"воно\"] }\nwithout { N -[case]-> P }",
+  "count": 20,
+  "fnv1a64": "b13369d16f9948c8"
+ },
+ "acc-vona-yii": {
+  "request": "pattern { N [upos=PRON, Case=Acc, lemma=\"вона\"] }\nwithout { N -[case]-> P }",
+  "count": 6,
+  "fnv1a64": "5849f2d89d1861a0"
+ },
+ "acc-vony-yikh": {
+  "request": "pattern { N [upos=PRON, Case=Acc, lemma=\"вони\"] }\nwithout { N -[case]-> P }",
+  "count": 3,
+  "fnv1a64": "0b2b23ceaeef3a4b"
+ },
+ "acc-vy-vas": {
+  "request": "pattern { N [upos=PRON, Case=Acc, lemma=\"ви\"] }",
+  "count": 5,
+  "fnv1a64": "497dc78f754a2659"
+ },
+ "acc-ya-mene": {
+  "request": "pattern { N [upos=PRON, Case=Acc, lemma=\"я\"] }",
+  "count": 38,
+  "fnv1a64": "41ab791233fd75ab"
+ },
+ "acc-direct-object": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; V [upos=VERB]; V -[obj]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N [lemma=\"секунда\"|\"хвилина\"|\"година\"|\"день\"|\"тиждень\"|\"місяць\"|\"рік\"|\"мить\"|\"ніч\"] }",
+  "count": 621,
+  "fnv1a64": "522c3dcc678f70ed"
+ },
+ "acc-time-duration": {
+  "request": "pattern { N [upos=NOUN, Case=Acc, lemma=\"секунда\"|\"хвилина\"|\"година\"|\"день\"|\"тиждень\"|\"місяць\"|\"рік\"|\"мить\"|\"ніч\"] }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det|nummod]-> A }",
+  "count": 6,
+  "fnv1a64": "53de544b7f8d1952"
+ },
+ "dat-pl-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Number=Plur, Case=Dat, lemma=re\".*ій\"] }",
+  "count": 3,
+  "fnv1a64": "ed3cfafd6397e2e5"
+ },
+ "dat-pl-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Number=Plur, Case=Dat, lemma=re\".*ий\"] }",
+  "count": 5,
+  "fnv1a64": "2a08b2e74e57cd59"
+ },
+ "dat-sg-feminine-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Gender=Fem, Number=Sing, Case=Dat, lemma=re\".*ій\"] }",
+  "count": 3,
+  "fnv1a64": "cf5447db076d45af"
+ },
+ "dat-sg-feminine-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Fem, Number=Sing, Case=Dat, lemma=re\".*ий\"] }",
+  "count": 4,
+  "fnv1a64": "89681d10f6dc331c"
+ },
+ "dat-sg-masculine-neuter-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Gender=Masc|Neut, Number=Sing, Case=Dat, lemma=re\".*ій\"] }",
+  "count": 3,
+  "fnv1a64": "007a5c18f036882f"
+ },
+ "dat-sg-masculine-neuter-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Masc|Neut, Number=Sing, Case=Dat, lemma=re\".*ий\"] }",
+  "count": 9,
+  "fnv1a64": "fb319715e8b53fd8"
+ },
+ "dat-pl-a": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Dat, lemma=re\".*а\"] }",
+  "count": 24,
+  "fnv1a64": "7ef60d38bf2d2f98"
+ },
+ "dat-pl-consonant": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Dat, lemma=re\".*[бвгґджзклмнпрстфхцчшщ]\"] }",
+  "count": 9,
+  "fnv1a64": "a496eba783457e6d"
+ },
+ "dat-pl-o": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Plur, Case=Dat, lemma=re\".*о\"] }",
+  "count": 5,
+  "fnv1a64": "0f314b7e7c26e59a"
+ },
+ "dat-pl-soft-sign": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Dat, lemma=re\".*ь\"] }",
+  "count": 5,
+  "fnv1a64": "db524e3c4888134e"
+ },
+ "dat-pl-ya": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Dat, lemma=re\".*я\"] }",
+  "count": 3,
+  "fnv1a64": "ee6e2f39c61705ce"
+ },
+ "dat-sg-a": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Sing, Case=Dat, lemma=re\".*а\"] }",
+  "count": 24,
+  "fnv1a64": "d07d7da6acccae5d"
+ },
+ "dat-sg-feminine-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Sing, Case=Dat, lemma=re\".*[бвгґджзклмнпрстфхцчшщь]\"] }",
+  "count": 3,
+  "fnv1a64": "8fd5b4f79fe13640"
+ },
+ "dat-sg-masculine-hard": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Dat, lemma=re\".*[бвгґджзклмнпрстфхцчшщ]\", form=re\".*ові\"] }",
+  "count": 18,
+  "fnv1a64": "4bdbd9329aa75c88"
+ },
+ "dat-sg-masculine-soft": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Dat, lemma=re\".*ь\", form=re\".*еві\"] }",
+  "count": 4,
+  "fnv1a64": "674c42698426978d"
+ },
+ "dat-sg-neuter-e": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Dat, lemma=re\".*[бвгґдзклмнпрстфхц]е\"] }",
+  "count": 3,
+  "fnv1a64": "51fe3f3ed5e4c09b"
+ },
+ "dat-sg-neuter-o": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Dat, lemma=re\".*о\"] }",
+  "count": 5,
+  "fnv1a64": "8a2477bafef4f010"
+ },
+ "dat-sg-neuter-ya": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Dat, lemma=re\".*я\"] }",
+  "count": 4,
+  "fnv1a64": "af2111eac42aabc6"
+ },
+ "dat-sg-ya-after-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Sing, Case=Dat, lemma=re\".*[бвгґджзклмнпрстфхцчшщ]я\"] }",
+  "count": 4,
+  "fnv1a64": "0ae7f7bc8d95bfbb"
+ },
+ "dat-sg-ya-after-vowel": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Sing, Case=Dat, lemma=re\".*[аеиіоуюяєї]я\"] }",
+  "count": 3,
+  "fnv1a64": "ccb683214ee19243"
+ },
+ "dat-pl-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Dat, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 5,
+  "fnv1a64": "3ac995240091e145"
+ },
+ "dat-pl-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Dat, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 4,
+  "fnv1a64": "6f16d7bffcd61192"
+ },
+ "dat-pl-toi": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Dat, lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "5c14796daabf894a"
+ },
+ "dat-pl-tsei": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Dat, lemma=\"цей\"] }",
+  "count": 3,
+  "fnv1a64": "96269efd563a15fd"
+ },
+ "dat-pl-ves": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Dat, lemma=\"весь\"] }",
+  "count": 4,
+  "fnv1a64": "1f54f767ae32fbef"
+ },
+ "dat-sg-feminine-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Dat, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 5,
+  "fnv1a64": "07c8c2517cda8c54"
+ },
+ "dat-sg-feminine-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Dat, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 3,
+  "fnv1a64": "1f35632c27cac71f"
+ },
+ "dat-sg-feminine-toi": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Dat, lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "e63f014b5533f9a2"
+ },
+ "dat-sg-feminine-tsei": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Dat, lemma=\"цей\"] }",
+  "count": 3,
+  "fnv1a64": "92b8f3d1c5694c6c"
+ },
+ "dat-sg-feminine-ves": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Dat, lemma=\"весь\"] }",
+  "count": 3,
+  "fnv1a64": "724b4499bea9b14e"
+ },
+ "dat-sg-masculine-neuter-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Dat, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 6,
+  "fnv1a64": "943faf76d9d12a73"
+ },
+ "dat-sg-masculine-neuter-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Dat, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 3,
+  "fnv1a64": "a1a7a5eed20931d3"
+ },
+ "dat-sg-masculine-neuter-toi": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Dat, lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "a53e9cf66e6e90e0"
+ },
+ "dat-sg-masculine-neuter-tsei": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Dat, lemma=\"цей\"] }",
+  "count": 3,
+  "fnv1a64": "8845176a34b76469"
+ },
+ "dat-sg-masculine-neuter-ves": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Dat, lemma=\"весь\"] }",
+  "count": 3,
+  "fnv1a64": "168b097760379ed1"
+ },
+ "dat-khto-komu": {
+  "request": "pattern { N [upos=PRON, Case=Dat, lemma=\"хто\"] }",
+  "count": 3,
+  "fnv1a64": "7ac8bf01e3002d9b"
+ },
+ "dat-my-nam": {
+  "request": "pattern { N [upos=PRON, Case=Dat, lemma=\"ми\"] }",
+  "count": 39,
+  "fnv1a64": "cc1b54485f2212d1"
+ },
+ "dat-sebe-sobi": {
+  "request": "pattern { N [upos=PRON, Case=Dat, lemma=\"себе\"] }",
+  "count": 13,
+  "fnv1a64": "8ae1d2b95fd629ae"
+ },
+ "dat-shcho-chomu": {
+  "request": "pattern { N [upos=PRON, Case=Dat, lemma=\"що\"] }",
+  "count": 4,
+  "fnv1a64": "441af66c13b5d830"
+ },
+ "dat-ty-tobi": {
+  "request": "pattern { N [upos=PRON, Case=Dat, lemma=\"ти\"] }",
+  "count": 38,
+  "fnv1a64": "b078de160e32f7cf"
+ },
+ "dat-vin-vono-yomu": {
+  "request": "pattern { N [upos=PRON, Case=Dat, lemma=\"він\"|\"воно\"] }",
+  "count": 21,
+  "fnv1a64": "24beb55ef07ec17d"
+ },
+ "dat-vona-yii": {
+  "request": "pattern { N [upos=PRON, Case=Dat, lemma=\"вона\"] }",
+  "count": 3,
+  "fnv1a64": "4032c317bcaa2c46"
+ },
+ "dat-vony-yim": {
+  "request": "pattern { N [upos=PRON, Case=Dat, lemma=\"вони\"] }",
+  "count": 4,
+  "fnv1a64": "b9b9c7f4cb012305"
+ },
+ "dat-vy-vam": {
+  "request": "pattern { N [upos=PRON, Case=Dat, lemma=\"ви\"] }",
+  "count": 10,
+  "fnv1a64": "dafff52f9669fe2c"
+ },
+ "dat-ya-meni": {
+  "request": "pattern { N [upos=PRON, Case=Dat, lemma=\"я\"] }",
+  "count": 104,
+  "fnv1a64": "cc9085b14ce1bac4"
+ },
+ "dat-age": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; R [lemma=\"рік\"]; R -> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 16,
+  "fnv1a64": "0b7031e36bacb4f7"
+ },
+ "dat-feeling": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; S [lemma=\"холодно\"|\"сумно\"|\"весело\"|\"страшно\"|\"важко\"|\"шкода\"|\"цікаво\"]; S -> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 20,
+  "fnv1a64": "41c417056684f6eb"
+ },
+ "dat-prep-zavdyaky": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; P [upos=ADP, lemma=\"завдяки\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "bb99223eb844d3b0"
+ },
+ "dat-recipient": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; V [lemma=\"дати\"|\"давати\"|\"сказати\"|\"казати\"|\"показати\"|\"написати\"|\"принести\"|\"розповісти\"|\"пояснити\"|\"купити\"|\"надіслати\"|\"послати\"]; V -[iobj|obl|obj]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 60,
+  "fnv1a64": "2bf3932a9a96eb12"
+ },
+ "dat-treba-mozhna": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; T [lemma=\"треба\"|\"потрібно\"|\"можна\"]; T -> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 22,
+  "fnv1a64": "814d4cdaededb90d"
+ },
+ "dat-verb-diakuvaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; V [upos=VERB, lemma=\"дякувати\"|\"подякувати\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 16,
+  "fnv1a64": "23dbee7faeeae74c"
+ },
+ "dat-verb-dopomahaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; V [upos=VERB, lemma=\"допомагати\"|\"допомогти\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 13,
+  "fnv1a64": "8230051cd5724a8a"
+ },
+ "dat-verb-nalezhaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; V [upos=VERB, lemma=\"належати\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "3a50100f84b7f32f"
+ },
+ "dat-verb-podobatysia": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; V [upos=VERB, lemma=\"подобатися\"|\"сподобатися\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 11,
+  "fnv1a64": "b9db0957bc2b56f2"
+ },
+ "dat-verb-probachyty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; V [upos=VERB, lemma=\"пробачити\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "493289007b7492da"
+ },
+ "dat-verb-radyty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; V [upos=VERB, lemma=\"радити\"|\"порадити\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "a4a9ff605ab61b6d"
+ },
+ "dat-verb-vidpovidaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; V [upos=VERB, lemma=\"відповідати\"|\"відповісти\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "c1aa42596df5928e"
+ },
+ "dat-verb-viryty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; V [upos=VERB, lemma=\"вірити\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "86e165bbc34c63ea"
+ },
+ "dat-verb-zavazhaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; V [upos=VERB, lemma=\"заважати\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 4,
+  "fnv1a64": "680a342b902881c8"
+ },
+ "gen-pl-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Number=Plur, Case=Gen, lemma=re\".*ій\"] }",
+  "count": 3,
+  "fnv1a64": "a80677e354809152"
+ },
+ "gen-pl-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Number=Plur, Case=Gen, lemma=re\".*ий\"] }",
+  "count": 19,
+  "fnv1a64": "9f80249ee21072c7"
+ },
+ "gen-sg-feminine-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Gender=Fem, Number=Sing, Case=Gen, lemma=re\".*ій\"] }",
+  "count": 4,
+  "fnv1a64": "e82ccc32da3599b8"
+ },
+ "gen-sg-feminine-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Fem, Number=Sing, Case=Gen, lemma=re\".*ий\"] }",
+  "count": 38,
+  "fnv1a64": "0ad33cdd093e8f1e"
+ },
+ "gen-sg-masculine-neuter-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Gender=Masc|Neut, Number=Sing, Case=Gen, lemma=re\".*ій\"] }",
+  "count": 4,
+  "fnv1a64": "d9da62bcfd62e053"
+ },
+ "gen-sg-masculine-neuter-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Masc|Neut, Number=Sing, Case=Gen, lemma=re\".*ий\"] }",
+  "count": 50,
+  "fnv1a64": "f35e4e59e1d05dce"
+ },
+ "gen-pl-a-zero": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Plur, Case=Gen, lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|ж\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\|ч\\\\|ш\\\\|щ\\\\)а\"] }\nwithout { N [lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|ж\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\|ч\\\\|ш\\\\|щ\\\\|й\\\\|ь\\\\)ка\"] }",
+  "count": 50,
+  "fnv1a64": "3e00c5aea8b69cdb"
+ },
+ "gen-pl-anyn-yanyn": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Plur, Case=Gen, lemma=re\".*\\\\(а\\\\|я\\\\)нин\"] }",
+  "count": 3,
+  "fnv1a64": "66aba79a4872d84d"
+ },
+ "gen-pl-feminine-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Plur, Case=Gen, lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|ж\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\|ч\\\\|ш\\\\|щ\\\\)\\\\(ь\\\\)?\"] }\nwithout { N [lemma=re\"кінь\\\\|гість\"] }\nwithout { N.form = N.lemma }",
+  "count": 4,
+  "fnv1a64": "a73ce6709c290610"
+ },
+ "gen-pl-ka-ok": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Plur, Case=Gen, lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|ж\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\|ч\\\\|ш\\\\|щ\\\\|й\\\\|ь\\\\)ка\"] }",
+  "count": 5,
+  "fnv1a64": "f7eb7a587de91a51"
+ },
+ "gen-pl-masculine-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Plur, Case=Gen, lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|ж\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\|ч\\\\|ш\\\\|щ\\\\)\\\\(ь\\\\)?\"] }\nwithout { N [lemma=re\".*\\\\(а\\\\|я\\\\)нин\"] }",
+  "count": 53,
+  "fnv1a64": "ea97db3542996101"
+ },
+ "gen-pl-masculine-short-y": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Plur, Case=Gen, lemma=re\".*й\"] }\nwithout { N [lemma=re\".*ий\"] }",
+  "count": 3,
+  "fnv1a64": "b48ffc7d2e111a84"
+ },
+ "gen-pl-neuter-e-mixed": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Plur, Case=Gen, lemma=re\".*\\\\(ж\\\\|ч\\\\|ш\\\\|щ\\\\)е\"] }",
+  "count": 6,
+  "fnv1a64": "a186cbc38119f27c"
+ },
+ "gen-pl-neuter-nnya": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Plur, Case=Gen, lemma=re\".*ння\"] }",
+  "count": 4,
+  "fnv1a64": "eda11520a82c56a8"
+ },
+ "gen-pl-neuter-o-zero": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Plur, Case=Gen, lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|ж\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\|ч\\\\|ш\\\\|щ\\\\)о\"] }\nwithout { N [lemma=\"око\"] }",
+  "count": 11,
+  "fnv1a64": "e1a5e7169fe80b12"
+ },
+ "gen-pl-neuter-tse": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Plur, Case=Gen, lemma=re\".*це\"] }",
+  "count": 3,
+  "fnv1a64": "7f9eb85976b977ad"
+ },
+ "gen-pl-ya-after-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Plur, Case=Gen, lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|ж\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\|ч\\\\|ш\\\\|щ\\\\)я\"] }\nwithout { N [lemma=re\"стаття\\\\|свиня\"] }",
+  "count": 8,
+  "fnv1a64": "8da00c81260acda9"
+ },
+ "gen-pl-ya-after-vowel": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Plur, Case=Gen, lemma=re\".*\\\\(а\\\\|е\\\\|є\\\\|и\\\\|і\\\\|ї\\\\|о\\\\|у\\\\|ю\\\\|я\\\\)я\"] }",
+  "count": 3,
+  "fnv1a64": "c64651bbefdcb1bd"
+ },
+ "gen-sg-a-hard-stem": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Sing, Case=Gen, lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\)а\"] }",
+  "count": 316,
+  "fnv1a64": "c7e97a82e54bd2f8"
+ },
+ "gen-sg-a-sibilant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Sing, Case=Gen, lemma=re\".*\\\\(ж\\\\|ч\\\\|ш\\\\|щ\\\\)а\"] }",
+  "count": 5,
+  "fnv1a64": "7e291ac6e2dff564"
+ },
+ "gen-sg-feminine-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Sing, Case=Gen, lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\|ж\\\\|ч\\\\|ш\\\\|щ\\\\)\\\\(ь\\\\)?\"] }",
+  "count": 37,
+  "fnv1a64": "e5595b04003a82b3"
+ },
+ "gen-sg-masculine-abstract-u": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Gen, lemma=\n  \"абсурд\"|\"авторитет\"|\"автостоп\"|\"ажіотаж\"|\"акт\"|\"аналіз\"|\"анекдот\"|\"апогей\"|\"арешт\"|\"баланс\"|\"бенкет\"|\"блиск\"|\n  \"большевизм\"|\"борг\"|\"брак\"|\"бронхіт\"|\"брязкіт\"|\"бунт\"|\"бюджет\"|\"біг\"|\"бізнес\"|\"біогенез\"|\"варіант\"|\"вереск\"|\n  \"вжиток\"|\"вибух\"|\"вибір\"|\"вивіз\"|\"вигляд\"|\"вигук\"|\"вид\"|\"видобуток\"|\"виклад\"|\"виклик\"|\"викуп\"|\"вилов\"|\n  \"виняток\"|\"випадок\"|\"випуск\"|\"вираз\"|\"вирок\"|\"вислів\"|\"висновок\"|\"виступ\"|\"виторг\"|\"вихід\"|\"вишкіл\"|\"вияв\"|\n  \"виїзд\"|\"вклад\"|\"внесок\"|\"вплив\"|\"вступ\"|\"вчинок\"|\"від'їзд\"|\"від’їзд\"|\"відблиск\"|\"відвід\"|\"відгомін\"|\"віддих\"|\n  \"відлік\"|\"відпочинок\"|\"відступ\"|\"відтінок\"|\"відхід\"|\"візит\"|\"вік\"|\"галас\"|\"гамір\"|\"гармидер\"|\"геноцид\"|\n  \"гепатит\"|\"глузд\"|\"глум\"|\"гнів\"|\"гніт\"|\"голод\"|\"голокост\"|\"голос\"|\"гомін\"|\"гонор\"|\"грип\"|\"гук\"|\"гул\"|\"гумор\"|\n  \"гуркіт\"|\"гітлеризм\"|\"декрет\"|\"держбюджет\"|\"деспотизм\"|\"дефіцит\"|\"дизайн\"|\"дискомфорт\"|\"дискурс\"|\"дисонанс\"|\n  \"догляд\"|\"договір\"|\"дозвіл\"|\"доказ\"|\"докір\"|\"донос\"|\"допит\"|\"досвід\"|\"дослід\"|\"достаток\"|\"доступ\"|\"дотеп\"|\n  \"дотик\"|\"доход\"|\"дохід\"|\"дрож\"|\"друк\"|\"дух\"|\"екзамен\"|\"експеримент\"|\"експорт\"|\"епізод\"|\"етап\"|\"ефект\"|\"жанр\"|\n  \"жар\"|\"жарт\"|\"жах\"|\"жест\"|\"живопис\"|\"з'їзд\"|\"з’їзд\"|\"забобон\"|\"забіг\"|\"загул\"|\"задум\"|\"закон\"|\"залп\"|\"замах\"|\n  \"замір\"|\"запал\"|\"запас\"|\"запах\"|\"заповіт\"|\"запуск\"|\"заробіток\"|\"засіб\"|\"захват\"|\"захист\"|\"збір\"|\"зв'язок\"|\n  \"зв’язок\"|\"зворот\"|\"звук\"|\"звукозапис\"|\"звіт\"|\"здогад\"|\"зиск\"|\"злом\"|\"злочин\"|\"зміст\"|\"зойк\"|\"зріст\"|\"зір\"|\n  \"капітал\"|\"капіталізм\"|\"карнавал\"|\"клекіт\"|\"клич\"|\"клопіт\"|\"клік\"|\"клімат\"|\"код\"|\"кодекс\"|\"комплімент\"|\n  \"комунізм\"|\"комфорт\"|\"конкурс\"|\"контекст\"|\"контент\"|\"контракт\"|\"концерт\"|\"кошт\"|\"кредит\"|\"кретинізм\"|\"крик\"|\n  \"крок\"|\"кураж\"|\"курс\"|\"лад\"|\"лемент\"|\"ляк\"|\"лібералізм\"|\"магнетизм\"|\"марксизм\"|\"матч\"|\"мах\"|\"меморандум\"|\n  \"метод\"|\"метраж\"|\"мир\"|\"модернізм\"|\"момент\"|\"моніторинг\"|\"мор\"|\"морок\"|\"мотив\"|\"мінімум\"|\"набір\"|\"нагляд\"|\n  \"наказ\"|\"наклеп\"|\"налив\"|\"намір\"|\"напад\"|\"напрям\"|\"напрямок\"|\"напівсон\"|\"наслідок\"|\"наступ\"|\"натиск\"|\"натяк\"|\n  \"націоналізм\"|\"неоліт\"|\"норов\"|\"нюх\"|\"облік\"|\"обман\"|\"обмін\"|\"обов'язок\"|\"обов’язок\"|\"образ\"|\"обряд\"|\"обстріл\"|\n  \"обсяг\"|\"обшук\"|\"огляд\"|\"онанізм\"|\"опис\"|\"оптимізм\"|\"опір\"|\"оргазм\"|\"острах\"|\"патріотизм\"|\"перебіг\"|\n  \"переворот\"|\"перегляд\"|\"переказ\"|\"переклад\"|\"переляк\"|\"переполох\"|\"перепочинок\"|\"перетин\"|\"перехід\"|\"період\"|\n  \"план\"|\"плач\"|\"побут\"|\"поворот\"|\"погляд\"|\"податок\"|\"подвиг\"|\"подив\"|\"подих\"|\"поділ\"|\"пожиток\"|\"показ\"|\"поклик\"|\n  \"поклін\"|\"полон\"|\"помах\"|\"помисел\"|\"порив\"|\"порух\"|\"порядок\"|\"порятунок\"|\"послух\"|\"поспіх\"|\"постріл\"|\"поступ\"|\n  \"потік\"|\"похорон\"|\"похід\"|\"поцілунок\"|\"початок\"|\"пошук\"|\"прибуток\"|\"привід\"|\"привіт\"|\"прийом\"|\"приклад\"|\n  \"принцип\"|\"приріст\"|\"приступ\"|\"присуд\"|\"притиск\"|\"прихід\"|\"приїзд\"|\"пробіг\"|\"прогрес\"|\"продаж\"|\"проект\"|\n  \"проекціонізм\"|\"прокат\"|\"протест\"|\"протяг\"|\"процес\"|\"пункт\"|\"пуск\"|\"півсон\"|\"підпункт\"|\"підрив\"|\"підряд\"|\n  \"підхід\"|\"піст\"|\"ранг\"|\"рахунок\"|\"реалізм\"|\"рев\"|\"регіт\"|\"режим\"|\"резерв\"|\"результат\"|\"рейд\"|\"рейс\"|\"рельєф\"|\n  \"реліз\"|\"ремонт\"|\"репортаж\"|\"ресурс\"|\"ризик\"|\"ритм\"|\"розбрат\"|\"розвал\"|\"розвиток\"|\"розгляд\"|\"розголос\"|\n  \"розгін\"|\"роздум\"|\"розквіт\"|\"розкол\"|\"розмах\"|\"розмір\"|\"розпач\"|\"розрахунок\"|\"розстріл\"|\"розум\"|\"рок\"|\n  \"романтизм\"|\"рух\"|\"рятунок\"|\"різновид\"|\"ріст\"|\"саботаж\"|\"саморозвиток\"|\"сан\"|\"свист\"|\"світогляд\"|\"сеанс\"|\n  \"сезон\"|\"секрет\"|\"секс\"|\"сенс\"|\"сепаратизм\"|\"сигнал\"|\"символ\"|\"синтез\"|\"сказ\"|\"скандал\"|\"склад\"|\"скрип\"|\"слух\"|\n  \"смак\"|\"сморід\"|\"смуток\"|\"сміх\"|\"снігопад\"|\"сон\"|\"союз\"|\"сором\"|\"сорт\"|\"соціалізм\"|\"спалах\"|\"спогад\"|\"спомин\"|\n  \"спосіб\"|\"спочинок\"|\"спротив\"|\"спуск\"|\"спів\"|\"стан\"|\"старт\"|\"статус\"|\"статут\"|\"стиск\"|\"стогін\"|\"стосунок\"|\n  \"страх\"|\"строк\"|\"стук\"|\"стукіт\"|\"суверенітет\"|\"сум\"|\"сумнів\"|\"супровід\"|\"такт\"|\"талан\"|\"талант\"|\"темп\"|\n  \"термін\"|\"терор\"|\"тероризм\"|\"тип\"|\"тиск\"|\"титул\"|\"тиф\"|\"толк\"|\"тон\"|\"торг\"|\"транс\"|\"тріск\"|\"тупіт\"|\"туризм\"|\n  \"турнір\"|\"удар\"|\"указ\"|\"умисел\"|\"упадок\"|\"урок\"|\"усміх\"|\"успіх\"|\"факт\"|\"фах\"|\"фашизм\"|\"фемінізм\"|\"флешмоб\"|\n  \"флірт\"|\"формат\"|\"форум\"|\"фотоефект\"|\"хаос\"|\"характер\"|\"хист\"|\"холод\"|\"хід\"|\"цілунок\"|\"час\"|\"чемпіонат\"|\"чин\"|\n  \"шал\"|\"шелест\"|\"шепіт\"|\"шлюб\"|\"шовінізм\"|\"штурм\"|\"шум\"|\"ідеал\"|\"ідеалізм\"|\"імперіалізм\"|\"імпорт\"|\"інстинкт\"|\n  \"інтервал\"|\"інтерес\"|\"іслам\"|\"іспит\"|\"ґатунок\"|\"ґвалт\"] }",
+  "count": 30,
+  "fnv1a64": "87ee378a24afd1c9"
+ },
+ "gen-sg-masculine-en": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Gen, lemma=re\".*ень\"] }",
+  "count": 11,
+  "fnv1a64": "9879b0555511b314"
+ },
+ "gen-sg-masculine-ets": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Gen, lemma=re\".*ець\"] }",
+  "count": 6,
+  "fnv1a64": "0996992e497caa0f"
+ },
+ "gen-sg-masculine-material-u": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Gen, lemma=\n  \"азот\"|\"асфальт\"|\"бензин\"|\"бетон\"|\"борщ\"|\"бруд\"|\"брухт\"|\"бульйон\"|\"бурштин\"|\"вапняк\"|\"віск\"|\"газ\"|\"гас\"|\n  \"горох\"|\"граніт\"|\"грунт\"|\"гіпс\"|\"дим\"|\"драп\"|\"жир\"|\"йогурт\"|\"капрон\"|\"картон\"|\"кварц\"|\"квас\"|\"кефір\"|\n  \"комбікорм\"|\"коньяк\"|\"корм\"|\"крем\"|\"кріп\"|\"кумис\"|\"ладан\"|\"лак\"|\"лимонад\"|\"льон\"|\"лінолеум\"|\"мак\"|\"мармелад\"|\n  \"мармур\"|\"мед\"|\"метал\"|\"мох\"|\"мул\"|\"нейлон\"|\"оксамит\"|\"оцет\"|\"папір\"|\"пергамент\"|\"пил\"|\"пластик\"|\"плов\"|\n  \"попіл\"|\"порох\"|\"пух\"|\"пісок\"|\"піт\"|\"рис\"|\"саман\"|\"самогон\"|\"сир\"|\"сироп\"|\"сніг\"|\"спирт\"|\"суп\"|\"сік\"|\"тальк\"|\n  \"торф\"|\"трикотаж\"|\"тютюн\"|\"фетр\"|\"фосфор\"|\"хмиз\"|\"хрін\"|\"цемент\"|\"цинк\"|\"цукор\"|\"чавун\"|\"часник\"|\"шифер\"|\n  \"шлак\"|\"шовк\"|\"шоколад\"|\"ґрунт\"] }",
+  "count": 14,
+  "fnv1a64": "fdd2508ef7b7b1bf"
+ },
+ "gen-sg-masculine-object-a": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Gen, lemma=\n  \"автобус\"|\"автомат\"|\"апарат\"|\"аркан\"|\"аркуш\"|\"атестат\"|\"багнет\"|\"банкомат\"|\"барабан\"|\"батіг\"|\"баян\"|\"бланк\"|\n  \"брус\"|\"бублик\"|\"бубон\"|\"будяк\"|\"бук\"|\"букет\"|\"бумеранг\"|\"бур\"|\"бутон\"|\"білет\"|\"в'яз\"|\"в’яз\"|\n  \"вагон\"|\"вареник\"|\"васильок\"|\"водотяг\"|\"возик\"|\"вузлик\"|\"вузол\"|\"вулик\"|\"вусик\"|\"віз\"|\"візок\"|\"віник\"|\"вінок\"|\n  \"віночок\"|\"вітряк\"|\"гак\"|\"гарбуз\"|\"гачок\"|\"гвинт\"|\"генератор\"|\"глек\"|\"глечик\"|\"годинник\"|\"горщик\"|\"горіх\"|\n  \"гостинчик\"|\"гранат\"|\"графин\"|\"гриб\"|\"гріш\"|\"гудок\"|\"дарунок\"|\"дванадцятитомник\"|\"двигун\"|\"девайс\"|\"дзвоник\"|\n  \"дзьоб\"|\"диван\"|\"диск\"|\"довідник\"|\"документ\"|\"дуб\"|\"дукат\"|\"діамант\"|\"екран\"|\"електродвигун\"|\n  \"живіт\"|\"жмут\"|\"жупан\"|\"закаблук\"|\"заступ\"|\"засув\"|\"значок\"|\"зошит\"|\"зуб\"|\"кавун\"|\"казан\"|\"казанок\"|\"канчук\"|\n  \"капелюх\"|\"каптан\"|\"карабін\"|\"карк\"|\"картуз\"|\"кашкет\"|\"каштан\"|\"квиток\"|\"келих\"|\"келішок\"|\"килим\"|\"кинджал\"|\n  \"кисет\"|\"клаптик\"|\"клин\"|\"клубок\"|\"клунок\"|\"ключ\"|\"клітор\"|\"книш\"|\"кожух\"|\"кожушок\"|\"колосок\"|\"комин\"|\n  \"комп'ютер\"|\"комп’ютер\"|\"комір\"|\"конверт\"|\"корж\"|\"корч\"|\"костур\"|\"костюм\"|\"кошик\"|\"кубок\"|\"кулак\"|\"кулемет\"|\n  \"кунтуш\"|\"кусок\"|\"кізяк\"|\"кілок\"|\"кінчик\"|\"лавр\"|\"ланцюг\"|\"ланцюжок\"|\"листок\"|\"листочок\"|\"лоб\"|\"літак\"|\n  \"ліхтарик\"|\"м'яз\"|\"м’яз\"|\"м'яч\"|\"м’яч\"|\"малюнок\"|\"матрац\"|\"маяк\"|\"меч\"|\"мисник\"|\"молот\"|\"молоток\"|\"мотор\"|\n  \"мотоцикл\"|\"мотузок\"|\"мундир\"|\"мушкет\"|\"міх\"|\"мішечок\"|\"мішок\"|\"наган\"|\"наплечник\"|\"нерв\"|\"ножик\"|\"носик\"|\n  \"ніж\"|\"ніс\"|\"обруч\"|\"огірок\"|\"одвірок\"|\"окуляр\"|\"орден\"|\"ослін\"|\"осокір\"|\"очіпок\"|\"п'ятак\"|\"п’ятак\"|\"пакет\"|\n  \"пакунок\"|\"пальчик\"|\"пам'ятник\"|\"пам’ятник\"|\"панцир\"|\"паровоз\"|\"пароплав\"|\"парус\"|\"пасок\"|\"паспорт\"|\n  \"патрон\"|\"пеньок\"|\"персик\"|\"пиріг\"|\"пиріжок\"|\"плакат\"|\"плащ\"|\"плуг\"|\"повід\"|\"погон\"|\"подарунок\"|\"портрет\"|\n  \"потяг\"|\"поштомат\"|\"пояс\"|\"поїзд\"|\"прапор\"|\"предмет\"|\"приймач\"|\"принтер\"|\"прут\"|\"пупик\"|\"путівник\"|\"пучок\"|\n  \"піддон\"|\"піджак\"|\"підручник\"|\"пістолет\"|\"револьвер\"|\"ридван\"|\"рогач\"|\"рот\"|\"рукав\"|\"рундук\"|\"рушник\"|\"ріжок\"|\n  \"сагайдак\"|\"самовар\"|\"сателіт\"|\"светр\"|\"серп\"|\"словник\"|\"смартфон\"|\"смолоскип\"|\"снаряд\"|\"сніп\"|\"сонар\"|\"спис\"|\n  \"стакан\"|\"стенд\"|\"стовбур\"|\"стовп\"|\"столик\"|\"стяг\"|\"стіжок\"|\"сірник\"|\"танк\"|\"тапчан\"|\"таран\"|\"телескоп\"|\n  \"трактор\"|\"транзистор\"|\"тюрбан\"|\"уламок\"|\"халат\"|\"хвостик\"|\"хвіст\"|\"холодильник\"|\"хрест\"|\"хрестик\"|\"цвях\"|\n  \"ціп\"|\"ціпок\"|\"чек\"|\"чемодан\"|\"черевик\"|\"черевичок\"|\"череп\"|\"черепок\"|\"чобіт\"|\"чобіток\"|\"човен\"|\"човник\"|\"чуб\"|\n  \"шланг\"|\"шмат\"|\"шматок\"|\"шматочок\"|\"шнур\"|\"шнурок\"|\"шолом\"|\"щит\"|\"щоденник\"|\"явір\"|\"язик\"|\"ящик\"|\"ізолятор\"|\n  \"ґудзик\"] }\nwithout { N [Animacy=Anim] }",
+  "count": 11,
+  "fnv1a64": "0218f52cee76073e"
+ },
+ "gen-sg-masculine-person-a": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Animacy=Anim, Number=Sing, Case=Gen, lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\|ж\\\\|ч\\\\|ш\\\\|щ\\\\)\"] }\nwithout { N [lemma=re\".*ар\"] }",
+  "count": 25,
+  "fnv1a64": "599234a19f85ce68"
+ },
+ "gen-sg-masculine-place-u": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Gen, lemma=\n  \"аеропорт\"|\"базар\"|\"байрак\"|\"банк\"|\"бар\"|\"бор\"|\"брід\"|\"будинок\"|\"бульвар\"|\"вигін\"|\"вокзал\"|\"всесвіт\"|\"город\"|\n  \"гуртожиток\"|\"дім\"|\"завод\"|\"зал\"|\"кабінет\"|\"кар'єр\"|\"кар’єр\"|\"квартал\"|\"клуб\"|\"колгосп\"|\"континент\"|\"кордон\"|\n  \"коридор\"|\"космос\"|\"костел\"|\"костьол\"|\"лан\"|\"лиман\"|\"луг\"|\"льох\"|\"ліс\"|\"лісостеп\"|\"магазин\"|\"майдан\"|\"маєток\"|\n  \"океан\"|\"окоп\"|\"округ\"|\"острог\"|\"офіс\"|\"палац\"|\"пансіон\"|\"парк\"|\"перон\"|\"плац\"|\"поверх\"|\"повіт\"|\"полігон\"|\n  \"порт\"|\"притулок\"|\"простір\"|\"підвал\"|\"радгосп\"|\"район\"|\"регіон\"|\"ресторан\"|\"ринок\"|\"сад\"|\"салон\"|\"світ\"|\n  \"собор\"|\"став\"|\"степ\"|\"суд\"|\"схил\"|\"табір\"|\"театр\"|\"тротуар\"|\"туалет\"|\"тік\"|\"узвіз\"|\"університет\"|\"храм\"|\"штаб\"|\"центр\"|\n  \"цех\"|\"яр\"|\"інститут\"|\"ґанок\"] }",
+  "count": 40,
+  "fnv1a64": "ed16a4d27c73ca6c"
+ },
+ "gen-sg-masculine-soft-person-ya": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Animacy=Anim, Number=Sing, Case=Gen, lemma=re\".*ь\"] }\nwithout { N [lemma=re\".*\\\\(ець\\\\|ень\\\\)\"] }",
+  "count": 6,
+  "fnv1a64": "51916d9db6fa6880"
+ },
+ "gen-sg-masculine-weather-u": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Gen, lemma=\"дощ\"|\"туман\"|\"грім\"|\"мороз\"|\"вітер\"|\"вихор\"|\"град\"] }",
+  "count": 10,
+  "fnv1a64": "67a714eb540c10de"
+ },
+ "gen-sg-masculine-y-thing-yu": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Animacy=Inan, Number=Sing, Case=Gen, lemma=re\".*й\"] }",
+  "count": 10,
+  "fnv1a64": "792d2e2878aef2d0"
+ },
+ "gen-sg-neuter-e-sibilant": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Gen, lemma=re\".*\\\\(ж\\\\|ч\\\\|ш\\\\|щ\\\\)е\"] }",
+  "count": 6,
+  "fnv1a64": "7d0ec666f5c7a6d8"
+ },
+ "gen-sg-neuter-e": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Gen, lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\)е\"] }",
+  "count": 13,
+  "fnv1a64": "d4db60093c16e253"
+ },
+ "gen-sg-neuter-o": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Gen, lemma=re\".*о\"] }",
+  "count": 106,
+  "fnv1a64": "1187d4183c9fd824"
+ },
+ "gen-sg-neuter-ya-unchanged": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Gen, lemma=re\".*\\\\(\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\|ж\\\\|ч\\\\|ш\\\\|щ\\\\)\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\|ж\\\\|ч\\\\|ш\\\\|щ\\\\)\\\\|'\\\\|’\\\\)я\"] }",
+  "count": 26,
+  "fnv1a64": "4566287a5acd8891"
+ },
+ "gen-sg-ya-after-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Sing, Case=Gen, lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\|ж\\\\|ч\\\\|ш\\\\|щ\\\\)я\"] }",
+  "count": 26,
+  "fnv1a64": "2a58983bf336ee57"
+ },
+ "gen-sg-ya-after-vowel": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Sing, Case=Gen, lemma=re\".*\\\\(а\\\\|е\\\\|є\\\\|и\\\\|і\\\\|ї\\\\|о\\\\|у\\\\|ю\\\\|я\\\\|'\\\\|’\\\\)я\"] }",
+  "count": 7,
+  "fnv1a64": "4eadfa2686c68bb8"
+ },
+ "gen-pl-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Gen, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 7,
+  "fnv1a64": "ae38d6cc3c3f19f6"
+ },
+ "gen-pl-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Gen, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 4,
+  "fnv1a64": "1c7eeb1d65e5870e"
+ },
+ "gen-pl-toi": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Gen, lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "20b701f4d750ffad"
+ },
+ "gen-pl-tsei": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Gen, lemma=\"цей\"] }",
+  "count": 3,
+  "fnv1a64": "09038490341b4435"
+ },
+ "gen-pl-uves": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Gen, lemma=\"увесь\"] }",
+  "count": 5,
+  "fnv1a64": "2ba7dbbb89e71de2"
+ },
+ "gen-pl-ves": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Gen, lemma=\"весь\"] }",
+  "count": 6,
+  "fnv1a64": "6ca4d0db5eaf7dcf"
+ },
+ "gen-sg-feminine-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Gen, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 11,
+  "fnv1a64": "fdcb53aa6c9145b3"
+ },
+ "gen-sg-feminine-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Gen, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 9,
+  "fnv1a64": "98589783e66b81f2"
+ },
+ "gen-sg-feminine-toi": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Gen, lemma=\"той\"] }",
+  "count": 5,
+  "fnv1a64": "be3e43d1ecb0b76f"
+ },
+ "gen-sg-feminine-tsei": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Gen, lemma=\"цей\"] }",
+  "count": 15,
+  "fnv1a64": "26ed5002cb4eaed9"
+ },
+ "gen-sg-feminine-uves": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Gen, lemma=\"увесь\"] }",
+  "count": 4,
+  "fnv1a64": "80e96b7e18ebe54f"
+ },
+ "gen-sg-feminine-ves": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Gen, lemma=\"весь\"] }",
+  "count": 5,
+  "fnv1a64": "406f1d2844d246de"
+ },
+ "gen-sg-feminine-yakyis": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Gen, lemma=\"якийсь\"|\"котрийсь\"] }",
+  "count": 3,
+  "fnv1a64": "795e3d1d5621cf77"
+ },
+ "gen-sg-masculine-neuter-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Gen, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 5,
+  "fnv1a64": "5b3123c4288e49c1"
+ },
+ "gen-sg-masculine-neuter-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Gen, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 15,
+  "fnv1a64": "c36c5fb70a83da33"
+ },
+ "gen-sg-masculine-neuter-toi": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Gen, lemma=\"той\"] }",
+  "count": 9,
+  "fnv1a64": "51ed7a204220328e"
+ },
+ "gen-sg-masculine-neuter-tsei": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Gen, lemma=\"цей\"] }",
+  "count": 13,
+  "fnv1a64": "8cd9aaa544d6131d"
+ },
+ "gen-sg-masculine-neuter-uves": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Gen, lemma=\"увесь\"] }",
+  "count": 3,
+  "fnv1a64": "4335f9c494f39425"
+ },
+ "gen-sg-masculine-neuter-ves": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Gen, lemma=\"весь\"] }",
+  "count": 3,
+  "fnv1a64": "544bcc0ca4d04f07"
+ },
+ "gen-sg-masculine-neuter-yakyis": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Gen, lemma=\"якийсь\"|\"котрийсь\"] }",
+  "count": 3,
+  "fnv1a64": "1653418ae4866da4"
+ },
+ "gen-prep-bez": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"без\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 9,
+  "fnv1a64": "906bf208d5352777"
+ },
+ "gen-prep-bilya": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"біля\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 113,
+  "fnv1a64": "a35d984fb33dfa5c"
+ },
+ "gen-prep-dlya": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"для\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 17,
+  "fnv1a64": "db287a2a69128923"
+ },
+ "gen-prep-do": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"до\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 161,
+  "fnv1a64": "ce519f7d65532cfb"
+ },
+ "gen-prep-krim": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"крім\"|\"окрім\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "7f67283d5e408e36"
+ },
+ "gen-prep-pislya": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"після\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 30,
+  "fnv1a64": "6b6e6d635ccee755"
+ },
+ "gen-prep-protiahom": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"протягом\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "c3dde74613a6652b"
+ },
+ "gen-prep-proty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"проти\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 5,
+  "fnv1a64": "f567b23fc0c44adf"
+ },
+ "gen-prep-sered": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"серед\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 4,
+  "fnv1a64": "ed927a39db7e6553"
+ },
+ "gen-prep-u-person": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"у\"|\"в\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N [Animacy=Inan] }\nwithout { N -[nummod|nummod:gov]-> M }",
+  "count": 120,
+  "fnv1a64": "f680dce4bdd2c653"
+ },
+ "gen-prep-vid": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"від\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 52,
+  "fnv1a64": "fb32f068cc981b78"
+ },
+ "gen-prep-z": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"з\"|\"із\"|\"зі\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 101,
+  "fnv1a64": "854d43c13b47cf03"
+ },
+ "gen-prep-zamist": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP, lemma=\"замість\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "300c4f3ebe6294f4"
+ },
+ "gen-khto-koho": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"хто\"] }",
+  "count": 3,
+  "fnv1a64": "c1221819fc869b33"
+ },
+ "gen-khtos-kohos": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"хтось\"] }",
+  "count": 3,
+  "fnv1a64": "57249d8ca32762e8"
+ },
+ "gen-my-nas": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"ми\"] }",
+  "count": 45,
+  "fnv1a64": "9630778f080e68da"
+ },
+ "gen-n-after-preposition": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"він\"|\"вона\"|\"воно\"|\"вони\", form=re\"н.*\"]; N -[case]-> P }",
+  "count": 44,
+  "fnv1a64": "6d30c20208535040"
+ },
+ "gen-nikhto-nikoho": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"ніхто\"] }",
+  "count": 5,
+  "fnv1a64": "5934d7c324605edc"
+ },
+ "gen-nishcho-nichoho": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"ніщо\"] }",
+  "count": 22,
+  "fnv1a64": "cc9dc9325b7561ba"
+ },
+ "gen-sebe": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"себе\"] }",
+  "count": 5,
+  "fnv1a64": "7dd6d996c4012eda"
+ },
+ "gen-shcho-choho": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"що\"] }",
+  "count": 7,
+  "fnv1a64": "55e9bb64c88430dd"
+ },
+ "gen-shchos-chohos": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"щось\"] }",
+  "count": 3,
+  "fnv1a64": "7ae95a66a0ccbda3"
+ },
+ "gen-te-toho": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"те\"] }",
+  "count": 3,
+  "fnv1a64": "68ea49457ea793f5"
+ },
+ "gen-tse-tsoho": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"це\"] }",
+  "count": 7,
+  "fnv1a64": "aaf1a012ee1dfffe"
+ },
+ "gen-ty-tebe": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"ти\"] }",
+  "count": 11,
+  "fnv1a64": "93f16e3858bbbc24"
+ },
+ "gen-vin-vono-yoho": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"він\"|\"воно\"] }\nwithout { N -[case]-> P }",
+  "count": 4,
+  "fnv1a64": "6aba392005c74b1d"
+ },
+ "gen-vona-yii": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"вона\"] }\nwithout { N -[case]-> P }",
+  "count": 3,
+  "fnv1a64": "1d0493ee6678e5ca"
+ },
+ "gen-vony-yikh": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"вони\"] }\nwithout { N -[case]-> P }",
+  "count": 3,
+  "fnv1a64": "249fa0248686e820"
+ },
+ "gen-vse-vsoho": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"все\"|\"усе\"] }",
+  "count": 4,
+  "fnv1a64": "879c100795f60f34"
+ },
+ "gen-vy-vas": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"ви\"] }",
+  "count": 7,
+  "fnv1a64": "d51b88775ec30a46"
+ },
+ "gen-ya-mene": {
+  "request": "pattern { N [upos=PRON, Case=Gen, lemma=\"я\"] }",
+  "count": 51,
+  "fnv1a64": "0998fca69f0c4223"
+ },
+ "gen-month-after-day": {
+  "request": "pattern { N [upos=NOUN, Case=Gen, lemma=\"лютий\"|\"квітень\"|\"травень\"|\"червень\"|\"серпень\"|\"вересень\"|\"жовтень\"|\"листопад\"|\"грудень\"]; G -[nmod]-> N; G [upos=ADJ|NUM] }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "c793c924c66d1eeb"
+ },
+ "gen-negated-object": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V -[obj]-> N; V -[advmod]-> NE; NE [lemma=\"не\"] }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov|det:numgov|det:nummod]-> M }\nwithout { V [lemma=\"бути\"|\"немати\"|\"немає\"|\"нема\"|\"боятися\"|\"шукати\"|\"вимагати\"|\"досягати\"|\"досягти\"|\"вистачати\"|\"бракувати\"|\"позбутися\"|\"стосуватися\"|\"уникати\"|\"бажати\"] }",
+  "count": 47,
+  "fnv1a64": "ed251999a9ba4fa3"
+ },
+ "gen-noun-of-noun": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; G -[nmod|conj|flat:name|flat:title]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov|det:numgov|det:nummod]-> M }\nwithout { G [upos<>NOUN|PROPN] }\nwithout { G -[conj|flat:name|flat:title]-> N; G [Case<>Gen] }\nwithout { G -[conj|flat:name|flat:title]-> N; G -[case]-> C }\nwithout { G -[conj|flat:name|flat:title]-> N; F -[1<>nmod, !enhanced]-> G }\nwithout { G -[conj|flat:name|flat:title]-> N; F -[nmod]-> G; F [upos<>NOUN|PROPN] }",
+  "count": 105,
+  "fnv1a64": "68d3b19f679e93d8"
+ },
+ "gen-quantity-words": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; N -[det:numgov|det:nummod|advmod|nummod:gov|nummod]-> Q; Q [lemma=\"багато\"|\"мало\"|\"кілька\"|\"декілька\"|\"скільки\"|\"стільки\"|\"чимало\"|\"небагато\"|\"трохи\"|\"більше\"|\"менше\"|\"найбільше\"|\"найменше\"|\"достатньо\"|\"досить\"] }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A; A [lemma<>\"багато\"|\"мало\"|\"кілька\"|\"декілька\"|\"скільки\"|\"стільки\"|\"чимало\"|\"небагато\"|\"трохи\"|\"більше\"|\"менше\"|\"найбільше\"|\"найменше\"|\"достатньо\"|\"досить\"] }",
+  "count": 49,
+  "fnv1a64": "a00050f984e58811"
+ },
+ "gen-verb-bazhaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"бажати\"|\"побажати\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 4,
+  "fnv1a64": "8fcb5c2b38193f53"
+ },
+ "gen-verb-boyatysia": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"боятися\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 9,
+  "fnv1a64": "e81cbbca86d7628a"
+ },
+ "gen-verb-chekaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"чекати\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 4,
+  "fnv1a64": "aa12a4bf81fd25d2"
+ },
+ "gen-verb-dosiahty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"досягти\"|\"досягнути\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 3,
+  "fnv1a64": "e208562206def9c2"
+ },
+ "gen-verb-navchytysia": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"навчитися\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 3,
+  "fnv1a64": "b7630bcfaccea0b9"
+ },
+ "gen-verb-nemaye": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"немає\"|\"нема\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 7,
+  "fnv1a64": "49cef18fae1f3771"
+ },
+ "gen-verb-potrebuvaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"потребувати\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 3,
+  "fnv1a64": "c9c27f628cabfc0e"
+ },
+ "gen-verb-pozbutysia": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"позбутися\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 3,
+  "fnv1a64": "53c1897be06b7543"
+ },
+ "gen-verb-prosyty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"просити\"|\"попросити\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 6,
+  "fnv1a64": "2cd3492eaa277e45"
+ },
+ "gen-verb-shukaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"шукати\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 3,
+  "fnv1a64": "9b58f53e223c0346"
+ },
+ "gen-verb-stosuvatysia": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"стосуватися\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 3,
+  "fnv1a64": "df15ccc74f6cad52"
+ },
+ "gen-verb-torkatysia": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"торкатися\"|\"торкнутися\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 4,
+  "fnv1a64": "9ada7338675c6fba"
+ },
+ "gen-verb-unykaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"уникати\"|\"уникнути\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 3,
+  "fnv1a64": "6d0871237b193bcf"
+ },
+ "gen-verb-vymahaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB, lemma=\"вимагати\"]; V -[obj|iobj|obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nummod|nummod:gov]-> M }\nwithout { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 3,
+  "fnv1a64": "4a3a91d5fb2ee3ee"
+ },
+ "ins-pl-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Number=Plur, Case=Ins, lemma=re\".*ій\"] }",
+  "count": 3,
+  "fnv1a64": "af07c3792dd24120"
+ },
+ "ins-pl-adjective-yi": {
+  "request": "pattern { N [upos=ADJ, Number=Plur, Case=Ins, lemma=re\".*ий\"] }",
+  "count": 6,
+  "fnv1a64": "a37e8d14aeb4c1b0"
+ },
+ "ins-sg-feminine-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Gender=Fem, Number=Sing, Case=Ins, lemma=re\".*ій\"] }",
+  "count": 4,
+  "fnv1a64": "8971c2195e6e6b5a"
+ },
+ "ins-sg-feminine-adjective-yi": {
+  "request": "pattern { N [upos=ADJ, Gender=Fem, Number=Sing, Case=Ins, lemma=re\".*ий\"] }",
+  "count": 25,
+  "fnv1a64": "10d5d69019f3b132"
+ },
+ "ins-sg-masculine-neuter-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Gender=Masc|Neut, Number=Sing, Case=Ins, lemma=re\".*ій\"] }",
+  "count": 5,
+  "fnv1a64": "66bcc817efaaa9e0"
+ },
+ "ins-sg-masculine-neuter-adjective-yi": {
+  "request": "pattern { N [upos=ADJ, Gender=Masc|Neut, Number=Sing, Case=Ins, lemma=re\".*ий\"] }",
+  "count": 35,
+  "fnv1a64": "c4f6f1f12299910e"
+ },
+ "ins-pl-a": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Ins, lemma=re\".*а\"] }",
+  "count": 15,
+  "fnv1a64": "3bda1a9efd8a8a9e"
+ },
+ "ins-pl-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Plur, Case=Ins, lemma=re\".*[бвгґджзклмнпрстфхцчшщ]\"] }",
+  "count": 20,
+  "fnv1a64": "fbcb758093858c8c"
+ },
+ "ins-pl-e": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Plur, Case=Ins, lemma=re\".*е\"] }",
+  "count": 3,
+  "fnv1a64": "813447d435633bd8"
+ },
+ "ins-pl-o": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Plur, Case=Ins, lemma=re\".*о\"] }",
+  "count": 9,
+  "fnv1a64": "45c9bfffa6e191fe"
+ },
+ "ins-pl-soft-sign": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Ins, lemma=re\".*ь\"] }",
+  "count": 5,
+  "fnv1a64": "442f2a84f23352df"
+ },
+ "ins-pl-ya": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Ins, lemma=re\".*я\"] }\nwithout { N [lemma=\"ім'я\"] }",
+  "count": 4,
+  "fnv1a64": "9003ee6ed5f977d3"
+ },
+ "ins-sg-a-hard": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Sing, Case=Ins, lemma=re\".*[бвгґдзклмнпрстфхц]а\"] }",
+  "count": 107,
+  "fnv1a64": "4aaf2c0c15ee7fac"
+ },
+ "ins-sg-a-mixed": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Sing, Case=Ins, lemma=re\".*[жчшщ]а\"] }",
+  "count": 5,
+  "fnv1a64": "2521c41a8cbc3cfd"
+ },
+ "ins-sg-feminine-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Sing, Case=Ins, lemma=re\".*[бвгґджзклмнпрстфхцчшщь]\"] }",
+  "count": 7,
+  "fnv1a64": "a5ea83ffde8b83de"
+ },
+ "ins-sg-masculine-hard": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Ins, lemma=re\".*[бвгґдзклмнпрстфхц]\"] }",
+  "count": 94,
+  "fnv1a64": "cdb0d9c8ca06bbc2"
+ },
+ "ins-sg-masculine-mixed": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Ins, lemma=re\".*[жчшщ]\"] }",
+  "count": 7,
+  "fnv1a64": "eb5f99546ad24589"
+ },
+ "ins-sg-masculine-soft-sign": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Ins, lemma=re\".*ь\"] }",
+  "count": 10,
+  "fnv1a64": "e3facefcb27774a1"
+ },
+ "ins-sg-masculine-y": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Ins, lemma=re\".*й\"] }",
+  "count": 5,
+  "fnv1a64": "04183b4cacb6ecf0"
+ },
+ "ins-sg-neuter-e": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Ins, lemma=re\".*е\"] }",
+  "count": 13,
+  "fnv1a64": "49f31f747d0dc508"
+ },
+ "ins-sg-neuter-o": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Ins, lemma=re\".*о\"] }",
+  "count": 44,
+  "fnv1a64": "8b520feec7036f02"
+ },
+ "ins-sg-neuter-ya": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Ins, lemma=re\".*я\"] }\nwithout { N [lemma=\"ім'я\"] }",
+  "count": 6,
+  "fnv1a64": "0bfe7c811c7ebbd4"
+ },
+ "ins-sg-ya-after-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Sing, Case=Ins, lemma=re\".*[бвгґджзклмнпрстфхцчшщ]я\"] }",
+  "count": 7,
+  "fnv1a64": "038fc8920adb00ba"
+ },
+ "ins-sg-ya-after-vowel": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Sing, Case=Ins, lemma=re\".*[аеєиіїоуюяь'’]я\"] }",
+  "count": 5,
+  "fnv1a64": "9d262f9b66e2fe1e"
+ },
+ "ins-pl-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Ins, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 4,
+  "fnv1a64": "0d963ec47cb9d108"
+ },
+ "ins-pl-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Ins, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 3,
+  "fnv1a64": "164b2566c62b3d45"
+ },
+ "ins-pl-toi": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Ins, lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "cca7a83452e6aa4f"
+ },
+ "ins-pl-tsei": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Ins, lemma=\"цей\"] }",
+  "count": 3,
+  "fnv1a64": "6eb5f23c61de18e2"
+ },
+ "ins-pl-ves": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Ins, lemma=\"весь\"] }",
+  "count": 3,
+  "fnv1a64": "5c0285503166e54d"
+ },
+ "ins-sg-feminine-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Ins, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 3,
+  "fnv1a64": "7f58a10fa8160bec"
+ },
+ "ins-sg-feminine-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Ins, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 3,
+  "fnv1a64": "2d273bdfe4bde080"
+ },
+ "ins-sg-feminine-toi": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Ins, lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "38dc3c8d64cc7df5"
+ },
+ "ins-sg-feminine-tsei": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Ins, lemma=\"цей\"] }",
+  "count": 3,
+  "fnv1a64": "cf1894ec503ceeea"
+ },
+ "ins-sg-feminine-ves": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Ins, lemma=\"весь\"] }",
+  "count": 3,
+  "fnv1a64": "70224c0f31097079"
+ },
+ "ins-sg-masculine-neuter-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Ins, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 3,
+  "fnv1a64": "6b7af11d23fde893"
+ },
+ "ins-sg-masculine-neuter-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Ins, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 3,
+  "fnv1a64": "af97321b0515294d"
+ },
+ "ins-sg-masculine-neuter-toi": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Ins, lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "158df997a9d5a24b"
+ },
+ "ins-sg-masculine-neuter-tsei": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Ins, lemma=\"цей\"] }",
+  "count": 3,
+  "fnv1a64": "96f0125911da3dd7"
+ },
+ "ins-sg-masculine-neuter-ves": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Ins, lemma=\"весь\"] }",
+  "count": 3,
+  "fnv1a64": "c020137e3719c021"
+ },
+ "ins-prep-mizh": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; P [upos=ADP, lemma=\"між\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 7,
+  "fnv1a64": "4ba8fe944d68fa2a"
+ },
+ "ins-prep-nad": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; P [upos=ADP, lemma=\"над\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 46,
+  "fnv1a64": "9882236a9fcd2eed"
+ },
+ "ins-prep-pered": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; P [upos=ADP, lemma=\"перед\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 10,
+  "fnv1a64": "997d5457e9188deb"
+ },
+ "ins-prep-pid": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; P [upos=ADP, lemma=\"під\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 17,
+  "fnv1a64": "854f4daef15a917b"
+ },
+ "ins-prep-z": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; P [upos=ADP, lemma=\"з\"|\"із\"|\"зі\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 96,
+  "fnv1a64": "b5a328d51c6b799f"
+ },
+ "ins-prep-za": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; P [upos=ADP, lemma=\"за\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 54,
+  "fnv1a64": "977cc4e79b8813b6"
+ },
+ "ins-khto-kym": {
+  "request": "pattern { N [upos=PRON, Case=Ins, lemma=\"хто\"] }",
+  "count": 3,
+  "fnv1a64": "1589b1d46ba415f3"
+ },
+ "ins-my-namy": {
+  "request": "pattern { N [upos=PRON, Case=Ins, lemma=\"ми\"] }",
+  "count": 15,
+  "fnv1a64": "723d381ddd854ed0"
+ },
+ "ins-sebe-soboyu": {
+  "request": "pattern { N [upos=PRON, Case=Ins, lemma=\"себе\"] }",
+  "count": 7,
+  "fnv1a64": "10ee22d8ddd68885"
+ },
+ "ins-shcho-chym": {
+  "request": "pattern { N [upos=PRON, Case=Ins, lemma=\"що\"] }",
+  "count": 4,
+  "fnv1a64": "f71ea4bf2af98347"
+ },
+ "ins-ty-toboyu": {
+  "request": "pattern { N [upos=PRON, Case=Ins, lemma=\"ти\"] }",
+  "count": 9,
+  "fnv1a64": "fa28dcc8312766d7"
+ },
+ "ins-vin-vono-nym": {
+  "request": "pattern { N [upos=PRON, Case=Ins, lemma=\"він\"|\"воно\"] }",
+  "count": 5,
+  "fnv1a64": "8fe91b7cf7681bc9"
+ },
+ "ins-vona-neyu": {
+  "request": "pattern { N [upos=PRON, Case=Ins, lemma=\"вона\"] }",
+  "count": 3,
+  "fnv1a64": "a7171d133960acdb"
+ },
+ "ins-vony-nymy": {
+  "request": "pattern { N [upos=PRON, Case=Ins, lemma=\"вони\"] }",
+  "count": 3,
+  "fnv1a64": "3dd734089e541a4d"
+ },
+ "ins-vy-vamy": {
+  "request": "pattern { N [upos=PRON, Case=Ins, lemma=\"ви\"] }",
+  "count": 5,
+  "fnv1a64": "8e52f3270d64c0ba"
+ },
+ "ins-ya-mnoyu": {
+  "request": "pattern { N [upos=PRON, Case=Ins, lemma=\"я\"] }",
+  "count": 10,
+  "fnv1a64": "0de8e0b90c67457d"
+ },
+ "ins-means": {
+  "request": "pattern { N [upos=NOUN, Case=Ins]; V [upos=VERB]; V -[obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\nwithout { V [lemma=\"працювати\"|\"стати\"|\"ставати\"|\"бути\"|\"займатися\"|\"цікавитися\"|\"користуватися\"|\"пахнути\"] }\nwithout { N [lemma=\"поле\"|\"ліс\"|\"парк\"|\"сад\"|\"вулиця\"|\"дорога\"|\"стежка\"|\"шлях\"|\"берег\"|\"коридор\"|\"степ\"|\"луг\"|\"місто\"|\"площа\"|\"сходи\"] }\nwithout { N [lemma=\"рік\"|\"літо\"|\"зима\"|\"весна\"|\"осінь\"|\"ранок\"|\"вечір\"|\"ніч\"|\"день\"|\"тиждень\"|\"місяць\"|\"година\"|\"хвилина\"|\"вік\"|\"століття\"] }",
+  "count": 39,
+  "fnv1a64": "a7d2a27d85bc3071"
+ },
+ "ins-passive-agent": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; V [VerbForm=Part, Voice=Pass]; V -[obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 4,
+  "fnv1a64": "25259301756e1bee"
+ },
+ "ins-route": {
+  "request": "pattern { N [upos=NOUN, Case=Ins]; V [upos=VERB]; V -[obl]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }\npattern { N [lemma=\"поле\"|\"ліс\"|\"парк\"|\"сад\"|\"вулиця\"|\"дорога\"|\"стежка\"|\"шлях\"|\"берег\"|\"коридор\"|\"степ\"|\"луг\"|\"місто\"|\"площа\"|\"сходи\"] }",
+  "count": 12,
+  "fnv1a64": "99cfdfd36baa1c0b"
+ },
+ "ins-verb-buty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; V [upos=VERB|AUX, lemma=\"бути\"]; N -[cop]-> V }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 9,
+  "fnv1a64": "891fce00bd5ecf80"
+ },
+ "ins-verb-keruvaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; V [upos=VERB, lemma=\"керувати\"]; V -[obj|iobj|obl|xcomp]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "f35e430aa3c02f85"
+ },
+ "ins-verb-korystuvatysia": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; V [upos=VERB, lemma=\"користуватися\"]; V -[obj|iobj|obl|xcomp]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "67948fac941063db"
+ },
+ "ins-verb-pratsiuvaty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; V [upos=VERB, lemma=\"працювати\"]; V -[obj|iobj|obl|xcomp]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 4,
+  "fnv1a64": "fcfb44a4412d74a6"
+ },
+ "ins-verb-pyshatysia": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; V [upos=VERB, lemma=\"пишатися\"]; V -[obj|iobj|obl|xcomp]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "f221ebd404aad457"
+ },
+ "ins-verb-staty": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; V [upos=VERB, lemma=\"стати\"|\"ставати\"]; V -[obj|iobj|obl|xcomp]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "dab9239e1a1987ee"
+ },
+ "ins-verb-tsikavytysia": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; V [upos=VERB, lemma=\"цікавитися\"]; V -[obj|iobj|obl|xcomp]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "7d89a251f42e0dbe"
+ },
+ "ins-verb-zaimatysia": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; V [upos=VERB, lemma=\"займатися\"]; V -[obj|iobj|obl|xcomp]-> N }\nwithout { N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 4,
+  "fnv1a64": "bd552dfc92de8392"
+ },
+ "loc-pl-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Number=Plur, Case=Loc, lemma=re\".*ій\"] }",
+  "count": 3,
+  "fnv1a64": "90eaab2525200740"
+ },
+ "loc-pl-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Number=Plur, Case=Loc, lemma=re\".*ий\"] }",
+  "count": 4,
+  "fnv1a64": "107f14979d5861de"
+ },
+ "loc-sg-feminine-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Gender=Fem, Number=Sing, Case=Loc, lemma=re\".*ій\"] }",
+  "count": 3,
+  "fnv1a64": "00c08750f92802df"
+ },
+ "loc-sg-feminine-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Fem, Number=Sing, Case=Loc, lemma=re\".*ий\"] }",
+  "count": 30,
+  "fnv1a64": "fd224b48727064c6"
+ },
+ "loc-sg-masculine-neuter-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Gender=Masc|Neut, Number=Sing, Case=Loc, lemma=re\".*ій\"] }",
+  "count": 3,
+  "fnv1a64": "826c0b8eaeb165d1"
+ },
+ "loc-sg-masculine-neuter-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Masc|Neut, Number=Sing, Case=Loc, lemma=re\".*ий\"] }",
+  "count": 47,
+  "fnv1a64": "57d7c911fc0d0e3e"
+ },
+ "loc-pl-a": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Loc, lemma=re\".*а\"] }",
+  "count": 22,
+  "fnv1a64": "2add068f1ae03d67"
+ },
+ "loc-pl-consonant": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Loc, lemma=re\".*[бвгґджзклмнпрстфхцчшщ]\"] }",
+  "count": 10,
+  "fnv1a64": "75522241e290dbdf"
+ },
+ "loc-pl-o": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Loc, lemma=re\".*о\"] }",
+  "count": 10,
+  "fnv1a64": "8b286b9465d159a1"
+ },
+ "loc-pl-soft-sign": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Loc, lemma=re\".*ь\"] }",
+  "count": 4,
+  "fnv1a64": "925f4ceb6a5cae32"
+ },
+ "loc-pl-ya": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Loc, lemma=re\".*я\"] }",
+  "count": 7,
+  "fnv1a64": "4cd2304c2ba43a51"
+ },
+ "loc-sg-a": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Sing, Case=Loc, lemma=re\".*а\"] }",
+  "count": 174,
+  "fnv1a64": "17f42a4e5b2dc5b2"
+ },
+ "loc-sg-feminine-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Sing, Case=Loc, lemma=re\".*[бвгґджзклмнпрстфхцчшщь]\"] }",
+  "count": 5,
+  "fnv1a64": "db9407d7263b0f6d"
+ },
+ "loc-sg-masculine-hard": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Loc, lemma=re\".*[бвгґджзклмнпрстфхцчшщ]\"] }\nwithout { N [lemma=re\".*ок\"] }",
+  "count": 154,
+  "fnv1a64": "dfc4224b609c5a41"
+ },
+ "loc-sg-masculine-ok": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Loc, lemma=re\".*ок\"] }",
+  "count": 22,
+  "fnv1a64": "fefdd2d375a62e6b"
+ },
+ "loc-sg-masculine-soft": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Loc, lemma=re\".*ь\"] }",
+  "count": 6,
+  "fnv1a64": "6b6610114ded9114"
+ },
+ "loc-sg-masculine-y": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Loc, lemma=re\".*й\"] }",
+  "count": 6,
+  "fnv1a64": "21a241ccd77ab474"
+ },
+ "loc-sg-neuter-e": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Loc, lemma=re\".*е\"] }",
+  "count": 12,
+  "fnv1a64": "af3854d688c02db2"
+ },
+ "loc-sg-neuter-ko": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Loc, lemma=re\".*[кгх]о\"] }",
+  "count": 8,
+  "fnv1a64": "c393441d3cd164c6"
+ },
+ "loc-sg-neuter-o": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Loc, lemma=re\".*[^кгх]о\"] }",
+  "count": 79,
+  "fnv1a64": "8e65b59011aa3f21"
+ },
+ "loc-sg-neuter-ya": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Sing, Case=Loc, lemma=re\".*я\"] }",
+  "count": 9,
+  "fnv1a64": "dd9dbcd1b89dcdf1"
+ },
+ "loc-sg-ya-after-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Sing, Case=Loc, lemma=re\".*[бвгґджзклмнпрстфхцчшщ]я\"] }",
+  "count": 36,
+  "fnv1a64": "1f46bebe75e837da"
+ },
+ "loc-sg-ya-after-vowel": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Sing, Case=Loc, lemma=re\".*[аеєиіїоуюя']я\"] }",
+  "count": 7,
+  "fnv1a64": "726123c90bd2f1ed"
+ },
+ "loc-pl-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Loc, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 3,
+  "fnv1a64": "4353341f8fd73d5c"
+ },
+ "loc-pl-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Loc, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 3,
+  "fnv1a64": "172cf186eecedcef"
+ },
+ "loc-pl-toi": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Loc, lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "db3cc58798941979"
+ },
+ "loc-pl-tsei": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Loc, lemma=\"цей\"] }",
+  "count": 3,
+  "fnv1a64": "213643fe05ee0cdb"
+ },
+ "loc-pl-ves": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Loc, lemma=\"весь\"] }",
+  "count": 3,
+  "fnv1a64": "d3015880ddfd3885"
+ },
+ "loc-sg-feminine-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Loc, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 4,
+  "fnv1a64": "34ee51e98c148ff0"
+ },
+ "loc-sg-feminine-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Loc, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 8,
+  "fnv1a64": "05bbf9af19610d22"
+ },
+ "loc-sg-feminine-toi": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Loc, lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "4e8ae6b7718d00b8"
+ },
+ "loc-sg-feminine-tsei": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Loc, lemma=\"цей\"] }",
+  "count": 9,
+  "fnv1a64": "795a09eaec875a2b"
+ },
+ "loc-sg-feminine-ves": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Loc, lemma=\"весь\"] }",
+  "count": 3,
+  "fnv1a64": "91ac8f4cbd35d429"
+ },
+ "loc-sg-masculine-neuter-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Loc, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 3,
+  "fnv1a64": "e8a8a4c54b7bf3d7"
+ },
+ "loc-sg-masculine-neuter-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Loc, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 9,
+  "fnv1a64": "fba1a0992fb6d8e9"
+ },
+ "loc-sg-masculine-neuter-toi": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Loc, lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "5f97e8c674b0baba"
+ },
+ "loc-sg-masculine-neuter-tsei": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Loc, lemma=\"цей\"] }",
+  "count": 12,
+  "fnv1a64": "942ef1b05fd7c8e8"
+ },
+ "loc-sg-masculine-neuter-ves": {
+  "request": "pattern { N [upos=DET, Gender=Masc|Neut, Number=Sing, Case=Loc, lemma=\"весь\"] }",
+  "count": 5,
+  "fnv1a64": "0e8d6eccb7b29a87"
+ },
+ "loc-khto-komu": {
+  "request": "pattern { N [upos=PRON, Case=Loc, lemma=\"хто\"] }",
+  "count": 3,
+  "fnv1a64": "b9e1c038d7c3ac02"
+ },
+ "loc-my-nas": {
+  "request": "pattern { N [upos=PRON, Case=Loc, lemma=\"ми\"] }",
+  "count": 3,
+  "fnv1a64": "afb37dbe2594d0a1"
+ },
+ "loc-sebe-sobi": {
+  "request": "pattern { N [upos=PRON, Case=Loc, lemma=\"себе\"] }",
+  "count": 3,
+  "fnv1a64": "7ed8eee1a621f47d"
+ },
+ "loc-shcho-chomu": {
+  "request": "pattern { N [upos=PRON, Case=Loc, lemma=\"що\"] }",
+  "count": 3,
+  "fnv1a64": "ee72ab092af1ccd4"
+ },
+ "loc-ty-tobi": {
+  "request": "pattern { N [upos=PRON, Case=Loc, lemma=\"ти\"] }",
+  "count": 3,
+  "fnv1a64": "30880f61a7cb8083"
+ },
+ "loc-vin-vono-nomu": {
+  "request": "pattern { N [upos=PRON, Case=Loc, lemma=\"він\"|\"воно\"] }",
+  "count": 3,
+  "fnv1a64": "826989a63f344c9b"
+ },
+ "loc-vona-nii": {
+  "request": "pattern { N [upos=PRON, Case=Loc, lemma=\"вона\"] }",
+  "count": 3,
+  "fnv1a64": "c7ccff88be5fe238"
+ },
+ "loc-vony-nykh": {
+  "request": "pattern { N [upos=PRON, Case=Loc, lemma=\"вони\"] }",
+  "count": 3,
+  "fnv1a64": "b2ccbbaa208efed8"
+ },
+ "loc-vy-vas": {
+  "request": "pattern { N [upos=PRON, Case=Loc, lemma=\"ви\"] }",
+  "count": 3,
+  "fnv1a64": "f2a723ee6e236568"
+ },
+ "loc-ya-meni": {
+  "request": "pattern { N [upos=PRON, Case=Loc, lemma=\"я\"] }",
+  "count": 3,
+  "fnv1a64": "0997ec0d4b44d5b5"
+ },
+ "loc-na": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Loc]; P [upos=ADP, lemma=\"на\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 178,
+  "fnv1a64": "80cdb8263bfa6515"
+ },
+ "loc-o-ob": {
+  "request": "pattern { N [upos=ADJ, Case=Loc, lemma=\"перший\"|\"другий\"|\"третій\"|\"четвертий\"|\"п'ятий\"|\"шостий\"|\"сьомий\"|\"восьмий\"|\"дев'ятий\"|\"десятий\"|\"одинадцятий\"|\"дванадцятий\"]; P [upos=ADP, lemma=\"о\"|\"об\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 3,
+  "fnv1a64": "d026352cae516d58"
+ },
+ "loc-po": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Loc]; P [upos=ADP, lemma=\"по\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 18,
+  "fnv1a64": "9ef891a45e461d3e"
+ },
+ "loc-pry": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Loc]; P [upos=ADP, lemma=\"при\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 10,
+  "fnv1a64": "43101652197d320a"
+ },
+ "loc-v-u": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Loc]; P [upos=ADP, lemma=\"в\"|\"у\"]; N -[case]-> P }\nwithout { N -[1=amod|det]-> A }",
+  "count": 234,
+  "fnv1a64": "0879c82accc68908"
+ },
+ "nom-pl-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Number=Plur, Case=Nom, lemma=re\".*ій\"] }",
+  "count": 5,
+  "fnv1a64": "d534d524a5b7cef9"
+ },
+ "nom-pl-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Number=Plur, Case=Nom, lemma=re\".*ий\"] }",
+  "count": 83,
+  "fnv1a64": "6e6c67c866cd4c0a"
+ },
+ "nom-sg-feminine-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Gender=Fem, Number=Sing, Case=Nom, lemma=re\".*ій\"] }",
+  "count": 10,
+  "fnv1a64": "27454128c42b6207"
+ },
+ "nom-sg-feminine-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Fem, Number=Sing, Case=Nom, lemma=re\".*ий\"] }",
+  "count": 237,
+  "fnv1a64": "4b1e560ccb1cba03"
+ },
+ "nom-sg-neuter-adjective-iy": {
+  "request": "pattern { N [upos=ADJ, Gender=Neut, Number=Sing, Case=Nom, lemma=re\".*ій\"] }",
+  "count": 4,
+  "fnv1a64": "fa1cce7505aab349"
+ },
+ "nom-sg-neuter-adjective-yi": {
+  "request": "pattern { N [upos=ADJ|DET, Gender=Neut, Number=Sing, Case=Nom, lemma=re\".*ий\"] }",
+  "count": 74,
+  "fnv1a64": "ad0f4249ee7a727b"
+ },
+ "nom-pl-a-hard-stem": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Plur, Case=Nom, lemma=re\".*[бвгґдзклмнпрстфхц]а\"] }",
+  "count": 158,
+  "fnv1a64": "e7fbdb7223c521a5"
+ },
+ "nom-pl-a-mixed-stem": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Plur, Case=Nom, lemma=re\".*\\\\(ж\\\\|ч\\\\|ш\\\\|щ\\\\)а\"] }",
+  "count": 4,
+  "fnv1a64": "b83742064f7ad8b6"
+ },
+ "nom-pl-anyn-yanyn": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Plur, Case=Nom, lemma=re\".*\\\\(а\\\\|я\\\\)нин\"] }",
+  "count": 4,
+  "fnv1a64": "190838476a0c3469"
+ },
+ "nom-pl-feminine-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem, Number=Plur, Case=Nom, lemma=re\".*\\\\(ь\\\\|ж\\\\|ч\\\\|ш\\\\|щ\\\\)\"] }\nwithout { N [lemma=re\"кінь\\\\|гість\"] }\nwithout { N.form = N.lemma }",
+  "count": 4,
+  "fnv1a64": "27dcd2568b508bfe"
+ },
+ "nom-pl-masculine-ar-person": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Plur, Case=Nom, lemma=\"цар\"|\"господар\"|\"писар\"|\"лікар\"|\"лицар\"|\"секретар\"|\"володар\"|\"кобзар\"|\"школяр\"|\"крамар\"|\"косар\"|\"рицар\"|\"шинкар\"|\"кухар\"|\"бондар\"|\"цісар\"|\"шахтар\"|\"знахар\"|\"корчмар\"] }",
+  "count": 4,
+  "fnv1a64": "518f6ace9e26f401"
+ },
+ "nom-pl-masculine-hard-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Plur, Case=Nom, lemma=re\".*[бвгґдзклмнпрстфхц]\"] }\nwithout { N [lemma=re\".*[ая]нин\"] }\nwithout { N [lemma=\"комісар\"|\"гусар\"|\"варвар\"|\"маляр\"] }",
+  "count": 68,
+  "fnv1a64": "4c323ceb7b35b57a"
+ },
+ "nom-pl-masculine-mixed-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Plur, Case=Nom, lemma=re\".*\\\\(ж\\\\|ч\\\\|ш\\\\|щ\\\\)\"] }",
+  "count": 4,
+  "fnv1a64": "1b3b4d02dc2b6b34"
+ },
+ "nom-pl-masculine-o": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Plur, Case=Nom, lemma=re\".*о\"] }",
+  "count": 4,
+  "fnv1a64": "6008bf6f8910e8db"
+ },
+ "nom-pl-masculine-short-y": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Plur, Case=Nom, lemma=re\".*й\"] }\nwithout { N [lemma=re\".*ий\"] }",
+  "count": 3,
+  "fnv1a64": "ff1fee7da37d175a"
+ },
+ "nom-pl-masculine-soft-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Plur, Case=Nom, lemma=re\".*ь\"] }",
+  "count": 23,
+  "fnv1a64": "80fd68ec21650841"
+ },
+ "nom-pl-neuter-e-mixed": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Plur, Case=Nom, lemma=re\".*\\\\(ж\\\\|ч\\\\|ш\\\\|щ\\\\)е\"] }",
+  "count": 3,
+  "fnv1a64": "7500b4f514325670"
+ },
+ "nom-pl-neuter-e-soft": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Plur, Case=Nom, lemma=re\".*\\\\(б\\\\|в\\\\|г\\\\|ґ\\\\|д\\\\|з\\\\|к\\\\|л\\\\|м\\\\|н\\\\|п\\\\|р\\\\|с\\\\|т\\\\|ф\\\\|х\\\\|ц\\\\)е\"] }",
+  "count": 3,
+  "fnv1a64": "a0f1f8fb07705c6f"
+ },
+ "nom-pl-neuter-o": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Plur, Case=Nom, lemma=re\".*о\"] }\nwithout { N [lemma=\"око\"] }\nwithout { N.form = N.lemma }",
+  "count": 8,
+  "fnv1a64": "5852e89796511064"
+ },
+ "nom-pl-neuter-ya-unchanged": {
+  "request": "pattern { N [upos=NOUN, Gender=Neut, Number=Plur, Case=Nom, lemma=re\".*\\\\(бб\\\\|вв\\\\|гг\\\\|ґґ\\\\|дд\\\\|зз\\\\|кк\\\\|лл\\\\|мм\\\\|нн\\\\|пп\\\\|рр\\\\|сс\\\\|тт\\\\|фф\\\\|хх\\\\|цц\\\\|жж\\\\|чч\\\\|шш\\\\|щщ\\\\|'\\\\|’\\\\)я\"] }",
+  "count": 4,
+  "fnv1a64": "33c41321b39c9851"
+ },
+ "nom-pl-ya-after-consonant": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Plur, Case=Nom, lemma=re\".*[бвгґдзклмнпрстфхцжчшщ]я\"] }",
+  "count": 10,
+  "fnv1a64": "312b195f3ad36a47"
+ },
+ "nom-pl-ya-after-vowel": {
+  "request": "pattern { N [upos=NOUN, Gender=Fem|Masc, Number=Plur, Case=Nom, lemma=re\".*\\\\(а\\\\|е\\\\|є\\\\|и\\\\|і\\\\|ї\\\\|о\\\\|у\\\\|ю\\\\|я\\\\|'\\\\|’\\\\)я\"] }",
+  "count": 4,
+  "fnv1a64": "985e7d94574173a8"
+ },
+ "nom-pl-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Nom, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 11,
+  "fnv1a64": "b5fc7159ea47925c"
+ },
+ "nom-pl-nash-vash": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Nom, lemma=\"наш\"|\"ваш\"] }",
+  "count": 10,
+  "fnv1a64": "1531d8115e1fc43e"
+ },
+ "nom-pl-toi": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Nom, lemma=\"той\"] }",
+  "count": 3,
+  "fnv1a64": "d3a03cec0a0f1196"
+ },
+ "nom-pl-tsei": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Nom, lemma=\"цей\"] }",
+  "count": 13,
+  "fnv1a64": "99ebf386d537d6a6"
+ },
+ "nom-pl-uves": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Nom, lemma=\"увесь\"] }",
+  "count": 12,
+  "fnv1a64": "ef188bf73419fbd4"
+ },
+ "nom-pl-ves": {
+  "request": "pattern { N [upos=DET, Number=Plur, Case=Nom, lemma=\"весь\"] }",
+  "count": 13,
+  "fnv1a64": "7e15bf46edd479dc"
+ },
+ "nom-sg-feminine-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Nom, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 30,
+  "fnv1a64": "7cb1dad8a324cd32"
+ },
+ "nom-sg-feminine-nash-vash-sam": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Nom, lemma=\"наш\"|\"ваш\"|\"сам\"] }",
+  "count": 14,
+  "fnv1a64": "c4795e026427b9b5"
+ },
+ "nom-sg-feminine-toi": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Nom, lemma=\"той\"] }",
+  "count": 4,
+  "fnv1a64": "be91f620b7108c14"
+ },
+ "nom-sg-feminine-tsei": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Nom, lemma=\"цей\"] }",
+  "count": 48,
+  "fnv1a64": "800ba3784190881d"
+ },
+ "nom-sg-feminine-uves": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Nom, lemma=\"увесь\"] }",
+  "count": 10,
+  "fnv1a64": "000b622a33d16887"
+ },
+ "nom-sg-feminine-ves": {
+  "request": "pattern { N [upos=DET, Gender=Fem, Number=Sing, Case=Nom, lemma=\"весь\"] }",
+  "count": 5,
+  "fnv1a64": "9a74b8de6f9ab244"
+ },
+ "nom-sg-neuter-miy-tviy-sviy": {
+  "request": "pattern { N [upos=DET, Gender=Neut, Number=Sing, Case=Nom, lemma=\"мій\"|\"твій\"|\"свій\"] }",
+  "count": 4,
+  "fnv1a64": "0ec5a43da719c7c9"
+ },
+ "nom-sg-neuter-nash-vash": {
+  "request": "pattern { N [upos=DET, Gender=Neut, Number=Sing, Case=Nom, lemma=\"наш\"|\"ваш\"] }",
+  "count": 7,
+  "fnv1a64": "e07fc3309bfa1254"
+ },
+ "nom-sg-neuter-tsei": {
+  "request": "pattern { N [upos=DET, Gender=Neut, Number=Sing, Case=Nom, lemma=\"цей\"] }",
+  "count": 8,
+  "fnv1a64": "cdbfb0756a35f671"
+ },
+ "nom-sg-neuter-uves": {
+  "request": "pattern { N [upos=DET, Gender=Neut, Number=Sing, Case=Nom, lemma=\"увесь\"] }",
+  "count": 4,
+  "fnv1a64": "b6c1636649b8e290"
+ },
+ "nom-sg-neuter-ves": {
+  "request": "pattern { N [upos=DET, Gender=Neut, Number=Sing, Case=Nom, lemma=\"весь\"] }",
+  "count": 5,
+  "fnv1a64": "67b9b578cfb80fe4"
+ },
+ "yoho-yii-unchanged": {
+  "request": "pattern { N [upos=DET, Case=Nom, lemma=\"його\"|\"її\"] }\nwithout { N [Gender=Masc, Number=Sing] }",
+  "count": 22,
+  "fnv1a64": "3fa2e6d1a2298d02"
+ },
+ "nom-naming-sentence": {
+  "request": "pattern { N [upos=NOUN|PROPN, Case=Nom]; R -[root]-> N }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[nsubj]-> S }\nwithout { N -[cop]-> C }\nwithout { N -[expl]-> E }\nwithout { N -[case]-> P }\nwithout { N [Animacy=Anim] }",
+  "count": 15,
+  "fnv1a64": "bb69a31c937230f0"
+ },
+ "nom-predicate-noun": {
+  "request": "pattern { N [upos=NOUN|PROPN, Case=Nom]; N -[nsubj]-> S }\nwithout { N -[1=amod|det]-> A }\nwithout { N -[cop]-> C; C [lemma=\"бути\"] }\nwithout { N -[cop]-> C; C [VerbForm=Inf|Conv] }",
+  "count": 17,
+  "fnv1a64": "e9c174d6b0aefdab"
+ },
+ "nom-subject": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Nom]; G -[nsubj|conj|flat:name|flat:title]-> N }\nwithout { N -[1=amod|det]-> A }\nwithout { G -[conj|flat:name|flat:title]-> N; F -[1<>nsubj, !enhanced]-> G }\nwithout { G -[conj|flat:name|flat:title]-> N; G [Case<>Nom] }\nwithout { G -[nsubj]-> N; G [lemma=\"подобатися\"|\"сподобатися\"|\"боліти\"|\"вистачати\"|\"бракувати\"|\"потрібний\"] }\nwithout { G -[nsubj]-> N; G [lemma=\"бути\"]; G -[obl]-> P; P [Case=Gen]; P -[case]-> U; U [lemma=\"у\"|\"в\"] }",
+  "count": 2328,
+  "fnv1a64": "8a493ce1bfe3320b"
+ },
+ "voc-a-hard": {
+  "request": "pattern { N [upos=NOUN, Number=Sing, Case=Voc, lemma=re\".*[бвгґдзклмнпрстфхц]а\"] }",
+  "count": 4,
+  "fnv1a64": "657e35f4a1eba0e3"
+ },
+ "voc-a-mixed": {
+  "request": "pattern { N [upos=NOUN, Number=Sing, Case=Voc, lemma=re\".*[жчшщ]а\"] }",
+  "count": 3,
+  "fnv1a64": "a638c012b2ec04a7"
+ },
+ "voc-masculine-g": {
+  "request": "pattern { N [upos=NOUN, Number=Sing, Case=Voc, lemma=re\".*г\"] }",
+  "count": 8,
+  "fnv1a64": "0596d7a22de98a7f"
+ },
+ "voc-masculine-hard": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Voc, lemma=re\".*[бвдзлмнпрстфц]\"] }",
+  "count": 6,
+  "fnv1a64": "bc4cbc31b8c1fa94"
+ },
+ "voc-masculine-ik": {
+  "request": "pattern { N [upos=NOUN, Number=Sing, Case=Voc, lemma=re\".*ик\"] }",
+  "count": 3,
+  "fnv1a64": "3f585a6ad797c9c8"
+ },
+ "voc-masculine-k": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Voc, lemma=re\".*к\"] }\nwithout { N [lemma=re\".*ик\"] }",
+  "count": 4,
+  "fnv1a64": "a8241f86b5fa6994"
+ },
+ "voc-masculine-ko": {
+  "request": "pattern { N [upos=NOUN, Number=Sing, Case=Voc, lemma=re\".*ко\"] }\nwithout { N [Gender=Neut] }",
+  "count": 3,
+  "fnv1a64": "efb23a982a01f58f"
+ },
+ "voc-masculine-mixed": {
+  "request": "pattern { N [upos=NOUN, Number=Sing, Case=Voc, lemma=re\".*[жчшщ]\"] }",
+  "count": 3,
+  "fnv1a64": "38664536cf3dce6d"
+ },
+ "voc-masculine-soft": {
+  "request": "pattern { N [upos=NOUN, Gender=Masc, Number=Sing, Case=Voc, lemma=re\".*ь\"] }\nwithout { N [lemma=re\".*ець\"] }",
+  "count": 3,
+  "fnv1a64": "53c520bb3cf7e94d"
+ },
+ "voc-masculine-y": {
+  "request": "pattern { N [upos=NOUN, Number=Sing, Case=Voc, lemma=re\".*й\"] }",
+  "count": 4,
+  "fnv1a64": "76ab3e7196e3121c"
+ },
+ "voc-plural": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Voc] }",
+  "count": 10,
+  "fnv1a64": "6f82be7c647f57bc"
+ },
+ "voc-sya": {
+  "request": "pattern { N [upos=NOUN, Number=Sing, Case=Voc, lemma=re\".*ся\"] }",
+  "count": 3,
+  "fnv1a64": "8ec7e356631c5aad"
+ },
+ "voc-ya-consonant": {
+  "request": "pattern { N [upos=NOUN, Number=Sing, Case=Voc, lemma=re\".*[бвгґджзклмнпрстфхцчшщь]я\"] }\nwithout { N [lemma=re\".*ся\"] }",
+  "count": 4,
+  "fnv1a64": "81b4dcb0d658097e"
+ },
+ "voc-ya-vowel": {
+  "request": "pattern { N [upos=NOUN, Number=Sing, Case=Voc, lemma=re\".*[аеєиіїоуюя]я\"] }",
+  "count": 3,
+  "fnv1a64": "90a0a5ffb226cdbb"
+ },
+ "voc-address": {
+  "request": "pattern { N [upos=NOUN|PROPN, Case=Voc] }\nwithout { N -[1=amod|det]-> A }",
+  "count": 51,
+  "fnv1a64": "6185ae2e1886eb43"
+ },
+ "idiom-braty-byka-za-rohy": {
+  "request": "pattern { H [lemma=\"брати\"|\"взяти\"]; N [lemma=\"бик\"]; M [lemma=\"ріг\"]; H -> N; H -> M }",
+  "count": 12,
+  "fnv1a64": "68fba4bc487df981"
+ },
+ "idiom-daty-harbuza": {
+  "request": "pattern { H [lemma=\"дати\"]; N [lemma=\"гарбуз\"]; H -> N }",
+  "count": 6,
+  "fnv1a64": "ebe56927c91f013b"
+ },
+ "idiom-dusha-v-pyatakh": {
+  "request": "pattern { H [lemma=\"душа\"]; N [lemma=\"п'ята\"]; P [lemma=\"в\"|\"у\"]; N -[case]-> P }",
+  "count": 3,
+  "fnv1a64": "f667d2822cc85eb1"
+ },
+ "idiom-hora-z-plechey": {
+  "request": "pattern { H [lemma=\"гора\"]; N [lemma=\"плече\"]; P [lemma=\"з\"]; N -[case]-> P }",
+  "count": 3,
+  "fnv1a64": "132ac6e326e98615"
+ },
+ "idiom-klasty-zuby-na-polytsyu": {
+  "request": "pattern { H [lemma=\"класти\"]; N [lemma=\"зуб\"]; M [lemma=\"полиця\"]; H -> N; H -> M }",
+  "count": 12,
+  "fnv1a64": "699a00308ea59ddd"
+ },
+ "idiom-krov-z-molokom": {
+  "request": "pattern { H [lemma=\"кров\"]; N [lemma=\"молоко\"]; P [lemma=\"з\"]; H -> N; N -[case]-> P }",
+  "count": 6,
+  "fnv1a64": "fb4acbaa79a50e63"
+ },
+ "idiom-kusaty-likti": {
+  "request": "pattern { H [lemma=\"кусати\"]; N [lemma=\"лікоть\"]; H -> N }",
+  "count": 6,
+  "fnv1a64": "601f32b07c4809d9"
+ },
+ "idiom-maty-holovu-na-plechakh": {
+  "request": "pattern { H [lemma=\"мати\"]; N [lemma=\"голова\", Number=Sing]; M [lemma=\"плече\"]; P [lemma=\"на\"]; H -> N; M -[case]-> P }",
+  "count": 6,
+  "fnv1a64": "3c45ca1a727e749b"
+ },
+ "idiom-na-somomu-nebi": {
+  "request": "pattern { H [lemma=\"небо\", Case=Loc]; A [lemma=\"сьомий\"]; H -> A }",
+  "count": 6,
+  "fnv1a64": "3f03e271feeba1e3"
+ },
+ "idiom-na-vlasniy-shkuri": {
+  "request": "pattern { H [lemma=\"шкура\", Case=Loc]; A [lemma=\"власний\"|\"свій\"]; P [lemma=\"на\"]; H -> A; H -[case]-> P }",
+  "count": 6,
+  "fnv1a64": "25c12b83548c9e8b"
+ },
+ "idiom-na-vsi-sto": {
+  "request": "pattern { H [lemma=\"сто\"]; D [lemma=\"весь\"]; P [lemma=\"на\"]; H -> D; H -[case]-> P }",
+  "count": 6,
+  "fnv1a64": "787e4f539ddfabc7"
+ },
+ "idiom-ni-pukha-ni-pera": {
+  "request": "pattern { H [lemma=\"пух\"]; N [lemma=\"перо\"]; H -> N }",
+  "count": 6,
+  "fnv1a64": "c20487d0253ab82b"
+ },
+ "idiom-ni-ryba-ni-myaso": {
+  "request": "pattern { H [lemma=\"риба\"]; N [lemma=\"м'ясо\"]; H -> N }",
+  "count": 6,
+  "fnv1a64": "10284de866b30be9"
+ },
+ "idiom-pekty-rakiv": {
+  "request": "pattern { H [lemma=\"пекти\"]; N [lemma=\"рак\"]; H -> N }",
+  "count": 6,
+  "fnv1a64": "560dcd592e20199b"
+ },
+ "idiom-rukoyu-podaty": {
+  "request": "pattern { H [lemma=\"подати\"]; N [lemma=\"рука\", Case=Ins]; H -> N }",
+  "count": 8,
+  "fnv1a64": "968507c1e7ef3255"
+ },
+ "idiom-sim-pyatnyts-na-tyzhden": {
+  "request": "pattern { H [lemma=\"п'ятниця\"]; S [lemma=\"сім\"]; N [lemma=\"тиждень\"]; H -> S; H -> N }",
+  "count": 12,
+  "fnv1a64": "cf98bcd2b2839bb9"
+ },
+ "idiom-sydity-sklavshy-ruky": {
+  "request": "pattern { H [lemma=\"сидіти\"]; C [lemma=\"скласти\", VerbForm=Conv]; N [lemma=\"рука\"]; H -> C; C -> N }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "idiom-trymaty-slovo": {
+  "request": "pattern { H [lemma=\"тримати\"]; N [lemma=\"слово\", Number=Sing]; H -[obj]-> N }",
+  "count": 3,
+  "fnv1a64": "813959326dd01eea"
+ },
+ "idiom-trymaty-yazyk-za-zubamy": {
+  "request": "pattern { H [lemma=\"тримати\"]; N [lemma=\"язик\"]; M [lemma=\"зуб\"]; H -> N; H -> M }",
+  "count": 12,
+  "fnv1a64": "5bdca029292a1939"
+ },
+ "idiom-vishaty-nosa": {
+  "request": "pattern { H [lemma=\"вішати\"]; N [lemma=\"ніс\", Case=Gen]; H -> N }",
+  "count": 6,
+  "fnv1a64": "b0964b670e0262d3"
+ },
+ "idiom-vodyty-za-nis": {
+  "request": "pattern { H [lemma=\"водити\"]; N [lemma=\"ніс\"]; P [lemma=\"за\"]; H -> N; N -[case]-> P }",
+  "count": 6,
+  "fnv1a64": "c1a33f57c152a585"
+ },
+ "idiom-vpasty-v-oko": {
+  "request": "pattern { H [lemma=\"впасти\"]; N [lemma=\"око\", Number=Sing]; P [lemma=\"в\"|\"у\"]; H -> N; N -[case]-> P }",
+  "count": 6,
+  "fnv1a64": "c226bf031957ee0d"
+ },
+ "idiom-vzyaty-sebe-v-ruky": {
+  "request": "pattern { H [lemma=\"взяти\"|\"брати\"]; S [lemma=\"себе\"]; N [lemma=\"рука\", Number=Plur]; H -> S; H -> N }",
+  "count": 12,
+  "fnv1a64": "6b86d531050b4b49"
+ },
+ "idiom-yak-dvi-krapli-vody": {
+  "request": "pattern { H [lemma=\"крапля\"]; D [lemma=\"два\"]; W [lemma=\"вода\"]; J [lemma=\"як\"|\"мов\"]; H -> D; H -> W; H -> J }",
+  "count": 24,
+  "fnv1a64": "6ce9b0e1925c664d"
+ },
+ "idiom-yak-ryba-u-vodi": {
+  "request": "pattern { H [lemma=\"риба\"]; N [lemma=\"вода\", Case=Loc]; J [lemma=\"як\"|\"мов\"]; P [lemma=\"в\"|\"у\"]; H -> J; N -[case]-> P }",
+  "count": 6,
+  "fnv1a64": "8af78d1cee2ec8c1"
+ },
+ "idiom-yak-snih-na-holovu": {
+  "request": "pattern { H [lemma=\"сніг\"]; N [lemma=\"голова\"]; P [lemma=\"на\"]; H -> N; N -[case]-> P }",
+  "count": 6,
+  "fnv1a64": "8a46c7af60f6eb3f"
+ },
+ "phrase-bud-laska": {
+  "request": "pattern { B [lemma=\"бути\", Mood=Imp]; H [lemma=\"ласка\"]; B < H }",
+  "count": 11,
+  "fnv1a64": "1043727b584451be"
+ },
+ "phrase-chesno-kazhuchy": {
+  "request": "pattern { A [lemma=\"чесно\"]; H [lemma=\"казати\", VerbForm=Conv]; A < H }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "phrase-do-pobachennya": {
+  "request": "pattern { P [lemma=\"до\"]; H [lemma=\"побачення\"]; P < H }",
+  "count": 3,
+  "fnv1a64": "9af57b22efbfc985"
+ },
+ "phrase-do-rechi": {
+  "request": "pattern { P [lemma=\"до\"]; H [lemma=\"річ\", Case=Gen, Number=Sing]; P < H }",
+  "count": 3,
+  "fnv1a64": "571953a2cbb6612c"
+ },
+ "phrase-do-zustrichi": {
+  "request": "pattern { P [lemma=\"до\"]; H [lemma=\"зустріч\", Case=Gen, Number=Sing]; P < H }",
+  "count": 3,
+  "fnv1a64": "bf7e0179375a1444"
+ },
+ "phrase-dobroho-ranku": {
+  "request": "pattern { A [lemma=\"добрий\", Case=Gen]; H [lemma=\"ранок\", Case=Gen]; A < H }",
+  "count": 3,
+  "fnv1a64": "56de2246b128bbd2"
+ },
+ "phrase-dobryy-den": {
+  "request": "pattern { A [lemma=\"добрий\"]; H [lemma=\"день\", Number=Sing, Case=Nom|Gen]; A < H; H -[amod]-> A }",
+  "count": 3,
+  "fnv1a64": "96734a5f548bb873"
+ },
+ "phrase-dobryy-vechir": {
+  "request": "pattern { A [lemma=\"добрий\"]; H [lemma=\"вечір\", Number=Sing, Case=Nom]; A < H }",
+  "count": 3,
+  "fnv1a64": "c5fc4d1ad2672c8a"
+ },
+ "phrase-laskavo-prosymo": {
+  "request": "pattern { A [lemma=\"ласкаво\"]; H [lemma=\"просити\", Person=1, Number=Plur]; A < H }",
+  "count": 3,
+  "fnv1a64": "491499c3893a921f"
+ },
+ "phrase-mene-zvaty": {
+  "request": "pattern { H [lemma=\"звати\"]; N [lemma=\"я\", Case=Acc]; H -> N }",
+  "count": 6,
+  "fnv1a64": "83d902bc8606b961"
+ },
+ "phrase-meni-shkoda": {
+  "request": "pattern { N [lemma=\"я\", Case=Dat]; H [lemma=\"шкода\"]; N < H }",
+  "count": 3,
+  "fnv1a64": "7d14496a748b0f27"
+ },
+ "phrase-na-vse-dobre": {
+  "request": "pattern { P [lemma=\"на\"]; W [lemma=\"весь\"|\"все\"]; H [lemma=\"добре\"|\"добрий\"]; P < W; W < H }",
+  "count": 3,
+  "fnv1a64": "9dd832c40b969314"
+ },
+ "phrase-na-zdorovya": {
+  "request": "pattern { P [lemma=\"на\"]; H [lemma=\"здоров'я\"]; P < H }",
+  "count": 3,
+  "fnv1a64": "85a0e5e2ab611f07"
+ },
+ "phrase-na-zhal": {
+  "request": "pattern { P [lemma=\"на\"]; H [lemma=\"жаль\"]; P < H }",
+  "count": 3,
+  "fnv1a64": "180672b23e902d3a"
+ },
+ "phrase-ne-za-shcho": {
+  "request": "pattern { N [lemma=\"не\"]; P [lemma=\"за\"]; H [lemma=\"що\", PronType=Int]; N < P; P < H }",
+  "count": 3,
+  "fnv1a64": "1223914334913312"
+ },
+ "phrase-nichoho-sobi": {
+  "request": "pattern { H [lemma=\"нічого\"]; S [lemma=\"себе\", Case=Dat]; H < S }",
+  "count": 3,
+  "fnv1a64": "8c4566daa451479d"
+ },
+ "phrase-nichoho-strashnoho": {
+  "request": "pattern { N [lemma=\"нічого\"]; H [lemma=\"страшний\", Case=Gen]; N < H }",
+  "count": 3,
+  "fnv1a64": "405e6e9f0065e137"
+ },
+ "phrase-pryyemno-poznayomytysya": {
+  "request": "pattern { A [lemma=\"приємно\"]; H [lemma=\"познайомитися\", VerbForm=Inf]; A < H }",
+  "count": 3,
+  "fnv1a64": "73b7d4997e1eba41"
+ },
+ "phrase-shchaslyvoyi-dorohy": {
+  "request": "pattern { A [lemma=\"щасливий\", Case=Gen]; H [lemma=\"дорога\", Case=Gen]; A < H }",
+  "count": 3,
+  "fnv1a64": "f6ebf822e3493c1d"
+ },
+ "phrase-tak-sobi": {
+  "request": "pattern { H [lemma=\"так\"]; S [lemma=\"себе\", Case=Dat]; H < S }",
+  "count": 3,
+  "fnv1a64": "b2c34f4ea1b78d14"
+ },
+ "phrase-vse-harazd": {
+  "request": "pattern { W [lemma=\"все\"|\"весь\"]; H [lemma=\"гаразд\"]; W < H }",
+  "count": 3,
+  "fnv1a64": "4ed8a8b790a20027"
+ },
+ "phrase-yak-spravy": {
+  "request": "pattern { J [lemma=\"як\"]; H [lemma=\"справа\", Number=Plur, Case=Nom]; J < H }",
+  "count": 3,
+  "fnv1a64": "4482b76441dc1579"
+ },
+ "phrase-z-dnem-narodzhennya": {
+  "request": "pattern { P [lemma=\"з\"]; H [lemma=\"день\", Case=Ins]; N [lemma=\"народження\"]; P < H; H < N }",
+  "count": 3,
+  "fnv1a64": "b416404eca6ef0d1"
+ },
+ "phrase-z-novym-rokom": {
+  "request": "pattern { P [lemma=\"з\"]; A [lemma=\"новий\"]; H [lemma=\"рік\", Case=Ins]; P < A; A < H }",
+  "count": 3,
+  "fnv1a64": "adaebe0dc8e21afc"
+ },
+ "scope:conjugation/conditional": {
+  "request": "pattern { V [upos=VERB, Tense=Past]; B [lemma=\"би\"|\"б\"]; V -> B }",
+  "count": 8,
+  "fnv1a64": "0f042ed9b82b982d"
+ },
+ "scope:conjugation/future": {
+  "request": "pattern { V [upos=VERB, Tense=Fut, Aspect=Imp, VerbForm=Fin] }",
+  "count": 31,
+  "fnv1a64": "b01494fcac822bad"
+ },
+ "scope:conjugation/imperative": {
+  "request": "pattern { V [upos=VERB, Mood=Imp, Person=2] }",
+  "count": 164,
+  "fnv1a64": "f9ff8919dd8bee8d"
+ },
+ "scope:conjugation/irregular-verbs": {
+  "request": "pattern { V [upos=VERB|AUX, VerbForm=Fin] }",
+  "count": 3259,
+  "fnv1a64": "c038c159c1ed69d7"
+ },
+ "scope:conjugation/past": {
+  "request": "pattern { V [upos=VERB, Tense=Past, VerbForm=Fin] }",
+  "count": 2078,
+  "fnv1a64": "c347d3016104372e"
+ },
+ "scope:conjugation/present": {
+  "request": "pattern { V [upos=VERB, Tense=Pres, VerbForm=Fin] }",
+  "count": 747,
+  "fnv1a64": "74a5c86e3b43831c"
+ },
+ "scope:conjugation/tense-use": {
+  "request": "pattern { V [upos=VERB, VerbForm=Fin|Inf] }",
+  "count": 3388,
+  "fnv1a64": "a5806a2e97a3ea0f"
+ },
+ "scope:declension/accusative/adjectives": {
+  "request": "pattern { N [upos=ADJ|DET, Case=Acc] } without { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 241,
+  "fnv1a64": "06de3a136f35a509"
+ },
+ "scope:declension/accusative/nouns": {
+  "request": "pattern { N [upos=NOUN, Case=Acc] }",
+  "count": 1155,
+  "fnv1a64": "29da9142c7afe8ca"
+ },
+ "scope:declension/accusative/possessives-and-determiners": {
+  "request": "pattern { N [upos=DET, Case=Acc] } without { N [lemma=re\".*ий\"] }",
+  "count": 200,
+  "fnv1a64": "7845b1604095d30a"
+ },
+ "scope:declension/accusative/prepositions": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc]; P [upos=ADP]; N -[case]-> P }",
+  "count": 441,
+  "fnv1a64": "07f6d0beb71e9d55"
+ },
+ "scope:declension/accusative/pronouns": {
+  "request": "pattern { N [upos=PRON, Case=Acc] }",
+  "count": 261,
+  "fnv1a64": "f1e13272e62c6361"
+ },
+ "scope:declension/accusative/uses": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Acc] } without { N -[case]-> P }",
+  "count": 975,
+  "fnv1a64": "0b3f7f80eee596bf"
+ },
+ "scope:declension/dative/adjectives": {
+  "request": "pattern { N [upos=ADJ|DET, Case=Dat] } without { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 27,
+  "fnv1a64": "d7f96929b8bd91dd"
+ },
+ "scope:declension/dative/nouns": {
+  "request": "pattern { N [upos=NOUN, Case=Dat] }",
+  "count": 137,
+  "fnv1a64": "7566d598fa9a0121"
+ },
+ "scope:declension/dative/possessives-and-determiners": {
+  "request": "pattern { N [upos=DET, Case=Dat] } without { N [lemma=re\".*ий\"] }",
+  "count": 54,
+  "fnv1a64": "d17558f009e9778e"
+ },
+ "scope:declension/dative/pronouns": {
+  "request": "pattern { N [upos=PRON, Case=Dat] }",
+  "count": 244,
+  "fnv1a64": "f25dfc820a986d33"
+ },
+ "scope:declension/dative/uses": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat] } without { N -[case]-> P }",
+  "count": 378,
+  "fnv1a64": "2331976fafd4f20d"
+ },
+ "scope:declension/dative/verbs": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Dat]; V [upos=VERB]; V -[obj|iobj|obl]-> N } without { N -[case]-> P }",
+  "count": 296,
+  "fnv1a64": "38774f600743cb5c"
+ },
+ "scope:declension/genitive/adjectives": {
+  "request": "pattern { N [upos=ADJ|DET, Case=Gen] } without { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 118,
+  "fnv1a64": "694dc6d693df450f"
+ },
+ "scope:declension/genitive/noun-plurals": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Gen] }",
+  "count": 156,
+  "fnv1a64": "33e043698ec7b488"
+ },
+ "scope:declension/genitive/noun-singular": {
+  "request": "pattern { N [upos=NOUN, Number=Sing, Case=Gen] }",
+  "count": 816,
+  "fnv1a64": "108781bc9d0f6bee"
+ },
+ "scope:declension/genitive/possessives-and-determiners": {
+  "request": "pattern { N [upos=DET, Case=Gen] } without { N [lemma=re\".*ий\"] }",
+  "count": 146,
+  "fnv1a64": "a33385685cce2716"
+ },
+ "scope:declension/genitive/prepositions": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; P [upos=ADP]; N -[case]-> P }",
+  "count": 752,
+  "fnv1a64": "3664a1bb4ded8a3f"
+ },
+ "scope:declension/genitive/pronouns": {
+  "request": "pattern { N [upos=PRON, Case=Gen] }",
+  "count": 240,
+  "fnv1a64": "eea00f5f89698b23"
+ },
+ "scope:declension/genitive/uses": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen] } without { N -[case]-> P }",
+  "count": 493,
+  "fnv1a64": "0c77289e767468e4"
+ },
+ "scope:declension/genitive/verbs": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Gen]; V [upos=VERB]; V -[obj|iobj|obl]-> N } without { N -[case]-> P } without { V -[advmod]-> Ng; Ng [lemma=\"не\"] }",
+  "count": 149,
+  "fnv1a64": "c79632cdb61737ab"
+ },
+ "scope:declension/instrumental/adjectives": {
+  "request": "pattern { N [upos=ADJ, Case=Ins] }",
+  "count": 78,
+  "fnv1a64": "6e3df941d68a1e5f"
+ },
+ "scope:declension/instrumental/nouns": {
+  "request": "pattern { N [upos=NOUN, Case=Ins] }",
+  "count": 380,
+  "fnv1a64": "93bee2ee96969c73"
+ },
+ "scope:declension/instrumental/possessives-and-determiners": {
+  "request": "pattern { N [upos=DET, Case=Ins] } without { N [lemma=re\".*ий\"] }",
+  "count": 50,
+  "fnv1a64": "d7aa6507c8512bca"
+ },
+ "scope:declension/instrumental/prepositions": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; P [upos=ADP]; N -[case]-> P }",
+  "count": 282,
+  "fnv1a64": "4807df3d9ea655aa"
+ },
+ "scope:declension/instrumental/pronouns": {
+  "request": "pattern { N [upos=PRON, Case=Ins] }",
+  "count": 64,
+  "fnv1a64": "3a50ccb3bf1477f7"
+ },
+ "scope:declension/instrumental/uses": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins] } without { N -[case]-> P }",
+  "count": 162,
+  "fnv1a64": "7748152906779df3"
+ },
+ "scope:declension/instrumental/verbs": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Ins]; V [upos=VERB|AUX]; V -[obj|iobj|obl|xcomp]-> N } without { N -[case]-> P }",
+  "count": 118,
+  "fnv1a64": "071deaebe4dfca0a"
+ },
+ "scope:declension/locative/adjectives": {
+  "request": "pattern { N [upos=ADJ|DET, Case=Loc] } without { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 90,
+  "fnv1a64": "f8ae3cb038b145cd"
+ },
+ "scope:declension/locative/nouns": {
+  "request": "pattern { N [upos=NOUN, Case=Loc] }",
+  "count": 585,
+  "fnv1a64": "9434fd4eeff1d33e"
+ },
+ "scope:declension/locative/possessives-and-determiners": {
+  "request": "pattern { N [upos=DET, Case=Loc] } without { N [lemma=re\".*ий\"] }",
+  "count": 97,
+  "fnv1a64": "7164c7b8c6d870c3"
+ },
+ "scope:declension/locative/pronouns": {
+  "request": "pattern { N [upos=PRON, Case=Loc] }",
+  "count": 32,
+  "fnv1a64": "097981051d2f2b9b"
+ },
+ "scope:declension/locative/uses": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Loc]; N -[case]-> P }",
+  "count": 617,
+  "fnv1a64": "207b6e79e5b2c100"
+ },
+ "scope:declension/nominative/adjectives": {
+  "request": "pattern { N [upos=ADJ|DET, Case=Nom] } without { N [Gender=Masc, Number=Sing] } without { N [upos=DET, lemma<>re\".*ий\"] }",
+  "count": 413,
+  "fnv1a64": "00652e9e9ce673fe"
+ },
+ "scope:declension/nominative/noun-plurals": {
+  "request": "pattern { N [upos=NOUN, Number=Plur, Case=Nom] }",
+  "count": 307,
+  "fnv1a64": "1e04c7f9a9bd8f39"
+ },
+ "scope:declension/nominative/possessives-and-determiners": {
+  "request": "pattern { N [upos=DET, Case=Nom] } without { N [Gender=Masc, Number=Sing] } without { N [lemma=re\".*ий\"] }",
+  "count": 266,
+  "fnv1a64": "197f8c25c5c17c96"
+ },
+ "scope:declension/nominative/role": {
+  "request": "pattern { N [upos=NOUN|PROPN|PRON, Case=Nom] }",
+  "count": 3240,
+  "fnv1a64": "735edfe337f6aedf"
+ },
+ "scope:declension/vocative/nouns": {
+  "request": "pattern { N [upos=NOUN, Case=Voc] }",
+  "count": 64,
+  "fnv1a64": "91680eaaf9f2ea0e"
+ },
+ "scope:declension/vocative/uses": {
+  "request": "pattern { N [upos=NOUN|PROPN, Case=Voc] }",
+  "count": 64,
+  "fnv1a64": "91680eaaf9f2ea0e"
+ },
+ "scope:idioms-and-proverbs/idioms": {
+  "request": "pattern { H [] }",
+  "count": 25032,
+  "fnv1a64": "39eb7189f02a2af6"
+ },
+ "scope:phrases/everyday": {
+  "request": "pattern { H [] }",
+  "count": 25032,
+  "fnv1a64": "39eb7189f02a2af6"
+ }
+}

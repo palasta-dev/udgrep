@@ -1,0 +1,1484 @@
+{
+ "global is_tree": {
+  "request": "global { is_tree }",
+  "count": 11,
+  "fnv1a64": "69ca89dc3d592408"
+ },
+ "pattern global.is_tree": {
+  "request": "pattern { X [upos=VERB]; global.is_tree }",
+  "count": 3,
+  "fnv1a64": "927a57a6e5bdd42d"
+ },
+ "global is_not_tree": {
+  "request": "global { is_not_tree }",
+  "count": 3,
+  "fnv1a64": "f88e3c96cca6b6ec"
+ },
+ "pattern global.is_not_tree": {
+  "request": "pattern { X [upos=VERB]; global.is_not_tree }",
+  "count": 2,
+  "fnv1a64": "242763c38f637f95"
+ },
+ "global is_forest": {
+  "request": "global { is_forest }",
+  "count": 13,
+  "fnv1a64": "8002c82c22e1f9e3"
+ },
+ "pattern global.is_forest": {
+  "request": "pattern { X [upos=VERB]; global.is_forest }",
+  "count": 5,
+  "fnv1a64": "cac8715b31ad9be5"
+ },
+ "global is_not_forest": {
+  "request": "global { is_not_forest }",
+  "count": 1,
+  "fnv1a64": "739fef8337bf40bb"
+ },
+ "pattern global.is_not_forest": {
+  "request": "pattern { X [upos=VERB]; global.is_not_forest }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "global is_cyclic": {
+  "request": "global { is_cyclic }",
+  "count": 1,
+  "fnv1a64": "739fef8337bf40bb"
+ },
+ "pattern global.is_cyclic": {
+  "request": "pattern { X [upos=VERB]; global.is_cyclic }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "global is_not_cyclic": {
+  "request": "global { is_not_cyclic }",
+  "count": 13,
+  "fnv1a64": "8002c82c22e1f9e3"
+ },
+ "pattern global.is_not_cyclic": {
+  "request": "pattern { X [upos=VERB]; global.is_not_cyclic }",
+  "count": 5,
+  "fnv1a64": "cac8715b31ad9be5"
+ },
+ "global is_projective": {
+  "request": "global { is_projective }",
+  "count": 12,
+  "fnv1a64": "97aaa3c471deacbd"
+ },
+ "pattern global.is_projective": {
+  "request": "pattern { X [upos=VERB]; global.is_projective }",
+  "count": 4,
+  "fnv1a64": "4f472a2912525d5a"
+ },
+ "global is_not_projective": {
+  "request": "global { is_not_projective }",
+  "count": 2,
+  "fnv1a64": "8261e450613f6465"
+ },
+ "pattern global.is_not_projective": {
+  "request": "pattern { X [upos=VERB]; global.is_not_projective }",
+  "count": 1,
+  "fnv1a64": "3c6ff4bec1b66982"
+ },
+ "global two": {
+  "request": "global { is_tree; is_projective }",
+  "count": 9,
+  "fnv1a64": "66836ed270b4a950"
+ },
+ "global two items": {
+  "request": "global { is_forest } global { is_not_projective }",
+  "count": 2,
+  "fnv1a64": "8261e450613f6465"
+ },
+ "global meta eq": {
+  "request": "global { sent_id = \"a1\"|\"s2\" }",
+  "count": 2,
+  "fnv1a64": "275a1ea2b1f35ac0"
+ },
+ "global meta ne": {
+  "request": "global { sent_id <> \"a1\"|\"s2\" }",
+  "count": 12,
+  "fnv1a64": "6c8df3b5a5453fb8"
+ },
+ "global meta re": {
+  "request": "global { text = re\".*dog.*\" }",
+  "count": 1,
+  "fnv1a64": "d8fc8f0cafb21649"
+ },
+ "global meta perl": {
+  "request": "global { text = /.*DOG.*/i }",
+  "count": 1,
+  "fnv1a64": "d8fc8f0cafb21649"
+ },
+ "global with pattern": {
+  "request": "global { is_tree } pattern { X [form=c] } without { global.is_projective }",
+  "count": 1,
+  "fnv1a64": "789ce6598805a977"
+ },
+ "without global": {
+  "request": "pattern { X [upos=VERB] } without { global.is_projective }",
+  "count": 1,
+  "fnv1a64": "3c6ff4bec1b66982"
+ },
+ "with global": {
+  "request": "pattern { X [upos=VERB] } with { global.is_not_projective }",
+  "count": 1,
+  "fnv1a64": "3c6ff4bec1b66982"
+ },
+ "global unknown": {
+  "request": "global { is_round }",
+  "error": true
+ },
+ "length =": {
+  "request": "pattern { X [upos=VERB]; Y [upos=NOUN]; length(X,Y) = 2 }",
+  "count": 2,
+  "fnv1a64": "5c4ecbaba875c9b0"
+ },
+ "delta =": {
+  "request": "pattern { X [upos=VERB]; Y [upos=NOUN]; delta(X,Y) = -1 }",
+  "count": 1,
+  "fnv1a64": "42fae90e61ff3161"
+ },
+ "length <>": {
+  "request": "pattern { X [upos=VERB]; Y [upos=NOUN]; length(X,Y) <> 2 }",
+  "count": 7,
+  "fnv1a64": "24ca1f6d81a887c6"
+ },
+ "delta <>": {
+  "request": "pattern { X [upos=VERB]; Y [upos=NOUN]; delta(X,Y) <> -1 }",
+  "count": 8,
+  "fnv1a64": "984d2cd5e9fa8fad"
+ },
+ "length <": {
+  "request": "pattern { X [upos=VERB]; Y [upos=NOUN]; length(X,Y) < 2 }",
+  "count": 3,
+  "fnv1a64": "3c9eca8ca94f85f0"
+ },
+ "delta <": {
+  "request": "pattern { X [upos=VERB]; Y [upos=NOUN]; delta(X,Y) < -1 }",
+  "count": 3,
+  "fnv1a64": "7cfc87f4af7072b0"
+ },
+ "length <=": {
+  "request": "pattern { X [upos=VERB]; Y [upos=NOUN]; length(X,Y) <= 2 }",
+  "count": 5,
+  "fnv1a64": "0450389fd3fe5a81"
+ },
+ "delta <=": {
+  "request": "pattern { X [upos=VERB]; Y [upos=NOUN]; delta(X,Y) <= -1 }",
+  "count": 4,
+  "fnv1a64": "31e99c6fbd8697ea"
+ },
+ "length >": {
+  "request": "pattern { X [upos=VERB]; Y [upos=NOUN]; length(X,Y) > 2 }",
+  "count": 4,
+  "fnv1a64": "fa553c576772eee9"
+ },
+ "delta >": {
+  "request": "pattern { X [upos=VERB]; Y [upos=NOUN]; delta(X,Y) > -1 }",
+  "count": 5,
+  "fnv1a64": "516c3aac8116a0da"
+ },
+ "length >=": {
+  "request": "pattern { X [upos=VERB]; Y [upos=NOUN]; length(X,Y) >= 2 }",
+  "count": 6,
+  "fnv1a64": "0f3577ec505c6fde"
+ },
+ "delta >=": {
+  "request": "pattern { X [upos=VERB]; Y [upos=NOUN]; delta(X,Y) >= -1 }",
+  "count": 6,
+  "fnv1a64": "49211e100e159068"
+ },
+ "length self": {
+  "request": "pattern { X [upos=VERB]; length(X, X) = 0 }",
+  "count": 5,
+  "fnv1a64": "cac8715b31ad9be5"
+ },
+ "delta any": {
+  "request": "pattern { X []; Y [upos=NOUN]; delta(X,Y) = 3 }",
+  "count": 6,
+  "fnv1a64": "353fe9716f44fc86"
+ },
+ "length float": {
+  "request": "pattern { X []; Y []; length(X,Y) = 1.5 }",
+  "error": true
+ },
+ "length feat": {
+  "request": "pattern { X []; Y []; length(X,Y) = Y.__out__ }",
+  "error": true
+ },
+ "length unknown": {
+  "request": "pattern { X []; length(X,Z) = 1 }",
+  "error": true
+ },
+ "length without": {
+  "request": "pattern { X [upos=VERB] } without { Y [upos=NOUN]; length(X,Y) = 1 }",
+  "count": 2,
+  "fnv1a64": "dacf2deed24e581d"
+ },
+ "e.length =": {
+  "request": "pattern { e: X -> Y; e.length = 2 }",
+  "count": 35,
+  "fnv1a64": "2901c36428ea8f02"
+ },
+ "e.length >": {
+  "request": "pattern { e: X -> Y; e.length > 3 }",
+  "count": 7,
+  "fnv1a64": "1f1294d8b81da37a"
+ },
+ "e.delta <": {
+  "request": "pattern { e: X -> Y; e.delta < 0 }",
+  "count": 38,
+  "fnv1a64": "f0a1845bbd240286"
+ },
+ "e.delta =": {
+  "request": "pattern { e: X -> Y; e.delta = -2 }",
+  "count": 12,
+  "fnv1a64": "becca3724b8a01b4"
+ },
+ "e.delta <>": {
+  "request": "pattern { e: X -> Y; e.delta <> 1 }",
+  "count": 74,
+  "fnv1a64": "3eddce15792f9da7"
+ },
+ "e.length out": {
+  "request": "pattern { e: X -> Y; e.length = X.__out__ }",
+  "count": 18,
+  "fnv1a64": "6e273335e268c664"
+ },
+ "e.1": {
+  "request": "pattern { e: X -> Y; e.1 = nsubj }",
+  "count": 8,
+  "fnv1a64": "055f0ac82a3cc893"
+ },
+ "e.2": {
+  "request": "pattern { e: X -> Y; e.2 = pass }",
+  "count": 2,
+  "fnv1a64": "7c578610a678379d"
+ },
+ "e.2 colon": {
+  "request": "pattern { e: X -> Y; e.2 = \"pass:rel\" }",
+  "count": 2,
+  "fnv1a64": "8ac5328fdcb777d6"
+ },
+ "e.enhanced": {
+  "request": "pattern { e: X -> Y; e.enhanced = yes }",
+  "count": 39,
+  "fnv1a64": "6f5bc33597cc0ef8"
+ },
+ "e.1 re": {
+  "request": "pattern { e: X -> Y; e.1 = re\"n.*\" }",
+  "count": 9,
+  "fnv1a64": "a8e5d9fe145b4c7e"
+ },
+ "e.1 perl": {
+  "request": "pattern { e: X -> Y; e.1 = /N.*/i }",
+  "count": 9,
+  "fnv1a64": "a8e5d9fe145b4c7e"
+ },
+ "e.1 = f.1": {
+  "request": "pattern { e: X -> Y; f: Z -> W; e.1 = f.1; e.label <> f.label }",
+  "count": 6,
+  "fnv1a64": "1218e802c7be4199"
+ },
+ "e.1 = X.upos": {
+  "request": "pattern { e: X -> Y; e.1 = Y.lemma }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "e.__id__": {
+  "request": "pattern { e: X -> Y; e.__id__ > 0 }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "e in without": {
+  "request": "pattern { e: X -> Y } without { e.length > 1 }",
+  "count": 46,
+  "fnv1a64": "a0e157ba71dd0aff"
+ },
+ "e defined in without": {
+  "request": "pattern { X [upos=VERB] } without { e: X -> Y; e.length > 2 }",
+  "count": 3,
+  "fnv1a64": "c432825fba139cfe"
+ },
+ "label =": {
+  "request": "pattern { e1: X -> Y; e2: X -> Z; e1.label = e2.label }",
+  "count": 50,
+  "fnv1a64": "c7acdd515b0c56b9"
+ },
+ "label <>": {
+  "request": "pattern { e1: X -> Y; e2: X -> Z; e1.label <> e2.label }",
+  "count": 94,
+  "fnv1a64": "43b9bb13838dfa59"
+ },
+ "label = str": {
+  "request": "pattern { e: X -> Y; e.label = nsubj }",
+  "count": 2,
+  "fnv1a64": "acd26e30a23f94f5"
+ },
+ "label = quoted": {
+  "request": "pattern { e: X -> Y; e.label = \"nsubj:pass\" }",
+  "count": 1,
+  "fnv1a64": "ad3f5ecfe0a642ae"
+ },
+ "label = E": {
+  "request": "pattern { e: X -> Y; e.label = \"E:det\" }",
+  "count": 2,
+  "fnv1a64": "878bfa8fd7b74417"
+ },
+ "label re": {
+  "request": "pattern { e: X -> Y; e.label = re\".*:.*\" }",
+  "count": 43,
+  "fnv1a64": "a01cf6434403f198"
+ },
+ "label dollar": {
+  "request": "pattern { e1: X -> Y; e2: X$ -> Z$; e1.label = e2.label }",
+  "count": 156,
+  "fnv1a64": "11cc96e65870cbc3"
+ },
+ "cross": {
+  "request": "pattern { e1: X -> Y; e2: Z -> W; e1 >< e2 }",
+  "count": 26,
+  "fnv1a64": "49b5f57ca98d3607"
+ },
+ "inside": {
+  "request": "pattern { e1: X -> Y; e2: Z -> W; e1 << e2 }",
+  "count": 16,
+  "fnv1a64": "44e789492ab81579"
+ },
+ "disjoint": {
+  "request": "pattern { e1: X -> Y; e2: Z -> W; e1 <> e2 }",
+  "count": 108,
+  "fnv1a64": "3f643feeb341ad63"
+ },
+ "cross shared": {
+  "request": "pattern { e1: X -> Y; e2: Z$ -> W$; e1 >< e2 }",
+  "count": 26,
+  "fnv1a64": "1e96978355f7dc8d"
+ },
+ "inside shared": {
+  "request": "pattern { e1: X -> Y; e2: Z$ -> W$; e1 << e2 }",
+  "count": 113,
+  "fnv1a64": "a35e7fdba496da84"
+ },
+ "disjoint shared": {
+  "request": "pattern { e1: X -> Y; e2: Z$ -> W$; e1 <> e2 }",
+  "count": 308,
+  "fnv1a64": "09cd831efa81d82b"
+ },
+ "node in edge": {
+  "request": "pattern { e: X -> Y; Z [upos=DET]; Z << e }",
+  "count": 10,
+  "fnv1a64": "f411f4929b7070fe"
+ },
+ "node in edge shared": {
+  "request": "pattern { e: X -> Y; Z$ []; Z$ << e }",
+  "count": 69,
+  "fnv1a64": "331fccfcee73ad42"
+ },
+ "edge << node": {
+  "request": "pattern { e: X -> Y; Z []; e << Z }",
+  "error": true
+ },
+ "node >< edge": {
+  "request": "pattern { e: X -> Y; Z []; Z >< e }",
+  "error": true
+ },
+ "node <> edge": {
+  "request": "pattern { X -> Y; e: Y -> Z; X <> e }",
+  "error": true
+ },
+ "cross without": {
+  "request": "pattern { e1: X -> Y } without { e2: Z -> W; e1 >< e2 }",
+  "count": 76,
+  "fnv1a64": "0b3117c105560fcb"
+ },
+ "cross with": {
+  "request": "pattern { e1: X -> Y } with { e2: Z -> W; e1 >< e2 }",
+  "count": 18,
+  "fnv1a64": "44a1099882fe2a73"
+ },
+ "__out__ >": {
+  "request": "pattern { X [upos=VERB]; X.__out__ > 2 }",
+  "count": 5,
+  "fnv1a64": "cac8715b31ad9be5"
+ },
+ "__out__ =": {
+  "request": "pattern { X []; X.__out__ = 0 }",
+  "count": 32,
+  "fnv1a64": "a4ae07edd6ada058"
+ },
+ "__out__ str": {
+  "request": "pattern { X []; X.__out__ = \"3\" }",
+  "count": 2,
+  "fnv1a64": "7caa4db7cd2b1944"
+ },
+ "__out__ fs": {
+  "request": "pattern { X [__out__=0] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "__out__ has": {
+  "request": "pattern { X [upos=VERB]; X.__out__ }",
+  "count": 5,
+  "fnv1a64": "cac8715b31ad9be5"
+ },
+ "__out__ not has": {
+  "request": "pattern { X [upos=VERB]; !X.__out__ }",
+  "count": 5,
+  "fnv1a64": "cac8715b31ad9be5"
+ },
+ "__out__ float": {
+  "request": "pattern { X [upos=VERB]; X.__out__ >= 2.5 }",
+  "count": 5,
+  "fnv1a64": "cac8715b31ad9be5"
+ },
+ "__id__ <": {
+  "request": "pattern { X [upos=DET]; Y [upos=DET]; X.__id__ < Y.__id__ }",
+  "count": 1,
+  "fnv1a64": "7d49e468a01890c6"
+ },
+ "__id__ =": {
+  "request": "pattern { X [upos=VERB]; X.__id__ = 4 }",
+  "count": 2,
+  "fnv1a64": "70ce5af5313a305c"
+ },
+ "__id__ has": {
+  "request": "pattern { X [upos=VERB]; X.__id__ }",
+  "count": 5,
+  "fnv1a64": "cac8715b31ad9be5"
+ },
+ "__in__": {
+  "request": "pattern { X [upos=VERB]; X.__in__ = 1 }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "__id__ cmp feat": {
+  "request": "pattern { X [Dur]; X.__id__ < X.Dur }",
+  "count": 5,
+  "fnv1a64": "c831455cd1e71633"
+ },
+ "perl plain": {
+  "request": "pattern { X [form=/b.*/] }",
+  "count": 11,
+  "fnv1a64": "50a993986348ad84"
+ },
+ "perl partial": {
+  "request": "pattern { X [form=/b/] }",
+  "count": 9,
+  "fnv1a64": "eb7b798f615aff1a"
+ },
+ "perl icase": {
+  "request": "pattern { X [form=/B.*/i] }",
+  "count": 11,
+  "fnv1a64": "50a993986348ad84"
+ },
+ "perl alt first": {
+  "request": "pattern { X [form=/x|xy/] }",
+  "count": 1,
+  "fnv1a64": "124c72b7834a17e6"
+ },
+ "perl alt group": {
+  "request": "pattern { X [form=/(x|ab)c?/] }",
+  "count": 1,
+  "fnv1a64": "124c72b7834a17e6"
+ },
+ "perl class": {
+  "request": "pattern { X [form=/[a-c]+/] }",
+  "count": 26,
+  "fnv1a64": "75a41bd3c6909b3f"
+ },
+ "perl posix": {
+  "request": "pattern { X [form=/[[:alpha:]]+/] }",
+  "count": 57,
+  "fnv1a64": "ab0bd70a395ef3cb"
+ },
+ "perl digit": {
+  "request": "pattern { X [form=/\\d+/] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "perl word": {
+  "request": "pattern { X [form=/\\w+/] }",
+  "count": 71,
+  "fnv1a64": "2f7e30b5bb2af717"
+ },
+ "perl lazy": {
+  "request": "pattern { X [form=/a*?b/] }",
+  "count": 9,
+  "fnv1a64": "eb7b798f615aff1a"
+ },
+ "perl count": {
+  "request": "pattern { X [form=/.{3}/] }",
+  "count": 8,
+  "fnv1a64": "8d6bc297f9346c49"
+ },
+ "perl count range": {
+  "request": "pattern { X [form=/.{2,4}/] }",
+  "count": 14,
+  "fnv1a64": "7b41a3c52bdd83d3"
+ },
+ "perl count open": {
+  "request": "pattern { X [form=/.{5,}/] }",
+  "count": 21,
+  "fnv1a64": "4423fdfdabb28ad0"
+ },
+ "perl noncap": {
+  "request": "pattern { X [form=/(?:b|d)(?:o|a)g/] }",
+  "count": 1,
+  "fnv1a64": "bb71b82ba4295610"
+ },
+ "perl quote": {
+  "request": "pattern { X [form=/\\Qbig\\E/] }",
+  "count": 1,
+  "fnv1a64": "6413055c13fc8c4f"
+ },
+ "perl hex": {
+  "request": "pattern { X [form=/\\x64og/] }",
+  "count": 1,
+  "fnv1a64": "bb71b82ba4295610"
+ },
+ "perl anchors": {
+  "request": "pattern { X [form=/^dog$/] }",
+  "count": 1,
+  "fnv1a64": "bb71b82ba4295610"
+ },
+ "perl bound": {
+  "request": "pattern { X [form=/\\bdog\\b/] }",
+  "count": 1,
+  "fnv1a64": "bb71b82ba4295610"
+ },
+ "perl not bound": {
+  "request": "pattern { X [form=/d\\Bog/] }",
+  "count": 1,
+  "fnv1a64": "bb71b82ba4295610"
+ },
+ "perl text start": {
+  "request": "pattern { X [form=/\\Adog\\z/] }",
+  "count": 1,
+  "fnv1a64": "bb71b82ba4295610"
+ },
+ "perl neg class": {
+  "request": "pattern { X [form=/[^aeiou]+/] }",
+  "count": 40,
+  "fnv1a64": "0ae0fb1b12829a1e"
+ },
+ "perl utf8 bytes": {
+  "request": "pattern { X [form=/.{4}/] }",
+  "count": 2,
+  "fnv1a64": "856ab7b238deaa68"
+ },
+ "perl icase latin1": {
+  "request": "pattern { X [form=/LIKE.?/i] }",
+  "count": 2,
+  "fnv1a64": "242763c38f637f95"
+ },
+ "perl lookahead": {
+  "request": "pattern { X [form=/(?=d)dog/] }",
+  "error": true
+ },
+ "perl backref": {
+  "request": "pattern { X [form=/(d)\\1/] }",
+  "error": true
+ },
+ "perl inline flag": {
+  "request": "pattern { X [form=/(?i)DOG/] }",
+  "error": true
+ },
+ "perl unicode class": {
+  "request": "pattern { X [form=/\\p{L}+/] }",
+  "error": true
+ },
+ "perl unclosed": {
+  "request": "pattern { X [form=/(dog/] }",
+  "error": true
+ },
+ "perl empty alt": {
+  "request": "pattern { X [form=/x*|dog/] }",
+  "count": 1,
+  "fnv1a64": "124c72b7834a17e6"
+ },
+ "perl comment": {
+  "request": "pattern { X [form=/do(?#x)g/] }",
+  "count": 1,
+  "fnv1a64": "bb71b82ba4295610"
+ },
+ "perl brace literal": {
+  "request": "pattern { X [form=/a{/] }",
+  "error": true
+ },
+ "perl escaped dot": {
+  "request": "pattern { X [form=/likes\\./] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "perl ne": {
+  "request": "pattern { X [upos=NOUN, form<>/d.*/] }",
+  "count": 7,
+  "fnv1a64": "e15f37c3be464f2c"
+ },
+ "perl cmp": {
+  "request": "pattern { X []; X.lemma = /b.*/ }",
+  "count": 12,
+  "fnv1a64": "25ad04256c04f190"
+ },
+ "perl cmp ne": {
+  "request": "pattern { X [upos=NOUN]; X.lemma <> /d.*/ }",
+  "count": 7,
+  "fnv1a64": "e15f37c3be464f2c"
+ },
+ "perl meta": {
+  "request": "pattern { X [upos=VERB]; meta.text = /.*dog.*/ }",
+  "count": 1,
+  "fnv1a64": "c644deb7a506580d"
+ },
+ "perl disj": {
+  "request": "pattern { X [lemma=/d.*/|\"cat\"] }",
+  "error": true
+ },
+ "perl edge": {
+  "request": "pattern { X -[/nsubj/]-> Y }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "perl cyrillic icase": {
+  "request": "pattern { X [form=/МАМА/i] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "lexicon fs": {
+  "request": "pattern { X [lemma=lex.lemma] }",
+  "error": true
+ },
+ "lexicon cmp": {
+  "request": "pattern { X []; X.lemma = lex.lemma }",
+  "error": true
+ },
+ "number word": {
+  "request": "pattern { X [form=12abc] }",
+  "error": true
+ },
+ "number cmp word": {
+  "request": "pattern { X []; X.form = 12abc }",
+  "error": true
+ },
+ "number exp": {
+  "request": "pattern { X [Dur]; X.Dur = 1e2 }",
+  "error": true
+ },
+ "number neg": {
+  "request": "pattern { X []; X.form <> -3.5 }",
+  "count": 71,
+  "fnv1a64": "2f7e30b5bb2af717"
+ },
+ "num gt": {
+  "request": "pattern { X [Dur]; X.Dur > 99 }",
+  "count": 4,
+  "fnv1a64": "321d23a0a76432e1"
+ },
+ "num ge float": {
+  "request": "pattern { X [Dur]; X.Dur >= 99.5 }",
+  "count": 4,
+  "fnv1a64": "321d23a0a76432e1"
+ },
+ "num eq float": {
+  "request": "pattern { X [Dur]; X.Dur = 100.0 }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "num eq int": {
+  "request": "pattern { X [Dur]; X.Dur = 100 }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "num lt neg": {
+  "request": "pattern { X [Dur]; X.Dur < -1 }",
+  "count": 1,
+  "fnv1a64": "9c6e149ce4e6ae08"
+ },
+ "num two nodes": {
+  "request": "pattern { X [Dur]; Y [Dur]; X.Dur < Y.Dur; Y.Dur < 100 }",
+  "count": 3,
+  "fnv1a64": "e4b049e139ea2519"
+ },
+ "num non-numeric": {
+  "request": "pattern { X [T]; X.T > 1 }",
+  "error": true
+ },
+ "num non-numeric guarded": {
+  "request": "pattern { X [T=x]; X.T > 1 }",
+  "error": true
+ },
+ "num quoted": {
+  "request": "pattern { X [Dur]; X.Dur > \"-21\" }",
+  "error": true
+ },
+ "num word": {
+  "request": "pattern { X [Dur]; X.Dur > abc }",
+  "error": true
+ },
+ "empty all": {
+  "request": "pattern { X [] }",
+  "count": 71,
+  "fnv1a64": "2f7e30b5bb2af717"
+ },
+ "empty wordform": {
+  "request": "pattern { X [wordform=__EMPTY__] }",
+  "count": 1,
+  "fnv1a64": "b9b22a05d25abf5f"
+ },
+ "empty textform": {
+  "request": "pattern { X [textform=\"_\"] }",
+  "count": 2,
+  "fnv1a64": "eadc6ffef3339303"
+ },
+ "empty edges out": {
+  "request": "pattern { e: X -> Y; X [Tense] }",
+  "count": 7,
+  "fnv1a64": "504c5575b1a9d0f8"
+ },
+ "empty edges in": {
+  "request": "pattern { e: X -> Y; Y [upos=VERB, Tense] }",
+  "count": 3,
+  "fnv1a64": "c2cdfa0b62211123"
+ },
+ "empty order": {
+  "request": "pattern { X [form=\"likes\"]; Y [form=coffee]; X < Y }",
+  "count": 1,
+  "fnv1a64": "e869eb65a6fc8488"
+ },
+ "empty order 2": {
+  "request": "pattern { X [form=you]; Y [form=coffee]; X < Y }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "empty id": {
+  "request": "pattern { X [form=\"likes\"]; X.__id__ > 5 }",
+  "count": 1,
+  "fnv1a64": "b9b22a05d25abf5f"
+ },
+ "raw misc": {
+  "request": "pattern { X [__RAW_MISC__] }",
+  "count": 3,
+  "fnv1a64": "c91678f73ce15f96"
+ },
+ "raw misc value": {
+  "request": "pattern { X [__RAW_MISC__=\"x=1|raw|y=2\"] }",
+  "count": 1,
+  "fnv1a64": "8bb4cf28db2cd75f"
+ },
+ "raw misc parts": {
+  "request": "pattern { X [x] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "misc copy": {
+  "request": "pattern { X [Copy] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "colon2 atom": {
+  "request": "pattern { X -[nsubj:pass:rel]-> Y }",
+  "count": 1,
+  "fnv1a64": "31482f12fe4d4e5a"
+ },
+ "colon2 feat": {
+  "request": "pattern { X -[2=\"pass:rel\"]-> Y }",
+  "count": 2,
+  "fnv1a64": "03fec5d8c542a92f"
+ },
+ "colon2 named": {
+  "request": "pattern { e: X -[1=nsubj]-> Y }",
+  "count": 8,
+  "fnv1a64": "055f0ac82a3cc893"
+ },
+ "colon2 part": {
+  "request": "pattern { X -[2=pass]-> Y }",
+  "count": 2,
+  "fnv1a64": "06487504736f3d56"
+ },
+ "colon3 named": {
+  "request": "pattern { e: X -[obl:tmod:x]-> Y }",
+  "count": 1,
+  "fnv1a64": "981aaa811d3b8836"
+ },
+ "enh prefix deps": {
+  "request": "pattern { e: X -[E:x]-> Y }",
+  "count": 4,
+  "fnv1a64": "00cb9bb7ceec8c27"
+ },
+ "enh prefix deps 2": {
+  "request": "pattern { e: X -[E:E:x]-> Y }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "type sep": {
+  "request": "pattern { e: X -[type=x]-> Y }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "without scopes": {
+  "request": "pattern { X [upos=VERB] } without { X -> Y; Y [upos=NOUN] } without { X -> Y; Y [upos=ADV] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "merge 1": {
+  "request": "pattern { X [upos=VERB]; X [upos=NOUN] }",
+  "error": true
+ },
+ "merge 2": {
+  "request": "pattern { X [upos=VERB]; X [upos=VERB] }",
+  "count": 5,
+  "fnv1a64": "cac8715b31ad9be5"
+ },
+ "merge 3": {
+  "request": "pattern { X [upos=VERB|NOUN]; X [upos=NOUN] }",
+  "count": 8,
+  "fnv1a64": "d42fc367302d528b"
+ },
+ "merge 4": {
+  "request": "pattern { X [upos=VERB|NOUN]; X [upos=NOUN|ADJ] }",
+  "count": 8,
+  "fnv1a64": "d42fc367302d528b"
+ },
+ "merge 5": {
+  "request": "pattern { X [upos=VERB, upos=NOUN] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "merge 6": {
+  "request": "pattern { X [upos=VERB, upos=VERB] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "merge 7": {
+  "request": "pattern { X [upos=VERB|NOUN, upos=NOUN|ADJ] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "merge 8": {
+  "request": "pattern { X [upos<>VERB]; X [upos=NOUN] }",
+  "count": 8,
+  "fnv1a64": "d42fc367302d528b"
+ },
+ "merge 9": {
+  "request": "pattern { X [upos<>VERB]; X [upos=VERB] }",
+  "error": true
+ },
+ "merge 10": {
+  "request": "pattern { X [upos<>VERB]; X [upos<>NOUN] }",
+  "count": 44,
+  "fnv1a64": "79888c9919eaf577"
+ },
+ "merge 11": {
+  "request": "pattern { X [upos=VERB]; X [!upos] }",
+  "error": true
+ },
+ "merge 12": {
+  "request": "pattern { X [upos]; X [!upos] }",
+  "error": true
+ },
+ "merge 13": {
+  "request": "pattern { X [upos]; X [upos=NOUN] }",
+  "count": 8,
+  "fnv1a64": "d42fc367302d528b"
+ },
+ "merge 14": {
+  "request": "pattern { X [upos=*]; X [upos=NOUN] }",
+  "count": 8,
+  "fnv1a64": "d42fc367302d528b"
+ },
+ "merge 15": {
+  "request": "pattern { X [form=re\"a.*\"]; X [form=re\".*b\"] }",
+  "error": true
+ },
+ "merge 16": {
+  "request": "pattern { X [form=re\"a.*\"]; X [form=\"ab\"] }",
+  "error": true
+ },
+ "merge 17": {
+  "request": "pattern { X [form=\"ab\"]; X [form=re\"a.*\"] }",
+  "error": true
+ },
+ "merge 18": {
+  "request": "pattern { X [form=re\"a.*\"]; X [lemma=re\".*b\"] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "merge 19": {
+  "request": "pattern { X [form=re\"a.*\", form=re\".*b\"] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "merge 20": {
+  "request": "pattern { X [form=/a.*/]; X [form<>ab] }",
+  "error": true
+ },
+ "merge 21": {
+  "request": "pattern { X [form<>re\"a.*\"]; X [form=ab] }",
+  "error": true
+ },
+ "merge 22": {
+  "request": "pattern { X [form=re\"a.*\"]; X [upos=X] }",
+  "count": 9,
+  "fnv1a64": "c8e17d4a1a4530eb"
+ },
+ "merge 23": {
+  "request": "pattern { X [upos=VERB] } pattern { X [upos=NOUN] }",
+  "error": true
+ },
+ "merge 24": {
+  "request": "pattern { X [upos=VERB] } without { X [upos=NOUN] }",
+  "count": 5,
+  "fnv1a64": "cac8715b31ad9be5"
+ },
+ "merge 25": {
+  "request": "pattern { X [upos=VERB]|[upos=NOUN]; X [upos=NOUN] }",
+  "count": 8,
+  "fnv1a64": "d42fc367302d528b"
+ },
+ "merge 26": {
+  "request": "pattern { X [upos=VERB]; X [upos=NOUN]|[upos=ADJ] }",
+  "error": true
+ },
+ "merge 27": {
+  "request": "pattern { X [upos=ADP]; X [upos<>VERB] }",
+  "count": 2,
+  "fnv1a64": "d40f44f4016277da"
+ },
+ "merge 28": {
+  "request": "pattern { X [upos=ADP]; X [upos=ADP|VERB] }",
+  "count": 2,
+  "fnv1a64": "d40f44f4016277da"
+ },
+ "merge 29": {
+  "request": "pattern { X [!upos]; X [!upos] }",
+  "count": 14,
+  "fnv1a64": "497a6905cf2783f9"
+ },
+ "merge 30": {
+  "request": "pattern { X [upos=NOUN]; X [upos<>NOUN|VERB] }",
+  "error": true
+ },
+ "merge 31": {
+  "request": "pattern { X [form]; X [form=re\"a.*\"] }",
+  "error": true
+ },
+ "merge 32": {
+  "request": "pattern { X [!form]; X [form=re\"a.*\"] }",
+  "error": true
+ },
+ "merge 33": {
+  "request": "pattern { X [form=re\"a.*\"]; X [form] }",
+  "error": true
+ },
+ "merge 34": {
+  "request": "pattern { X [upos=VERB, upos<>NOUN] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "merge 35": {
+  "request": "pattern { X [upos=VERB, !upos] }",
+  "count": 5,
+  "fnv1a64": "cac8715b31ad9be5"
+ },
+ "merge 36": {
+  "request": "pattern { X [upos=VERB, lemma=a, upos=VERB] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "merge 37": {
+  "request": "pattern { X [upos=X] } without { Y [upos=NOUN]; Y [upos=VERB] }",
+  "count": 30,
+  "fnv1a64": "d927d67a7ef9a41e"
+ },
+ "merge 38": {
+  "request": "pattern { X [upos=X] } without { Y [upos=NOUN]; Y [upos=NOUN] }",
+  "count": 30,
+  "fnv1a64": "d927d67a7ef9a41e"
+ },
+ "merge 39": {
+  "request": "pattern { X [upos=X] } without { X [upos=NOUN]; X [upos=VERB] }",
+  "count": 30,
+  "fnv1a64": "d927d67a7ef9a41e"
+ },
+ "merge 40": {
+  "request": "pattern { X [upos=X] } with { Y [upos=NOUN]; Y [upos=VERB] }",
+  "error": true
+ },
+ "merge 41": {
+  "request": "pattern { X [upos=X]|[upos=NOUN]; X [upos=X]|[upos=VERB] }",
+  "count": 30,
+  "fnv1a64": "d927d67a7ef9a41e"
+ },
+ "merge 42": {
+  "request": "pattern { X [upos=NOUN]|[upos=X]; X [form=ab]|[Case=Nom] }",
+  "count": 1,
+  "fnv1a64": "124c72b7834a17e6"
+ },
+ "merge 43": {
+  "request": "pattern { X [upos=NOUN, Case=Nom]; X [Case<>Nom]|[Case=Nom] }",
+  "count": 1,
+  "fnv1a64": "124c72b7834a17e6"
+ },
+ "merge 44": {
+  "request": "pattern { X -[1=nsubj, 1=nsubj]-> Y }",
+  "count": 8,
+  "fnv1a64": "3bea52fdf8029187"
+ },
+ "merge 45": {
+  "request": "pattern { X [form=re\"a.*\"]|[upos=NOUN]; X [form=\"ab\"] }",
+  "error": true
+ },
+ "merge 46": {
+  "request": "pattern { X [form=/a.*/]; X [upos=X] }",
+  "count": 9,
+  "fnv1a64": "c8e17d4a1a4530eb"
+ },
+ "plan 2out": {
+  "request": "pattern { X -> Y; X -> Z }",
+  "count": 144,
+  "fnv1a64": "4c33ba92be4a36e1"
+ },
+ "plan 2out named": {
+  "request": "pattern { e1: X -> Y; e2: X -> Z }",
+  "count": 144,
+  "fnv1a64": "030c10975660652d"
+ },
+ "plan 2out labeled": {
+  "request": "pattern { X -[dep]-> Y; X -[dep]-> Z }",
+  "count": 34,
+  "fnv1a64": "e3ebf0bec403b431"
+ },
+ "plan 3out": {
+  "request": "pattern { X -> Y; X -> Z; X -> W }",
+  "count": 144,
+  "fnv1a64": "d0ab0258d5cb923f"
+ },
+ "plan 2in": {
+  "request": "pattern { Y -> X; Z -> X; X [upos=X] }",
+  "count": 9,
+  "fnv1a64": "7bda332cec88d71b"
+ },
+ "plan chain+branch": {
+  "request": "pattern { X -> Y; Y -> Z; X -> W }",
+  "count": 47,
+  "fnv1a64": "fc37d59855916077"
+ },
+ "plan branch+chain": {
+  "request": "pattern { X -> W; X -> Y; Y -> Z }",
+  "count": 47,
+  "fnv1a64": "fc37d59855916077"
+ },
+ "plan decl nodes": {
+  "request": "pattern { X []; Y []; Z []; X -> Y; X -> Z }",
+  "count": 144,
+  "fnv1a64": "4c33ba92be4a36e1"
+ },
+ "plan decl rev": {
+  "request": "pattern { Z []; Y []; X []; X -> Y; X -> Z }",
+  "count": 144,
+  "fnv1a64": "4c33ba92be4a36e1"
+ },
+ "plan mixed in/out": {
+  "request": "pattern { X -> Y; Z -> X }",
+  "count": 114,
+  "fnv1a64": "becd67bd6772d2cf"
+ },
+ "plan two trees": {
+  "request": "pattern { A -> B; C -> D; A -> E }",
+  "count": 176,
+  "fnv1a64": "9bcecfc274fdc2e3"
+ },
+ "plan tri": {
+  "request": "pattern { X -> Y; X -> Z; Y -> Z }",
+  "count": 10,
+  "fnv1a64": "216e705a6c0afcfb"
+ },
+ "plan nodes only": {
+  "request": "pattern { X [upos=X]; Y [upos=X] }",
+  "count": 76,
+  "fnv1a64": "8b021756cec9aedb"
+ },
+ "plan cycle": {
+  "request": "pattern { X -> Y; Y -> X }",
+  "count": 8,
+  "fnv1a64": "e8b42ba34f4a4664"
+ },
+ "plan cycle3": {
+  "request": "pattern { X -> Y; Y -> Z; Z -> X }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "plan two roots join": {
+  "request": "pattern { X -> Y; Y -> Z; W -> Z }",
+  "count": 15,
+  "fnv1a64": "0e82063e38a4922d"
+ },
+ "plan named parallel": {
+  "request": "pattern { e: X -> Y; f: X -> Y }",
+  "count": 156,
+  "fnv1a64": "a48a2b347729f00a"
+ },
+ "plan named parallel rev": {
+  "request": "pattern { f: X -> Y; e: X -> Y }",
+  "count": 156,
+  "fnv1a64": "a48a2b347729f00a"
+ },
+ "plan unnamed parallel": {
+  "request": "pattern { X -> Y; X -> Y }",
+  "count": 94,
+  "fnv1a64": "ddbb5934110b2010"
+ },
+ "plan mixed parallel": {
+  "request": "pattern { e: X -> Y; X -[dep]-> Y }",
+  "count": 30,
+  "fnv1a64": "c5807494d7255d0f"
+ },
+ "plan self loop": {
+  "request": "pattern { X -> X; X -> Y }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "plan star": {
+  "request": "pattern { X -> Y; * -> X }",
+  "count": 68,
+  "fnv1a64": "924b7cb46f099940"
+ },
+ "plan dollar": {
+  "request": "pattern { X -> Y$; X -> Z }",
+  "count": 300,
+  "fnv1a64": "ecbb6f91ba22aea4"
+ },
+ "plan lower case names": {
+  "request": "pattern { a -> b; a -> C }",
+  "count": 144,
+  "fnv1a64": "dacd5b699f12cf59"
+ },
+ "plan digits": {
+  "request": "pattern { X1 -> X2; X1 -> X10 }",
+  "count": 144,
+  "fnv1a64": "04a9f64146dd4d65"
+ },
+ "plan order constraint": {
+  "request": "pattern { X -> Y; X -> Z; Y < Z }",
+  "count": 17,
+  "fnv1a64": "f0ddd47019c32f6a"
+ },
+ "plan with": {
+  "request": "pattern { X -> Y; X -> Z } with { Y -> W }",
+  "count": 24,
+  "fnv1a64": "756997925060f54d"
+ },
+ "plan long": {
+  "request": "pattern { A -> B; B -> C; A -> D; D -> E; C -> F }",
+  "count": 4,
+  "fnv1a64": "b0e4988c1b1d4351"
+ },
+ "plan named 3": {
+  "request": "pattern { e: A -> B; f: A -> C; g: C -> D }",
+  "count": 47,
+  "fnv1a64": "68d43afde07cf0d2"
+ },
+ "plan probe 1": {
+  "request": "pattern { e: X -> Y; f: X -> Y; Y [upos=N] }",
+  "count": 0,
+  "fnv1a64": "09612b07b5ecb5a5"
+ },
+ "plan probe 2": {
+  "request": "pattern { f: X -> Y; e: X -> Y }",
+  "count": 156,
+  "fnv1a64": "a48a2b347729f00a"
+ },
+ "plan probe 3": {
+  "request": "pattern { e: X -> Y; f: X -> Y; g: X -> Y }",
+  "count": 280,
+  "fnv1a64": "ce2ff3e7e30f00f4"
+ },
+ "plan probe 4": {
+  "request": "pattern { b: X -> Y; a: X -> Y }",
+  "count": 156,
+  "fnv1a64": "dd19a5e3a588f76a"
+ },
+ "plan probe 5": {
+  "request": "pattern { g: X -> Y; f: X -> Y; Y -> Z }",
+  "count": 202,
+  "fnv1a64": "bbca8bccd57a5615"
+ },
+ "plan probe 6": {
+  "request": "pattern { g: X -> Y; f: X -> Y; h: Y -> Z }",
+  "count": 202,
+  "fnv1a64": "321ffbfcc8c502eb"
+ },
+ "plan probe 7": {
+  "request": "pattern { e: X -> Y; f: X -> Y; X -> Z }",
+  "count": 244,
+  "fnv1a64": "cc8874c8d38db213"
+ },
+ "plan probe 8": {
+  "request": "pattern { e: X -> Y; f: X -> Y; h: X -> Z }",
+  "count": 244,
+  "fnv1a64": "ca3599b157bbb595"
+ },
+ "plan probe 9": {
+  "request": "pattern { e: X -> Y; f: X -> Y; a: X -> Z }",
+  "count": 244,
+  "fnv1a64": "54cd8238cecca16b"
+ },
+ "plan probe 10": {
+  "request": "pattern { e: X -> Y; X -> Y }",
+  "count": 94,
+  "fnv1a64": "5ef95578b7efcdf5"
+ },
+ "plan probe 11": {
+  "request": "pattern { X -> Y; e: X -> Y; f: X -> Y }",
+  "count": 156,
+  "fnv1a64": "a48a2b347729f00a"
+ },
+ "plan probe 12": {
+  "request": "pattern { e: X -> Y; f: Y -> Z; g: X -> Z }",
+  "count": 10,
+  "fnv1a64": "74015712dcbfa6ec"
+ },
+ "plan probe 13": {
+  "request": "pattern { e: X -> Y; f: Y -> X }",
+  "count": 10,
+  "fnv1a64": "370afe1e7d02eb99"
+ },
+ "plan probe 14": {
+  "request": "pattern { X -> Y; X -> Z; e: Y -> W; f: Z -> W }",
+  "count": 4,
+  "fnv1a64": "debc36fab1e1d7e1"
+ },
+ "plan probe 15": {
+  "request": "pattern { A -> B; A -> C; B < C }",
+  "count": 17,
+  "fnv1a64": "ccd2f75f6865d81b"
+ },
+ "plan probe 16": {
+  "request": "pattern { A -> B; A -> C; C < B }",
+  "count": 17,
+  "fnv1a64": "6b7f481f6755b59b"
+ },
+ "plan probe 17": {
+  "request": "pattern { A -> B; C -> D; A < D }",
+  "count": 34,
+  "fnv1a64": "4833331259ea2f09"
+ },
+ "plan probe 18": {
+  "request": "pattern { A -> B; C -> D; B < C }",
+  "count": 13,
+  "fnv1a64": "ac3b0cfad2f62126"
+ },
+ "plan probe 19": {
+  "request": "pattern { A -> B; C -> D; C < B }",
+  "count": 34,
+  "fnv1a64": "ab8e2a742b252d95"
+ },
+ "plan probe 20": {
+  "request": "pattern { A -> B; C -> D; D < A }",
+  "count": 13,
+  "fnv1a64": "d5c4f8c431c6452e"
+ },
+ "plan probe 21": {
+  "request": "pattern { A -> C; A -> B; B < C }",
+  "count": 17,
+  "fnv1a64": "ccd2f75f6865d81b"
+ },
+ "plan probe 22": {
+  "request": "pattern { A []; X -> Y; A < Y }",
+  "count": 74,
+  "fnv1a64": "c5abf57f192de48e"
+ },
+ "plan probe 23": {
+  "request": "pattern { A []; X -> Y; Y < A }",
+  "count": 43,
+  "fnv1a64": "8f8ab206e248af94"
+ },
+ "plan probe 24": {
+  "request": "pattern { X -> Y }",
+  "count": 94,
+  "fnv1a64": "ddbb5934110b2010"
+ },
+ "plan probe 25": {
+  "request": "pattern { X -> Y; W -> Z; Y < Z }",
+  "count": 13,
+  "fnv1a64": "0d6987e8b0aeaa80"
+ },
+ "plan probe 26": {
+  "request": "pattern { X -> Y; W -> Z; Z < Y }",
+  "count": 13,
+  "fnv1a64": "b049b2b0a775b807"
+ },
+ "plan probe 27": {
+  "request": "pattern { X -> Y; X -> Z }",
+  "count": 144,
+  "fnv1a64": "4c33ba92be4a36e1"
+ },
+ "plan probe 28": {
+  "request": "pattern { X -> Y; X -> Z; X < Y }",
+  "count": 16,
+  "fnv1a64": "6a09b4c1dc84e332"
+ },
+ "plan probe 29": {
+  "request": "pattern { X -> Y; X -> Z; X < Z }",
+  "count": 24,
+  "fnv1a64": "3340fa5e20b23a53"
+ },
+ "plan probe 30": {
+  "request": "pattern { X -> Y; X -> Z; X << Y }",
+  "count": 74,
+  "fnv1a64": "f4bcd24a1c27dded"
+ },
+ "plan probe 31": {
+  "request": "pattern { X -> Y; X -> Z; X.form <> \"q\" }",
+  "count": 144,
+  "fnv1a64": "4c33ba92be4a36e1"
+ },
+ "plan probe 32": {
+  "request": "pattern { X -> Y; X -> Z; X.form <> Y.form }",
+  "count": 144,
+  "fnv1a64": "4c33ba92be4a36e1"
+ },
+ "plan probe 33": {
+  "request": "pattern { X -> Y; X -> Z; Y < X }",
+  "count": 22,
+  "fnv1a64": "6af99ac04b5127b3"
+ },
+ "plan probe 34": {
+  "request": "pattern { X -> Y; X -> Z; Y < Z; X < Y }",
+  "count": 4,
+  "fnv1a64": "e5eec48351513faa"
+ },
+ "plan probe 35": {
+  "request": "pattern { X -> Y; X -> Z; Y < Z; Y << Z }",
+  "count": 17,
+  "fnv1a64": "f0ddd47019c32f6a"
+ },
+ "plan probe 36": {
+  "request": "pattern { X -> Y; X -> Z; Y << Z }",
+  "count": 72,
+  "fnv1a64": "46ccd8f292dc6771"
+ },
+ "plan probe 37": {
+  "request": "pattern { X -> Y; X -> Z; Y > Z }",
+  "count": 17,
+  "fnv1a64": "baab011f42e6d29a"
+ },
+ "plan probe 38": {
+  "request": "pattern { X -> Y; X -> Z; Y [form<>q] }",
+  "count": 144,
+  "fnv1a64": "4c33ba92be4a36e1"
+ },
+ "plan probe 39": {
+  "request": "pattern { X -> Y; X -> Z; Y.form <> \"q\" }",
+  "count": 144,
+  "fnv1a64": "4c33ba92be4a36e1"
+ },
+ "plan probe 40": {
+  "request": "pattern { X -> Y; X -> Z; Y.form <> Z.form }",
+  "count": 144,
+  "fnv1a64": "4c33ba92be4a36e1"
+ },
+ "plan probe 41": {
+  "request": "pattern { X -> Y; X -> Z; Z < X }",
+  "count": 32,
+  "fnv1a64": "830772d4b1d31a69"
+ },
+ "plan probe 42": {
+  "request": "pattern { X -> Y; X -> Z; Z < Y }",
+  "count": 17,
+  "fnv1a64": "baab011f42e6d29a"
+ },
+ "plan probe 43": {
+  "request": "pattern { X -> Y; X -> Z; Z.form <> \"q\" }",
+  "count": 144,
+  "fnv1a64": "4c33ba92be4a36e1"
+ },
+ "plan probe 44": {
+  "request": "pattern { X -> Y; X -> Z; length(X, Y) = 1 }",
+  "count": 94,
+  "fnv1a64": "67a2577c1b0ca319"
+ },
+ "plan probe 45": {
+  "request": "pattern { X -> Y; X < Y }",
+  "count": 12,
+  "fnv1a64": "e2e2852a3d7ff7c9"
+ },
+ "plan probe 46": {
+  "request": "pattern { X -> Y; X << Y }",
+  "count": 56,
+  "fnv1a64": "650e5693f22025c5"
+ },
+ "plan probe 47": {
+  "request": "pattern { X -> Y; Y -> Z; X -> W; W < Z }",
+  "count": 1,
+  "fnv1a64": "4510887c9c9f4f32"
+ },
+ "plan probe 48": {
+  "request": "pattern { X -> Y; Y -> Z; X -> W; Z < W }",
+  "count": 3,
+  "fnv1a64": "55d621b2637727ef"
+ },
+ "plan probe 49": {
+  "request": "pattern { X -> Y; Y -> Z; X < Y }",
+  "count": 4,
+  "fnv1a64": "467877deba420db4"
+ },
+ "plan probe 50": {
+  "request": "pattern { X -> Y; Y -> Z; X < Z }",
+  "count": 18,
+  "fnv1a64": "2198ceac623c2a48"
+ },
+ "plan probe 51": {
+  "request": "pattern { X -> Y; Y -> Z; Y < Z }",
+  "count": 31,
+  "fnv1a64": "cf7ce38cb8646396"
+ },
+ "plan probe 52": {
+  "request": "pattern { X -> Y; Y < X }",
+  "count": 17,
+  "fnv1a64": "b66af9e9e54fb2a9"
+ },
+ "plan probe 53": {
+  "request": "pattern { X -> Y; Y > X }",
+  "count": 12,
+  "fnv1a64": "e2e2852a3d7ff7c9"
+ },
+ "plan probe 54": {
+  "request": "pattern { X < Y }",
+  "error": true
+ },
+ "plan probe 55": {
+  "request": "pattern { X [upos=V]; Y < X }",
+  "error": true
+ },
+ "plan probe 56": {
+  "request": "pattern { Y < X }",
+  "error": true
+ },
+ "plan probe 57": {
+  "request": "pattern { Z []; X -> Y; X < Z }",
+  "count": 64,
+  "fnv1a64": "19aef8e43e15c02f"
+ },
+ "plan probe 58": {
+  "request": "pattern { Z []; X -> Y; Z < X }",
+  "count": 42,
+  "fnv1a64": "504b38dcb06e5750"
+ },
+ "plan probe 59": {
+  "request": "pattern { X -> Y; Y < Z; Y -> Z }",
+  "count": 31,
+  "fnv1a64": "cf7ce38cb8646396"
+ },
+ "plan probe 60": {
+  "request": "pattern { X -> Y; Y -> Z; Z > Y }",
+  "count": 31,
+  "fnv1a64": "cf7ce38cb8646396"
+ },
+ "plan probe 61": {
+  "request": "pattern { X < Y; X -> Y; Z [] }",
+  "count": 38,
+  "fnv1a64": "268d953c66655f40"
+ }
+}

@@ -1,0 +1,156 @@
+# sent_id = l1
+# text = a b
+1	a	a	X	_	_	2	nsubj	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l2
+# text = a b
+1	a	a	X	_	_	2	obj	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l3
+# text = a b
+1	a	a	X	_	_	2	compl:obl@agent	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l4
+# text = a b
+1	a	a	X	_	_	2	S:suj:obj	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l5
+# text = a b
+1	a	a	X	_	_	2	D:suj:obj	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l6
+# text = a b
+1	a	a	X	_	_	2	comp:aux@tense/m	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l7
+# text = a b
+1	a	a	X	_	_	2	suj:obj	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l8
+# text = a b
+1	a	a	X	_	_	2	E:obj	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l9
+# text = a b
+1	a	a	X	_	_	2	a:b:c	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l10
+# text = a b
+1	a	a	X	_	_	2	a/b	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l11
+# text = a b
+1	a	a	X	_	_	2	x:y@z/w:v	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l12
+# text = a b
+1	a	a	X	_	_	2	a/b@c	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l13
+# text = a b
+1	a	a	X	_	_	2	a@b/c	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l14
+# text = a b
+1	a	a	X	_	_	2	a:b/c	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l15
+# text = a b
+1	a	a	X	_	_	2	S:a@b	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l16
+# text = a b
+1	a	a	X	_	_	2	E:S:a	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l17
+# text = a b
+1	a	a	X	_	_	2	S:E:a	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l18
+# text = a b
+1	a	a	X	_	_	2	@a	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l19
+# text = a b
+1	a	a	X	_	_	2	a:	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l20
+# text = a b
+1	a	a	X	_	_	2	a@	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l21
+# text = a b
+1	a	a	X	_	_	2	a::b	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l22
+# text = a b
+1	a	a	X	_	_	2	S:a/b	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l23
+# text = a b
+1	a	a	X	_	_	2	E:x@y	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l24
+# text = a b
+1	a	a	X	_	_	2	I:a	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l25
+# text = a b
+1	a	a	X	_	_	2	D:a@b	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+
+# sent_id = l26
+# text = a b
+1	a	a	X	_	_	2	mod	_	_
+2	b	b	Y	_	_	0	root	_	_
+3	c	c	Z	_	_	2	mod	_	_
+

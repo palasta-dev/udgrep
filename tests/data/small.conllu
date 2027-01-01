@@ -1,0 +1,16 @@
+# sent_id = s1
+1	Мама	мама	NOUN	_	Case=Nom|Gender=Fem	2	nsubj	2:nsubj	WordId=a
+2	читає	читати	VERB	_	Tense=Pres	0	root	0:root	_
+3	книжки	книжка	NOUN	_	Case=Acc	2	obj	2:obj|4:nsubj	SpaceAfter=No
+4	(	(	PUNCT	_	_	3	nmod:poss	3:nmod:poss	_
+5	ab	ab	X	_	_	3	case:x	3:case:x	_
+
+# sent_id = s2
+1	аа	а	NOUN	_	Case=Gen	2	nsubj	2:nsubj	_
+2	бб	б	VERB	_	_	0	root	0:root	_
+
+# sent_id = s3
+1	Мама	мама	NOUN	_	Case=Nom|Gender=Fem	2	nsubj	_	_
+2	читає	читати	VERB	_	Tense=Pres	0	root	_	_
+3	книжки	книжка	NOUN	_	Case=Acc	2	obj	_	_
+

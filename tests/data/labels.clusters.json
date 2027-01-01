@@ -1,0 +1,46 @@
+{
+ "label": [
+  "pattern { e: X -> Y }",
+  [
+   "e.label"
+  ]
+ ],
+ "label+1": [
+  "pattern { e: X -> Y }",
+  [
+   "e.1",
+   "e.label"
+  ]
+ ],
+ "deep": [
+  "pattern { e: X -> Y }",
+  [
+   "e.deep"
+  ]
+ ],
+ "kind": [
+  "pattern { e: X -> Y }",
+  [
+   "e.kind",
+   "e.type"
+  ]
+ ],
+ "rel": [
+  "pattern { X -> Y }",
+  [
+   "X -> Y"
+  ]
+ ],
+ "relboth": [
+  "pattern { X []; Y [] }",
+  [
+   "X <-> Y"
+  ]
+ ],
+ "tuple": [
+  "pattern { e: X -> Y }",
+  [
+   "(e.label, X.upos)"
+  ]
+ ]
+}

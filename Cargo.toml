@@ -1,0 +1,28 @@
+[package]
+name = "udgrep"
+version = "0.1.0"
+edition = "2021"
+description = "Fast search of Universal Dependencies treebanks with Grew-compatible requests"
+license = "MIT"
+readme = "README.md"
+
+[lib]
+name = "udgrep"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "udgrep"
+path = "src/bin/udgrep.rs"
+
+[features]
+python = ["dep:pyo3"]
+
+[dependencies]
+pyo3 = { version = "0.30.1", features = ["extension-module", "abi3-py39"], optional = true }
+
+[profile.release]
+lto = true
+codegen-units = 1
+
+[dev-dependencies]
+serde_json = "1.0.154"

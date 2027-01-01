@@ -1,0 +1,360 @@
+{
+ "node feat": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "X.Case"
+  ]
+ ],
+ "two keys": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "X.Case",
+   "X.Gender"
+  ]
+ ],
+ "three keys": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "X.Case",
+   "X.Gender",
+   "meta.sent_id"
+  ]
+ ],
+ "same key twice": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "X.Case",
+   "X.Case"
+  ]
+ ],
+ "fallback": [
+  "pattern { X [] }",
+  [
+   "X.Gender/Case/upos"
+  ]
+ ],
+ "__out__": [
+  "pattern { X [] }",
+  [
+   "X.__out__"
+  ]
+ ],
+ "__id__": [
+  "pattern { X [upos=VERB] }",
+  [
+   "X.__id__"
+  ]
+ ],
+ "__out__ gap": [
+  "pattern { X [] }",
+  [
+   "X.__out__[gap=2]"
+  ]
+ ],
+ "edge label": [
+  "pattern { e: X -> Y }",
+  [
+   "e.label"
+  ]
+ ],
+ "edge label + enh": [
+  "pattern { e: X -> Y }",
+  [
+   "e.label",
+   "e.enhanced"
+  ]
+ ],
+ "edge 1": [
+  "pattern { e: X -> Y }",
+  [
+   "e.1"
+  ]
+ ],
+ "edge 2": [
+  "pattern { e: X -> Y }",
+  [
+   "e.2"
+  ]
+ ],
+ "edge length": [
+  "pattern { e: X -> Y }",
+  [
+   "e.length"
+  ]
+ ],
+ "edge delta": [
+  "pattern { e: X -> Y }",
+  [
+   "e.delta"
+  ]
+ ],
+ "edge fallback": [
+  "pattern { e: X -> Y }",
+  [
+   "e.2/1"
+  ]
+ ],
+ "meta": [
+  "pattern { X [upos=VERB] }",
+  [
+   "meta.sent_id"
+  ]
+ ],
+ "meta undefined": [
+  "pattern { X [upos=VERB] }",
+  [
+   "meta.nope"
+  ]
+ ],
+ "meta two": [
+  "pattern { X [upos=VERB] }",
+  [
+   "meta.sent_id/text"
+  ]
+ ],
+ "rel": [
+  "pattern { X -> Y }",
+  [
+   "X -> Y"
+  ]
+ ],
+ "rel any": [
+  "pattern { X [upos=VERB]; Y [] }",
+  [
+   "X -> Y"
+  ]
+ ],
+ "rel both": [
+  "pattern { X [upos=VERB]; Y [] }",
+  [
+   "X <-> Y"
+  ]
+ ],
+ "rel both rev": [
+  "pattern { X -> Y }",
+  [
+   "Y <-> X"
+  ]
+ ],
+ "order 2": [
+  "pattern { X [upos=NOUN]; Y [upos=VERB] }",
+  [
+   "X#Y"
+  ]
+ ],
+ "order 3": [
+  "pattern { X [upos=NOUN]; Y [upos=VERB]; Z [upos=DET] }",
+  [
+   "Z#X#Y"
+  ]
+ ],
+ "length": [
+  "pattern { X [upos=NOUN]; Y [upos=VERB] }",
+  [
+   "length(X,Y)"
+  ]
+ ],
+ "delta": [
+  "pattern { X [upos=NOUN]; Y [upos=VERB] }",
+  [
+   "delta(X, Y)"
+  ]
+ ],
+ "whether edge": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "{X -[nsubj]-> *}"
+  ]
+ ],
+ "whether star in": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "{* -[nsubj]-> X}"
+  ]
+ ],
+ "whether new node": [
+  "pattern { X [upos=VERB] }",
+  [
+   "{ X -> Y; Y [upos=NOUN] }"
+  ]
+ ],
+ "whether order": [
+  "pattern { X [upos=NOUN]; Y [upos=VERB] }",
+  [
+   "{X << Y}"
+  ]
+ ],
+ "whether meta": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "{meta.sent_id = a1}"
+  ]
+ ],
+ "whether global": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "{global.is_projective}"
+  ]
+ ],
+ "whether + feat": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "{X -[nsubj]-> *}",
+   "X.Number"
+  ]
+ ],
+ "whether bad": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "{ without { X [form=a] } }"
+  ]
+ ],
+ "tuple": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "(X.Case, X.Gender)"
+  ]
+ ],
+ "tuple nested": [
+  "pattern { e: X -> Y }",
+  [
+   "(X.upos, (e.label, Y.upos))"
+  ]
+ ],
+ "tuple one": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "(X.Number)"
+  ]
+ ],
+ "tuple label": [
+  "pattern { e: X -> Y }",
+  [
+   "(e.label, Y.upos)"
+  ]
+ ],
+ "gap": [
+  "pattern { X [Dur] }",
+  [
+   "X.Dur[gap=100]"
+  ]
+ ],
+ "gap min max": [
+  "pattern { X [Dur] }",
+  [
+   "X.Dur[gap=100, min=0, max=200]"
+  ]
+ ],
+ "gap min": [
+  "pattern { X [Dur] }",
+  [
+   "X.Dur[gap=50,min=10]"
+  ]
+ ],
+ "gap max": [
+  "pattern { X [Dur] }",
+  [
+   "X.Dur[gap=50,max=100]"
+  ]
+ ],
+ "gap float": [
+  "pattern { X [Dur] }",
+  [
+   "X.Dur[gap=2.5]"
+  ]
+ ],
+ "gap no gap": [
+  "pattern { X [Dur] }",
+  [
+   "X.Dur[min=0,max=100]"
+  ]
+ ],
+ "gap non numeric": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "X.form[gap=2]"
+  ]
+ ],
+ "gap undefined": [
+  "pattern { X [] }",
+  [
+   "X.Dur[gap=2]"
+  ]
+ ],
+ "sep": [
+  "pattern { X [T] }",
+  [
+   "X.T[sep=\"-\",index=1]"
+  ]
+ ],
+ "sep 0": [
+  "pattern { X [T] }",
+  [
+   "X.T[index=0, sep=\"-\"]"
+  ]
+ ],
+ "sep out": [
+  "pattern { X [T] }",
+  [
+   "X.T[sep=\"-\",index=5]"
+  ]
+ ],
+ "spaces": [
+  "pattern { X [upos=NOUN] }",
+  [
+   " X.Case "
+  ]
+ ],
+ "bad ident": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "X"
+  ]
+ ],
+ "undeclared": [
+  "pattern { X [upos=NOUN] }",
+  [
+   "Y.Case"
+  ]
+ ],
+ "with node": [
+  "pattern { X [upos=NOUN] } with { X -> Y }",
+  [
+   "Y.upos"
+  ]
+ ],
+ "undeclared edge": [
+  "pattern { X -> Y }",
+  [
+   "e.label"
+  ]
+ ],
+ "no keys": [
+  "pattern { X [upos=NOUN] }",
+  []
+ ],
+ "global request": [
+  "global { is_tree }",
+  [
+   "meta.sent_id"
+  ]
+ ],
+ "without + key": [
+  "pattern { X [upos=VERB] } without { X -[nsubj]-> Y }",
+  [
+   "X.Tense"
+  ]
+ ],
+ "dollar": [
+  "pattern { X [upos=NOUN]; Y$ [upos=NOUN] }",
+  [
+   "X.Case"
+  ]
+ ],
+ "cluster error": [
+  "pattern { X [T]; X.T > 1 }",
+  [
+   "X.form"
+  ]
+ ]
+}

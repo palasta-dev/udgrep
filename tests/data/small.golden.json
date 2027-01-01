@@ -1,0 +1,4838 @@
+{
+ "atom nsubj": {
+  "request": "pattern { X -[nsubj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "feat1 nsubj": {
+  "request": "pattern { X -[1=nsubj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "4"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "neg nsubj": {
+  "request": "pattern { X [upos=VERB]; X -[^nsubj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh nsubj": {
+  "request": "pattern { X -[E:nsubj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "4"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom obj": {
+  "request": "pattern { X -[obj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "feat1 obj": {
+  "request": "pattern { X -[1=obj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "neg obj": {
+  "request": "pattern { X [upos=VERB]; X -[^obj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh obj": {
+  "request": "pattern { X -[E:obj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom obl": {
+  "request": "pattern { X -[obl]-> Y }",
+  "matches": []
+ },
+ "feat1 obl": {
+  "request": "pattern { X -[1=obl]-> Y }",
+  "matches": []
+ },
+ "neg obl": {
+  "request": "pattern { X [upos=VERB]; X -[^obl]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh obl": {
+  "request": "pattern { X -[E:obl]-> Y }",
+  "matches": []
+ },
+ "atom case": {
+  "request": "pattern { X -[case]-> Y }",
+  "matches": []
+ },
+ "feat1 case": {
+  "request": "pattern { X -[1=case]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "5",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "5",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "neg case": {
+  "request": "pattern { X [upos=VERB]; X -[^case]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh case": {
+  "request": "pattern { X -[E:case]-> Y }",
+  "matches": []
+ },
+ "atom amod": {
+  "request": "pattern { X -[amod]-> Y }",
+  "matches": []
+ },
+ "feat1 amod": {
+  "request": "pattern { X -[1=amod]-> Y }",
+  "matches": []
+ },
+ "neg amod": {
+  "request": "pattern { X [upos=VERB]; X -[^amod]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh amod": {
+  "request": "pattern { X -[E:amod]-> Y }",
+  "matches": []
+ },
+ "atom det": {
+  "request": "pattern { X -[det]-> Y }",
+  "matches": []
+ },
+ "feat1 det": {
+  "request": "pattern { X -[1=det]-> Y }",
+  "matches": []
+ },
+ "neg det": {
+  "request": "pattern { X [upos=VERB]; X -[^det]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh det": {
+  "request": "pattern { X -[E:det]-> Y }",
+  "matches": []
+ },
+ "atom advmod": {
+  "request": "pattern { X -[advmod]-> Y }",
+  "matches": []
+ },
+ "feat1 advmod": {
+  "request": "pattern { X -[1=advmod]-> Y }",
+  "matches": []
+ },
+ "neg advmod": {
+  "request": "pattern { X [upos=VERB]; X -[^advmod]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh advmod": {
+  "request": "pattern { X -[E:advmod]-> Y }",
+  "matches": []
+ },
+ "atom root": {
+  "request": "pattern { X -[root]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "feat1 root": {
+  "request": "pattern { X -[1=root]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "neg root": {
+  "request": "pattern { X [upos=VERB]; X -[^root]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh root": {
+  "request": "pattern { X -[E:root]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "atom punct": {
+  "request": "pattern { X -[punct]-> Y }",
+  "matches": []
+ },
+ "feat1 punct": {
+  "request": "pattern { X -[1=punct]-> Y }",
+  "matches": []
+ },
+ "neg punct": {
+  "request": "pattern { X [upos=VERB]; X -[^punct]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh punct": {
+  "request": "pattern { X -[E:punct]-> Y }",
+  "matches": []
+ },
+ "atom nmod": {
+  "request": "pattern { X -[nmod]-> Y }",
+  "matches": []
+ },
+ "feat1 nmod": {
+  "request": "pattern { X -[1=nmod]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "4",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "4",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "neg nmod": {
+  "request": "pattern { X [upos=VERB]; X -[^nmod]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh nmod": {
+  "request": "pattern { X -[E:nmod]-> Y }",
+  "matches": []
+ },
+ "atom conj": {
+  "request": "pattern { X -[conj]-> Y }",
+  "matches": []
+ },
+ "feat1 conj": {
+  "request": "pattern { X -[1=conj]-> Y }",
+  "matches": []
+ },
+ "neg conj": {
+  "request": "pattern { X [upos=VERB]; X -[^conj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh conj": {
+  "request": "pattern { X -[E:conj]-> Y }",
+  "matches": []
+ },
+ "atom cop": {
+  "request": "pattern { X -[cop]-> Y }",
+  "matches": []
+ },
+ "feat1 cop": {
+  "request": "pattern { X -[1=cop]-> Y }",
+  "matches": []
+ },
+ "neg cop": {
+  "request": "pattern { X [upos=VERB]; X -[^cop]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh cop": {
+  "request": "pattern { X -[E:cop]-> Y }",
+  "matches": []
+ },
+ "atom xcomp": {
+  "request": "pattern { X -[xcomp]-> Y }",
+  "matches": []
+ },
+ "feat1 xcomp": {
+  "request": "pattern { X -[1=xcomp]-> Y }",
+  "matches": []
+ },
+ "neg xcomp": {
+  "request": "pattern { X [upos=VERB]; X -[^xcomp]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh xcomp": {
+  "request": "pattern { X -[E:xcomp]-> Y }",
+  "matches": []
+ },
+ "atom iobj": {
+  "request": "pattern { X -[iobj]-> Y }",
+  "matches": []
+ },
+ "feat1 iobj": {
+  "request": "pattern { X -[1=iobj]-> Y }",
+  "matches": []
+ },
+ "neg iobj": {
+  "request": "pattern { X [upos=VERB]; X -[^iobj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh iobj": {
+  "request": "pattern { X -[E:iobj]-> Y }",
+  "matches": []
+ },
+ "atom det:numgov": {
+  "request": "pattern { X -[det:numgov]-> Y }",
+  "matches": []
+ },
+ "feat1 det:numgov": {
+  "request": "pattern { X -[1=det]-> Y }",
+  "matches": []
+ },
+ "neg det:numgov": {
+  "request": "pattern { X [upos=VERB]; X -[^det:numgov]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh det:numgov": {
+  "request": "pattern { X -[E:det:numgov]-> Y }",
+  "matches": []
+ },
+ "atom nummod:gov": {
+  "request": "pattern { X -[nummod:gov]-> Y }",
+  "matches": []
+ },
+ "feat1 nummod:gov": {
+  "request": "pattern { X -[1=nummod]-> Y }",
+  "matches": []
+ },
+ "neg nummod:gov": {
+  "request": "pattern { X [upos=VERB]; X -[^nummod:gov]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh nummod:gov": {
+  "request": "pattern { X -[E:nummod:gov]-> Y }",
+  "matches": []
+ },
+ "atom acl:relcl": {
+  "request": "pattern { X -[acl:relcl]-> Y }",
+  "matches": []
+ },
+ "feat1 acl:relcl": {
+  "request": "pattern { X -[1=acl]-> Y }",
+  "matches": []
+ },
+ "neg acl:relcl": {
+  "request": "pattern { X [upos=VERB]; X -[^acl:relcl]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh acl:relcl": {
+  "request": "pattern { X -[E:acl:relcl]-> Y }",
+  "matches": []
+ },
+ "atom flat:name": {
+  "request": "pattern { X -[flat:name]-> Y }",
+  "matches": []
+ },
+ "feat1 flat:name": {
+  "request": "pattern { X -[1=flat]-> Y }",
+  "matches": []
+ },
+ "neg flat:name": {
+  "request": "pattern { X [upos=VERB]; X -[^flat:name]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh flat:name": {
+  "request": "pattern { X -[E:flat:name]-> Y }",
+  "matches": []
+ },
+ "atom advcl:svc": {
+  "request": "pattern { X -[advcl:svc]-> Y }",
+  "matches": []
+ },
+ "feat1 advcl:svc": {
+  "request": "pattern { X -[1=advcl]-> Y }",
+  "matches": []
+ },
+ "neg advcl:svc": {
+  "request": "pattern { X [upos=VERB]; X -[^advcl:svc]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh advcl:svc": {
+  "request": "pattern { X -[E:advcl:svc]-> Y }",
+  "matches": []
+ },
+ "atom parataxis:discourse": {
+  "request": "pattern { X -[parataxis:discourse]-> Y }",
+  "matches": []
+ },
+ "feat1 parataxis:discourse": {
+  "request": "pattern { X -[1=parataxis]-> Y }",
+  "matches": []
+ },
+ "neg parataxis:discourse": {
+  "request": "pattern { X [upos=VERB]; X -[^parataxis:discourse]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "enh parataxis:discourse": {
+  "request": "pattern { X -[E:parataxis:discourse]-> Y }",
+  "matches": []
+ },
+ "named edge": {
+  "request": "pattern { e: X -[nsubj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "named edge feat": {
+  "request": "pattern { e: X -[1=nmod|obl]-> Y; Y [Case=Gen] }",
+  "matches": []
+ },
+ "named any edge": {
+  "request": "pattern { e: X -> Y; Y [upos=ADP] }",
+  "matches": []
+ },
+ "two named": {
+  "request": "pattern { e: V -[nsubj]-> S; f: V -[obj]-> O }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "S": "1",
+      "O": "3"
+     },
+     "edges": {
+      "f": {
+       "source": "2",
+       "label": "obj",
+       "target": "3"
+      },
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "S": "1",
+      "O": "3"
+     },
+     "edges": {
+      "f": {
+       "source": "2",
+       "label": "obj",
+       "target": "3"
+      },
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "star in": {
+  "request": "pattern { X [upos=NOUN]; * -[nsubj]-> X }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "star out": {
+  "request": "pattern { X [upos=VERB]; X -[obj]-> * }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "order imm": {
+  "request": "pattern { A [upos=ADJ]; N [upos=NOUN]; A < N }",
+  "matches": []
+ },
+ "order prec": {
+  "request": "pattern { A [upos=ADJ]; N [upos=NOUN]; A << N }",
+  "matches": []
+ },
+ "order gt": {
+  "request": "pattern { A [upos=ADJ]; N [upos=NOUN]; N > A }",
+  "matches": []
+ },
+ "order gtgt": {
+  "request": "pattern { A [upos=ADJ]; N [upos=NOUN]; N >> A }",
+  "matches": []
+ },
+ "feat eq": {
+  "request": "pattern { A [upos=ADJ]; N [upos=NOUN]; N -[amod]-> A; A.Case = N.Case }",
+  "matches": []
+ },
+ "feat ne": {
+  "request": "pattern { A [upos=ADJ]; N [upos=NOUN]; N -[amod]-> A; A.Gender <> N.Gender }",
+  "matches": []
+ },
+ "feat str": {
+  "request": "pattern { N [upos=NOUN]; N.Case = \"Ins\" }",
+  "matches": []
+ },
+ "feat re": {
+  "request": "pattern { N [upos=NOUN]; N.lemma = re\".*ння\" }",
+  "matches": []
+ },
+ "has": {
+  "request": "pattern { N [upos=VERB]; N.Aspect }",
+  "matches": []
+ },
+ "has not": {
+  "request": "pattern { N [upos=VERB]; !N.Aspect }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "N": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "N": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "N": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "absent": {
+  "request": "pattern { N [upos=VERB, !Tense] }",
+  "matches": [
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "N": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "present star": {
+  "request": "pattern { N [upos=VERB, Tense=*] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "N": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "N": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "present bare": {
+  "request": "pattern { N [upos=NOUN, Animacy] }",
+  "matches": []
+ },
+ "with": {
+  "request": "pattern { V [upos=VERB] } with { V -[obj]-> O; O [Case=Acc] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "V": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "V": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "with2": {
+  "request": "pattern { V [upos=VERB] } with { V -[nsubj]-> S } with { V -[obl]-> O }",
+  "matches": []
+ },
+ "dominance": {
+  "request": "pattern { V [upos=VERB, VerbForm=Inf]; R [upos=VERB, VerbForm=Fin]; R ->> V }",
+  "matches": []
+ },
+ "fs disj": {
+  "request": "pattern { X [upos=VERB, VerbForm=Inf]|[upos=AUX] }",
+  "matches": []
+ },
+ "ne vals": {
+  "request": "pattern { X [upos=NOUN, Case<>Nom|Acc|Gen] }",
+  "matches": []
+ },
+ "re ne": {
+  "request": "pattern { X [upos=NOUN, lemma<>re\".*а\"] }",
+  "matches": []
+ },
+ "edge re": {
+  "request": "pattern { X -[re\"nmod.*\\|obl.*\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "4",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "edge re enh": {
+  "request": "pattern { X -[re\"E:o.*\"]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "edge feat2": {
+  "request": "pattern { X -[2=*]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "4",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "4",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "5",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "5",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "edge feat !2": {
+  "request": "pattern { X [upos=NOUN]; X -[1=det, !2]-> Y }",
+  "matches": []
+ },
+ "edge feat 2<>": {
+  "request": "pattern { X -[1=det, 2<>numgov]-> Y }",
+  "matches": []
+ },
+ "anchor": {
+  "request": "pattern { X [form=\"__0__\"] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "0"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "anchor edge": {
+  "request": "pattern { X -> Y; Y [upos=VERB] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "triangle": {
+  "request": "pattern { A -> B; B -> C; A -> C }",
+  "matches": []
+ },
+ "chain3": {
+  "request": "pattern { V [upos=VERB]; V -[obl]-> N; N -[case]-> P; N -[amod]-> A }",
+  "matches": []
+ },
+ "in-edge start": {
+  "request": "pattern { P [upos=ADP]; N -[case]-> P; V -[obl]-> N }",
+  "matches": []
+ },
+ "disconnected 3": {
+  "request": "pattern { A [upos=ADP]; B [upos=PUNCT]; C [lemma=\"і\"] }",
+  "matches": []
+ },
+ "without new 2": {
+  "request": "pattern { V [upos=VERB] } without { V -[nsubj]-> S; S -[amod]-> A }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "V": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "V": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "V": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "without inj": {
+  "request": "pattern { X [upos=NOUN] } without { Y [upos=NOUN] }",
+  "matches": [
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "without inj3": {
+  "request": "pattern { X [upos=NOUN] } without { Y [upos=NOUN]; Z [upos=NOUN] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "without bound edge": {
+  "request": "pattern { V [upos=VERB]; N [upos=NOUN]; V -> N } without { V -[obj]-> N }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "1"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "dollar": {
+  "request": "pattern { X [upos=NOUN]; Y$ [upos=NOUN]; X -[amod]-> A }",
+  "matches": []
+ },
+ "meta": {
+  "request": "pattern { X [upos=INTJ]; meta.sent_id = re\"a.*\" }",
+  "matches": []
+ },
+ "misc": {
+  "request": "pattern { X [SpaceAfter=No, upos=NOUN] }",
+  "matches": [
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "misc translit": {
+  "request": "pattern { X [Translit=re\"ja.*\"] }",
+  "matches": []
+ },
+ "textform": {
+  "request": "pattern { X [textform=\"Мама\"] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "num": {
+  "request": "pattern { X [Person > 1, upos=VERB] }",
+  "error": true
+ },
+ "comment": {
+  "request": "pattern { X [upos=VERB] } % trailing comment\n% another\nwithout { X [Tense=Past] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "newline sep": {
+  "request": "pattern {\n  X [upos=VERB]\n  X -[obj]-> Y\n}",
+  "error": true
+ },
+ "repeat pattern": {
+  "request": "pattern { X [upos=NOUN] } pattern { X [Case=Acc] } pattern { Y [upos=VERB]; Y -> X }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "same-name twice": {
+  "request": "pattern { X [upos=NOUN]; X [Number=Plur] }",
+  "matches": []
+ },
+ "bad id": {
+  "request": "pattern { X.form = X.lemma }",
+  "error": true
+ },
+ "bad order": {
+  "request": "pattern { X < Y }",
+  "error": true
+ },
+ "syntax": {
+  "request": "pattern { X [upos=VERB }",
+  "error": true
+ },
+ "regex word": {
+  "request": "pattern { X [lemma=re\".*\\bа.*\"] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "regex opt": {
+  "request": "pattern { X [lemma=re\"ст?іл\"] }",
+  "matches": []
+ },
+ "regex plus": {
+  "request": "pattern { X [lemma=re\"[а-я]+\"] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "regex class neg": {
+  "request": "pattern { X [upos=NOUN, lemma=re\".*[^а]\"] }",
+  "matches": []
+ },
+ "unicode unquoted": {
+  "request": "pattern { X [lemma=мама] }",
+  "error": true
+ },
+ "escape quote": {
+  "request": "pattern { X [lemma=\"\\\"\"] }",
+  "matches": []
+ },
+ "empty": {
+  "request": "pattern { }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {},
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {},
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {},
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "empty without": {
+  "request": "pattern { X [upos=VERB] } without { }",
+  "matches": []
+ },
+ "only without": {
+  "request": "without { X [upos=VERB] }",
+  "matches": []
+ },
+ "self loop": {
+  "request": "pattern { X -> X }",
+  "matches": []
+ },
+ "parallel edges": {
+  "request": "pattern { X -> Y; X -> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "4",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "4",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "5",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "5",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "4"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "parallel edges named": {
+  "request": "pattern { e: X -> Y; f: X -> Y; Y [upos=ADV] }",
+  "matches": []
+ },
+ "probe 0": {
+  "request": "pattern { X [lemma=re\"ма\"] }",
+  "matches": []
+ },
+ "probe 1": {
+  "request": "pattern { X [lemma=re\"мама\"] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 2": {
+  "request": "pattern { X [lemma=re\".*\\\\(а\\\\|я\\\\)\"] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 3": {
+  "request": "pattern { X [lemma=re\".*(а|я)\"] }",
+  "matches": []
+ },
+ "probe 4": {
+  "request": "pattern { X [Case<>Nom] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 5": {
+  "request": "pattern { X [Case<>re\"N.*\"] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 6": {
+  "request": "pattern { X [] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "4"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "5"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 7": {
+  "request": "pattern { X -[root]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 8": {
+  "request": "pattern { X -> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "0"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "4",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "4",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "5",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "5",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "4"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 9": {
+  "request": "pattern { X -[case]-> Y }",
+  "matches": []
+ },
+ "probe 10": {
+  "request": "pattern { X -[1=case]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "5",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "5",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 11": {
+  "request": "pattern { X -[nmod]-> Y }",
+  "matches": []
+ },
+ "probe 12": {
+  "request": "pattern { X -[1=nsubj, !enhanced]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 13": {
+  "request": "pattern { X -[1=nsubj, enhanced=yes]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "4"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 14": {
+  "request": "pattern { X [WordId=a] }",
+  "matches": [
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 15": {
+  "request": "pattern { X [upos=NOUN] } without { X -> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 16": {
+  "request": "pattern { X [upos=VERB] } without { X -[nsubj]-> Y; Y [upos=NOUN]; Z [upos=NOUN] }",
+  "matches": [
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 17": {
+  "request": "pattern { X [upos=NOUN|VERB]; Y [upos=NOUN|VERB] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "2",
+      "X": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 18": {
+  "request": "pattern { X [lemma=re\"a\\\\|ab\"] }",
+  "matches": []
+ },
+ "probe 19": {
+  "request": "pattern { X [lemma=re\"ab\\\\|a\"] }",
+  "matches": [
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "5"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 20": {
+  "request": "pattern { X [lemma=re\"м.ма\"] }",
+  "matches": []
+ },
+ "probe 21": {
+  "request": "pattern { X [lemma=re\"м..ма\"] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "X": "1"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 22": {
+  "request": "pattern { X [lemma=re\"[мн]ама\"] }",
+  "matches": []
+ },
+ "probe 23": {
+  "request": "pattern { X [xpos] }",
+  "matches": []
+ },
+ "probe 24": {
+  "request": "pattern { e: X -[2=poss]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "4",
+      "X": "3"
+     },
+     "edges": {
+      "e": {
+       "source": "3",
+       "label": {
+        "1": "nmod",
+        "2": "poss"
+       },
+       "target": "4"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "4",
+      "X": "3"
+     },
+     "edges": {
+      "e": {
+       "source": "3",
+       "label": {
+        "1": "nmod",
+        "2": "poss",
+        "enhanced": "yes"
+       },
+       "target": "4"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "probe 25": {
+  "request": "pattern { e: X -[1=nsubj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "nsubj",
+        "enhanced": "yes"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "nsubj",
+        "enhanced": "yes"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "4"
+     },
+     "edges": {
+      "e": {
+       "source": "4",
+       "label": {
+        "1": "nsubj",
+        "enhanced": "yes"
+       },
+       "target": "3"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "probe 26": {
+  "request": "pattern { e: X -[E:nsubj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "nsubj",
+        "enhanced": "yes"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "nsubj",
+        "enhanced": "yes"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "4"
+     },
+     "edges": {
+      "e": {
+       "source": "4",
+       "label": {
+        "1": "nsubj",
+        "enhanced": "yes"
+       },
+       "target": "3"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "probe 27": {
+  "request": "pattern { X -> Y; X -[1=nsubj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "4"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 28": {
+  "request": "pattern { e: X -[1=nsubj]-> Y; X -[1=nsubj]-> Y }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "nsubj",
+        "enhanced": "yes"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": "nsubj",
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {
+      "e": {
+       "source": "2",
+       "label": {
+        "1": "nsubj",
+        "enhanced": "yes"
+       },
+       "target": "1"
+      }
+     }
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "4"
+     },
+     "edges": {
+      "e": {
+       "source": "4",
+       "label": {
+        "1": "nsubj",
+        "enhanced": "yes"
+       },
+       "target": "3"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "probe 29": {
+  "request": "pattern { V [upos=VERB]; N [upos=NOUN]; V -> N } without { V -[obj]-> N }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "1"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "1"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 30": {
+  "request": "pattern { V [upos=VERB]; N [upos=NOUN]; V -> N } with { V -[obj]-> N }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "3"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "V": "2",
+      "N": "3"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ },
+ "probe 31": {
+  "request": "pattern { X [Person > 1] }",
+  "error": true
+ },
+ "probe 32": {
+  "request": "pattern { X [upos=VERB]\nX -> Y }",
+  "error": true
+ },
+ "probe 33": {
+  "request": "pattern { X [upos=VERB];; Y [] }",
+  "matches": [
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "0",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s3",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "0",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s2",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "0",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "1",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "3",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "4",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   },
+   {
+    "sent_id": "s1",
+    "matching": {
+     "nodes": {
+      "Y": "5",
+      "X": "2"
+     },
+     "edges": {}
+    }
+   }
+  ]
+ }
+}

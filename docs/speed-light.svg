@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="268" viewBox="0 0 720 268" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-label="Seconds on 68,100 sentences (433k tokens), lower is better">
+<title>Seconds on 68,100 sentences (433k tokens), lower is better</title>
+<text x="0" y="20" font-size="15" font-weight="600" fill="#0b0b0b">Seconds on 68,100 sentences (433k tokens), lower is better</text>
+<rect x="0" y="36" width="12" height="12" rx="3" fill="#eb6834"/>
+<text x="18" y="46.5" font-size="13" fill="#52514e">grewpy 0.7.2</text>
+<rect x="128.0" y="36" width="12" height="12" rx="3" fill="#2a78d6"/>
+<text x="146.0" y="46.5" font-size="13" fill="#52514e">udgrep 0.1</text>
+<line x1="180.0" y1="68" x2="180.0" y2="230" stroke="#c3c2b7" stroke-width="1"/>
+<text x="180.0" y="248" font-size="12" text-anchor="middle" fill="#898781">0 s</text>
+<line x1="253.33333333333331" y1="68" x2="253.33333333333331" y2="230" stroke="#e1e0d9" stroke-width="1"/>
+<text x="253.33333333333331" y="248" font-size="12" text-anchor="middle" fill="#898781">10 s</text>
+<line x1="326.66666666666663" y1="68" x2="326.66666666666663" y2="230" stroke="#e1e0d9" stroke-width="1"/>
+<text x="326.66666666666663" y="248" font-size="12" text-anchor="middle" fill="#898781">20 s</text>
+<line x1="400.0" y1="68" x2="400.0" y2="230" stroke="#e1e0d9" stroke-width="1"/>
+<text x="400.0" y="248" font-size="12" text-anchor="middle" fill="#898781">30 s</text>
+<line x1="473.3333333333333" y1="68" x2="473.3333333333333" y2="230" stroke="#e1e0d9" stroke-width="1"/>
+<text x="473.3333333333333" y="248" font-size="12" text-anchor="middle" fill="#898781">40 s</text>
+<line x1="546.6666666666667" y1="68" x2="546.6666666666667" y2="230" stroke="#e1e0d9" stroke-width="1"/>
+<text x="546.6666666666667" y="248" font-size="12" text-anchor="middle" fill="#898781">50 s</text>
+<line x1="620.0" y1="68" x2="620.0" y2="230" stroke="#e1e0d9" stroke-width="1"/>
+<text x="620.0" y="248" font-size="12" text-anchor="middle" fill="#898781">60 s</text>
+<text x="166" y="95.5" font-size="13" text-anchor="end" fill="#0b0b0b">Load</text>
+<path fill="#eb6834" d="M180,74 h41.47 a4.00,4.00 0 0 1 4.00,4.00 v8.00 a4.00,4.00 0 0 1 -4.00,4.00 h-41.47 z"/>
+<text x="231.47" y="86.5" font-size="12" fill="#52514e">6.2 s</text>
+<path fill="#2a78d6" d="M180,92 h1.43 a1.43,1.43 0 0 1 1.43,1.43 v13.14 a1.43,1.43 0 0 1 -1.43,1.43 h-1.43 z"/>
+<text x="188.86" y="104.5" font-size="12" font-weight="600" fill="#0b0b0b">0.39 s, 16x faster</text>
+<text x="166" y="153.5" font-size="13" text-anchor="end" fill="#0b0b0b">Search every request</text>
+<path fill="#eb6834" d="M180,132 h403.73 a4.00,4.00 0 0 1 4.00,4.00 v8.00 a4.00,4.00 0 0 1 -4.00,4.00 h-403.73 z"/>
+<text x="593.73" y="144.5" font-size="12" fill="#52514e">55.6 s</text>
+<path fill="#2a78d6" d="M180,150 h20.93 a4.00,4.00 0 0 1 4.00,4.00 v8.00 a4.00,4.00 0 0 1 -4.00,4.00 h-20.93 z"/>
+<text x="210.93" y="162.5" font-size="12" font-weight="600" fill="#0b0b0b">3.4 s, 16x faster</text>
+<text x="166" y="211.5" font-size="13" text-anchor="end" fill="#0b0b0b">Count every request</text>
+<path fill="#eb6834" d="M180,190 h368.53 a4.00,4.00 0 0 1 4.00,4.00 v8.00 a4.00,4.00 0 0 1 -4.00,4.00 h-368.53 z"/>
+<text x="558.53" y="202.5" font-size="12" fill="#52514e">50.8 s</text>
+<path fill="#2a78d6" d="M180,208 h7.00 a4.00,4.00 0 0 1 4.00,4.00 v8.00 a4.00,4.00 0 0 1 -4.00,4.00 h-7.00 z"/>
+<text x="197.00" y="220.5" font-size="12" font-weight="600" fill="#0b0b0b">1.5 s, 34x faster</text>
+</svg>
