@@ -15,6 +15,11 @@ classifiers = [
     "Topic :: Text Processing :: Linguistic",
 ]
 
+[project.urls]
+Homepage = "https://github.com/palasta-dev/udgrep"
+Repository = "https://github.com/palasta-dev/udgrep"
+Issues = "https://github.com/palasta-dev/udgrep/issues"
+
 [project.scripts]
 udgrep = "udgrep._cli:main"
 
